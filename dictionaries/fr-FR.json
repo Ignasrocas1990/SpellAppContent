@@ -1,0 +1,3072 @@
+{
+  "version": 1,
+  "language": "fr-FR",
+  "locale": "fr-FR",
+  "sources": [
+    {
+      "name": "Wiktionary (via Kaikki)",
+      "url": "https://kaikki.org/dictionary/French/",
+      "licence": "CC BY-SA 4.0 / GFDL"
+    },
+    {
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org/",
+      "licence": "CC BY 2.0 FR"
+    },
+    {
+      "name": "Lexique 3",
+      "url": "http://www.lexique.org/",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "name": "FrequencyWords",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "licence": "CC BY-SA 4.0"
+    }
+  ],
+  "licence": "CC BY-SA 4.0",
+  "words": [
+    {
+      "id": "manger",
+      "word": "manger",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il aime manger des fruits.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "parler",
+      "word": "parler",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle veut parler français.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "danser",
+      "word": "danser",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Ils vont danser ce soir.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "chanter",
+      "word": "chanter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Les enfants aiment chanter.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "jouer",
+      "word": "jouer",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il veut jouer dehors.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "marcher",
+      "word": "marcher",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut marcher doucement.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "regarder",
+      "word": "regarder",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle veut regarder le film.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "écouter",
+      "word": "écouter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut écouter la consigne.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "travailler",
+      "word": "travailler",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il va travailler demain.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "habiter",
+      "word": "habiter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il veut habiter près du parc.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "demander",
+      "word": "demander",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il veut demander de l'aide.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "trouver",
+      "word": "trouver",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Je vais trouver la clé.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "donner",
+      "word": "donner",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut donner un billet.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "garder",
+      "word": "garder",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle veut garder le secret.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "porter",
+      "word": "porter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il peut porter le sac.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "monter",
+      "word": "monter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut monter les escaliers.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "tomber",
+      "word": "tomber",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Attention, tu peux tomber.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "rentrer",
+      "word": "rentrer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il va rentrer tard.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "entrer",
+      "word": "entrer",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle vient d'entrer.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "chercher",
+      "word": "chercher",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il veut chercher ses clés.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "acheter",
+      "word": "acheter",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle va acheter du pain.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "oublier",
+      "word": "oublier",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il ne faut pas oublier le livre.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "essayer",
+      "word": "essayer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il veut essayer ce manteau.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "envoyer",
+      "word": "envoyer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle va envoyer une lettre.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "changer",
+      "word": "changer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut changer de train.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "partager",
+      "word": "partager",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Ils veulent partager le gâteau.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "expliquer",
+      "word": "expliquer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Le guide va expliquer la visite.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "espérer",
+      "word": "espérer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut espérer le beau temps.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "préférer",
+      "word": "préférer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle semble préférer le thé.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "répéter",
+      "word": "répéter",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Le professeur va répéter la phrase.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "visiter",
+      "word": "visiter",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Ils veulent visiter le musée.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "profiter",
+      "word": "profiter",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut profiter du soleil.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "décider",
+      "word": "décider",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle doit décider ce soir.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "éviter",
+      "word": "éviter",
+      "level": 3,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut éviter la foule.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "terminer",
+      "word": "terminer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il vient de terminer son travail.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "préparer",
+      "word": "préparer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle va préparer le repas.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "réserver",
+      "word": "réserver",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut réserver une table.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "présenter",
+      "word": "présenter",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il va présenter son projet.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "continuer",
+      "word": "continuer",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut continuer jusqu'au bout.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "commencer",
+      "word": "commencer",
+      "level": 1,
+      "category": "BRITISH_ENDINGS",
+      "example": "Le film va commencer.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "féliciter",
+      "word": "féliciter",
+      "level": 3,
+      "category": "BRITISH_ENDINGS",
+      "example": "Il faut féliciter les gagnants.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "remercier",
+      "word": "remercier",
+      "level": 2,
+      "category": "BRITISH_ENDINGS",
+      "example": "Elle vient de remercier le guide.",
+      "hint": "Finit par er.",
+      "tricky": "er"
+    },
+    {
+      "id": "belle",
+      "word": "belle",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Quelle belle journée !",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "ville",
+      "word": "ville",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "La ville est calme le soir.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "pomme",
+      "word": "pomme",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il mange une pomme.",
+      "hint": "Deux m au milieu.",
+      "tricky": "double m"
+    },
+    {
+      "id": "homme",
+      "word": "homme",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Cet homme attend le bus.",
+      "hint": "Deux m au milieu.",
+      "tricky": "double m"
+    },
+    {
+      "id": "femme",
+      "word": "femme",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "La femme lit un livre.",
+      "hint": "Deux m au milieu.",
+      "tricky": "double m"
+    },
+    {
+      "id": "classe",
+      "word": "classe",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "La classe commence à neuf heures.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "lettre",
+      "word": "lettre",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Je vais écrire une lettre.",
+      "hint": "Deux t au milieu.",
+      "tricky": "double t"
+    },
+    {
+      "id": "appeler",
+      "word": "appeler",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Je vais appeler ma sœur.",
+      "hint": "Deux p au milieu.",
+      "tricky": "double p"
+    },
+    {
+      "id": "apporter",
+      "word": "apporter",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut apporter un gâteau.",
+      "hint": "Deux p au milieu.",
+      "tricky": "double p"
+    },
+    {
+      "id": "apprendre",
+      "word": "apprendre",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Elle veut apprendre le français.",
+      "hint": "Deux p au milieu.",
+      "tricky": "double p"
+    },
+    {
+      "id": "arriver",
+      "word": "arriver",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Le train va arriver.",
+      "hint": "Deux r au milieu.",
+      "tricky": "double r"
+    },
+    {
+      "id": "erreur",
+      "word": "erreur",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il y a une erreur sur la note.",
+      "hint": "Deux r au milieu.",
+      "tricky": "double r"
+    },
+    {
+      "id": "ballon",
+      "word": "ballon",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "L'enfant lance un ballon.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "bonne",
+      "word": "bonne",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "C'est une bonne idée.",
+      "hint": "Deux n au milieu.",
+      "tricky": "double n"
+    },
+    {
+      "id": "année",
+      "word": "année",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il part pour une année entière.",
+      "hint": "Deux n au milieu.",
+      "tricky": "double n"
+    },
+    {
+      "id": "soirée",
+      "word": "soirée",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "La soirée finit tard.",
+      "hint": "é puis e",
+      "tricky": "deux e à la fin"
+    },
+    {
+      "id": "journée",
+      "word": "journée",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Bonne journée à tous !",
+      "hint": "é puis e",
+      "tricky": "deux e à la fin"
+    },
+    {
+      "id": "idée",
+      "word": "idée",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "J'ai une idée simple.",
+      "hint": "é puis e",
+      "tricky": "deux e à la fin"
+    },
+    {
+      "id": "difficile",
+      "word": "difficile",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Cet exercice est difficile.",
+      "hint": "Deux f au milieu.",
+      "tricky": "double f"
+    },
+    {
+      "id": "effort",
+      "word": "effort",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Fais un petit effort.",
+      "hint": "Deux f au début.",
+      "tricky": "double f"
+    },
+    {
+      "id": "offrir",
+      "word": "offrir",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Je veux offrir un cadeau.",
+      "hint": "Deux f au milieu.",
+      "tricky": "double f"
+    },
+    {
+      "id": "souffrir",
+      "word": "souffrir",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il ne veut pas souffrir.",
+      "hint": "Deux f au milieu.",
+      "tricky": "double f"
+    },
+    {
+      "id": "tasse",
+      "word": "tasse",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il boit une tasse de thé.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "pousser",
+      "word": "pousser",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut pousser la porte.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "passer",
+      "word": "passer",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Je vais passer te voir.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "casser",
+      "word": "casser",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Ne va pas casser le verre.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "laisser",
+      "word": "laisser",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut laisser un message.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "réussir",
+      "word": "réussir",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Elle veut réussir son examen.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "possible",
+      "word": "possible",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "C'est possible pour demain.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "nécessaire",
+      "word": "nécessaire",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il est nécessaire de réserver.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "adresse",
+      "word": "adresse",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Donne-moi ton adresse.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "presse",
+      "word": "presse",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "La presse parle de la fête.",
+      "hint": "Deux s au milieu.",
+      "tricky": "double s"
+    },
+    {
+      "id": "salle",
+      "word": "salle",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "La salle est grande.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "balle",
+      "word": "balle",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il lance la balle.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "colline",
+      "word": "colline",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "La maison est sur la colline.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "bouteille",
+      "word": "bouteille",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "La bouteille est vide.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "feuille",
+      "word": "feuille",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Une feuille tombe de l'arbre.",
+      "hint": "Deux l au milieu.",
+      "tricky": "double l"
+    },
+    {
+      "id": "accueil",
+      "word": "accueil",
+      "level": 3,
+      "category": "DOUBLE_LETTERS",
+      "example": "L'accueil ouvre à huit heures.",
+      "hint": "Deux c au début.",
+      "tricky": "double c"
+    },
+    {
+      "id": "occuper",
+      "word": "occuper",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il va occuper la grande table.",
+      "hint": "Deux c au milieu.",
+      "tricky": "double c"
+    },
+    {
+      "id": "succès",
+      "word": "succès",
+      "level": 3,
+      "category": "DOUBLE_LETTERS",
+      "example": "Le spectacle a eu du succès.",
+      "hint": "Deux c au milieu.",
+      "tricky": "double c"
+    },
+    {
+      "id": "accent",
+      "word": "accent",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il parle avec un accent du nord.",
+      "hint": "Deux c au milieu.",
+      "tricky": "double c"
+    },
+    {
+      "id": "additionner",
+      "word": "additionner",
+      "level": 3,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut additionner les deux nombres.",
+      "hint": "Deux d au milieu.",
+      "tricky": "double d"
+    },
+    {
+      "id": "commande",
+      "word": "commande",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "La commande arrive demain.",
+      "hint": "Deux m au milieu.",
+      "tricky": "double m"
+    },
+    {
+      "id": "annuler",
+      "word": "annuler",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut annuler la réunion.",
+      "hint": "Deux n au milieu.",
+      "tricky": "double n"
+    },
+    {
+      "id": "nettoyer",
+      "word": "nettoyer",
+      "level": 2,
+      "category": "DOUBLE_LETTERS",
+      "example": "Je vais nettoyer la cuisine.",
+      "hint": "Deux t au milieu.",
+      "tricky": "double t"
+    },
+    {
+      "id": "attendre",
+      "word": "attendre",
+      "level": 1,
+      "category": "DOUBLE_LETTERS",
+      "example": "Il faut attendre le bus.",
+      "hint": "Deux t au milieu.",
+      "tricky": "double t"
+    },
+    {
+      "id": "beaucoup",
+      "word": "beaucoup",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il a beaucoup de livres.",
+      "hint": "Souvent suivi de « de ».",
+      "tricky": "eau au début"
+    },
+    {
+      "id": "toujours",
+      "word": "toujours",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Elle arrive toujours à l'heure.",
+      "hint": "Mot invariable qui finit par s.",
+      "tricky": "s final"
+    },
+    {
+      "id": "pourquoi",
+      "word": "pourquoi",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Dis-moi pourquoi tu ris.",
+      "hint": "Demande une cause.",
+      "tricky": "pour plus quoi"
+    },
+    {
+      "id": "maintenant",
+      "word": "maintenant",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Je pars maintenant.",
+      "hint": "Veut dire tout de suite.",
+      "tricky": "main plus tenant"
+    },
+    {
+      "id": "quelque",
+      "word": "quelque",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Donne-moi quelque chose.",
+      "hint": "Souvent devant « chose ».",
+      "tricky": "quel plus que"
+    },
+    {
+      "id": "chacun",
+      "word": "chacun",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il faut que chacun apporte un plat.",
+      "hint": "Chaque personne.",
+      "tricky": "un à la fin"
+    },
+    {
+      "id": "entre",
+      "word": "entre",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Le livre est entre nous deux.",
+      "hint": "Au milieu de deux choses.",
+      "tricky": "e muet final"
+    },
+    {
+      "id": "encore",
+      "word": "encore",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Tu veux encore du thé ?",
+      "hint": "Une fois de plus.",
+      "tricky": "enc plus ore"
+    },
+    {
+      "id": "jamais",
+      "word": "jamais",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il ne boit jamais de café.",
+      "hint": "Mot négatif.",
+      "tricky": "jam plus ais"
+    },
+    {
+      "id": "depuis",
+      "word": "depuis",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il pleut depuis ce matin.",
+      "hint": "Marque le début dans le temps.",
+      "tricky": "de plus puis"
+    },
+    {
+      "id": "pendant",
+      "word": "pendant",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Elle lit pendant le trajet.",
+      "hint": "Durée d'une action.",
+      "tricky": "pen plus dant"
+    },
+    {
+      "id": "ensuite",
+      "word": "ensuite",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Finis ton travail, ensuite tu sors.",
+      "hint": "Après cela.",
+      "tricky": "en plus suite"
+    },
+    {
+      "id": "puis",
+      "word": "puis",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Je mange, puis je sors.",
+      "hint": "Mot de liaison qui finit par s.",
+      "tricky": "p-u-i-s"
+    },
+    {
+      "id": "aussi",
+      "word": "aussi",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Moi aussi, je viens.",
+      "hint": "Veut dire également.",
+      "tricky": "au plus ssi"
+    },
+    {
+      "id": "très",
+      "word": "très",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il fait très froid.",
+      "hint": "Accent grave sur le e.",
+      "tricky": "accent grave"
+    },
+    {
+      "id": "après",
+      "word": "après",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "On se voit après le repas.",
+      "hint": "Indique ce qui suit.",
+      "tricky": "accent grave sur le e"
+    },
+    {
+      "id": "avant",
+      "word": "avant",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Viens avant huit heures.",
+      "hint": "Contraire de après.",
+      "tricky": "a plus vant"
+    },
+    {
+      "id": "dehors",
+      "word": "dehors",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Les enfants jouent dehors.",
+      "hint": "Contraire de dedans.",
+      "tricky": "de plus hors"
+    },
+    {
+      "id": "dedans",
+      "word": "dedans",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Le chat reste dedans.",
+      "hint": "Contraire de dehors.",
+      "tricky": "de plus dans"
+    },
+    {
+      "id": "demain",
+      "word": "demain",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "À demain matin !",
+      "hint": "Le jour qui suit.",
+      "tricky": "de plus main"
+    },
+    {
+      "id": "hier",
+      "word": "hier",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Je l'ai vu hier.",
+      "hint": "Le jour qui précède.",
+      "tricky": "h aspiré"
+    },
+    {
+      "id": "bientôt",
+      "word": "bientôt",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "La pluie va bientôt cesser.",
+      "hint": "Dans peu de temps.",
+      "tricky": "accent circonflexe"
+    },
+    {
+      "id": "souvent",
+      "word": "souvent",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Je viens souvent ici.",
+      "hint": "Fréquemment.",
+      "tricky": "sou plus vent"
+    },
+    {
+      "id": "parfois",
+      "word": "parfois",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il pleut parfois en été.",
+      "hint": "Quelquefois.",
+      "tricky": "par plus fois"
+    },
+    {
+      "id": "presque",
+      "word": "presque",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il est presque midi.",
+      "hint": "Il ne manque pas grand-chose.",
+      "tricky": "pres plus que"
+    },
+    {
+      "id": "vraiment",
+      "word": "vraiment",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "C'est vraiment délicieux.",
+      "hint": "Pour insister.",
+      "tricky": "vrai plus ment"
+    },
+    {
+      "id": "surtout",
+      "word": "surtout",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Ne sois pas en retard, surtout.",
+      "hint": "Avant tout.",
+      "tricky": "sur plus tout"
+    },
+    {
+      "id": "pourtant",
+      "word": "pourtant",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il est petit, pourtant il porte tout.",
+      "hint": "Marque l'opposition.",
+      "tricky": "pour plus tant"
+    },
+    {
+      "id": "cependant",
+      "word": "cependant",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Le magasin ferme tôt, cependant.",
+      "hint": "Marque le contraste.",
+      "tricky": "ce plus pendant"
+    },
+    {
+      "id": "heureusement",
+      "word": "heureusement",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Le bus arrive, heureusement.",
+      "hint": "Marque une bonne nouvelle.",
+      "tricky": "heureux plus ment"
+    },
+    {
+      "id": "malheureusement",
+      "word": "malheureusement",
+      "level": 3,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il pleut, malheureusement.",
+      "hint": "Marque une mauvaise nouvelle.",
+      "tricky": "mal plus heureux plus ment"
+    },
+    {
+      "id": "évidemment",
+      "word": "évidemment",
+      "level": 3,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il a, évidemment, oublié.",
+      "hint": "Cela va de soi.",
+      "tricky": "accent aigu"
+    },
+    {
+      "id": "rarement",
+      "word": "rarement",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il sort rarement le soir.",
+      "hint": "Peu de fois.",
+      "tricky": "rare plus ment"
+    },
+    {
+      "id": "tellement",
+      "word": "tellement",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Il est tellement gentil.",
+      "hint": "Si fort, à ce point.",
+      "tricky": "telle plus ment"
+    },
+    {
+      "id": "finalement",
+      "word": "finalement",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Nous restons ici, finalement.",
+      "hint": "À la fin.",
+      "tricky": "final plus e plus ment"
+    },
+    {
+      "id": "simplement",
+      "word": "simplement",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Réponds simplement à la lettre.",
+      "hint": "De façon simple.",
+      "tricky": "simple plus ment"
+    },
+    {
+      "id": "derrière",
+      "word": "derrière",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Le jardin est derrière la maison.",
+      "hint": "Contraire de devant.",
+      "tricky": "r plus ière"
+    },
+    {
+      "id": "devant",
+      "word": "devant",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Attends-moi devant la porte.",
+      "hint": "Contraire de derrière.",
+      "tricky": "de plus vant"
+    },
+    {
+      "id": "ensemble",
+      "word": "ensemble",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Nous chantons ensemble.",
+      "hint": "Avec les autres.",
+      "tricky": "en plus semble"
+    },
+    {
+      "id": "combien",
+      "word": "combien",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Sais-tu combien coûte ce pain ?",
+      "hint": "Demande une quantité.",
+      "tricky": "com plus bien"
+    },
+    {
+      "id": "merci",
+      "word": "merci",
+      "level": 1,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Un grand merci pour le thé.",
+      "hint": "Mot de politesse.",
+      "tricky": "c final"
+    },
+    {
+      "id": "ailleurs",
+      "word": "ailleurs",
+      "level": 2,
+      "category": "EVERYDAY_TRICKY",
+      "example": "Nous cherchons un logement ailleurs.",
+      "hint": "Dans un autre endroit.",
+      "tricky": "ail plus leurs"
+    },
+    {
+      "id": "rouge",
+      "word": "rouge",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "La pomme est rouge.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou au milieu"
+    },
+    {
+      "id": "jour",
+      "word": "jour",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Le jour se lève.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "bonjour",
+      "word": "bonjour",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Dis bonjour à ta voisine.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "courir",
+      "word": "courir",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il aime courir le matin.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "pour",
+      "word": "pour",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Ce cadeau est pour toi.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "mourir",
+      "word": "mourir",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "La plante va mourir sans eau.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "nourrir",
+      "word": "nourrir",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il faut nourrir le chat.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "pouvoir",
+      "word": "pouvoir",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Je veux pouvoir venir.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "vouloir",
+      "word": "vouloir",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il faut vouloir réussir.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "douze",
+      "word": "douze",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il a douze billes.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "pouce",
+      "word": "pouce",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il se coupe le pouce.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "bouche",
+      "word": "bouche",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Ferme la bouche en mangeant.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "douche",
+      "word": "douche",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il prend une douche le matin.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "bougie",
+      "word": "bougie",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Allume une bougie sur la table.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "boulevard",
+      "word": "boulevard",
+      "level": 3,
+      "category": "OUGH_WORDS",
+      "example": "La banque est sur le boulevard.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "bouquet",
+      "word": "bouquet",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il offre un bouquet de fleurs.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "boutique",
+      "word": "boutique",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "La boutique ouvre à neuf heures.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "boule",
+      "word": "boule",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "L'enfant lance une boule de neige.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "poudre",
+      "word": "poudre",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il ajoute de la poudre de cacao.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "poule",
+      "word": "poule",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "La poule picore dans la cour.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "poupée",
+      "word": "poupée",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "La petite fille tient une poupée.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "route",
+      "word": "route",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "La route est longue.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "roue",
+      "word": "roue",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "La roue du vélo tourne.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "rouleau",
+      "word": "rouleau",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Prends un rouleau de papier.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "rougeur",
+      "word": "rougeur",
+      "level": 3,
+      "category": "OUGH_WORDS",
+      "example": "Une rougeur apparaît sur sa joue.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "coutume",
+      "word": "coutume",
+      "level": 3,
+      "category": "OUGH_WORDS",
+      "example": "C'est une vieille coutume locale.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "culture",
+      "word": "culture",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "La culture locale est riche.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "fourchette",
+      "word": "fourchette",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il mange avec une fourchette.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "fournir",
+      "word": "fournir",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Le magasin peut fournir le pain.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "retour",
+      "word": "retour",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il est de retour demain.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "autour",
+      "word": "autour",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Les enfants jouent autour de la table.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "tourner",
+      "word": "tourner",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Il faut tourner à droite.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "sourire",
+      "word": "sourire",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "Elle a un grand sourire.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "souvenir",
+      "word": "souvenir",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "J'ai un bon souvenir de ce jour.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "secours",
+      "word": "secours",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Appelle les secours tout de suite.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "discours",
+      "word": "discours",
+      "level": 3,
+      "category": "OUGH_WORDS",
+      "example": "Son discours a plu à tous.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "secouer",
+      "word": "secouer",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il faut secouer la bouteille.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "couloir",
+      "word": "couloir",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Le couloir est éclairé.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "couleur",
+      "word": "couleur",
+      "level": 1,
+      "category": "OUGH_WORDS",
+      "example": "La couleur du ciel change.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "courage",
+      "word": "courage",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Il faut du courage pour continuer.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "doux",
+      "word": "doux",
+      "level": 2,
+      "category": "OUGH_WORDS",
+      "example": "Le pain est doux ce matin.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "velours",
+      "word": "velours",
+      "level": 3,
+      "category": "OUGH_WORDS",
+      "example": "Le fauteuil est en velours.",
+      "hint": "Contient « ou ».",
+      "tricky": "ou"
+    },
+    {
+      "id": "neige",
+      "word": "neige",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "La neige tombe doucement.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "seize",
+      "word": "seize",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Il a seize ans.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "reine",
+      "word": "reine",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "La reine visite la ville.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "peindre",
+      "word": "peindre",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il aime peindre des paysages.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "ceinture",
+      "word": "ceinture",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Elle attache sa ceinture.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "veine",
+      "word": "veine",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Le médecin cherche une veine.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "pleine",
+      "word": "pleine",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "La lune est pleine ce soir.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "treize",
+      "word": "treize",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Il a treize cartes.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "baleine",
+      "word": "baleine",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "La baleine nage au large.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "peine",
+      "word": "peine",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Il marche avec peine.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "beige",
+      "word": "beige",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Le mur est beige clair.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "beignet",
+      "word": "beignet",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il mange un beignet chaud.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "peigne",
+      "word": "peigne",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Elle utilise un peigne fin.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "enseigne",
+      "word": "enseigne",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Le magasin a une enseigne bleue.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "atteindre",
+      "word": "atteindre",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il veut atteindre le sommet.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "éteindre",
+      "word": "éteindre",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il faut éteindre la lumière.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "teint",
+      "word": "teint",
+      "level": 3,
+      "category": "EI_IE",
+      "example": "Elle a le teint clair.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "sein",
+      "word": "sein",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il porte la lettre sur son sein.",
+      "hint": "ei au milieu.",
+      "tricky": "ei"
+    },
+    {
+      "id": "vie",
+      "word": "vie",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "La vie à la campagne est calme.",
+      "hint": "ie à la fin.",
+      "tricky": "ie"
+    },
+    {
+      "id": "amie",
+      "word": "amie",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Mon amie arrive ce soir.",
+      "hint": "ie à la fin.",
+      "tricky": "ie"
+    },
+    {
+      "id": "magie",
+      "word": "magie",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Le spectacle plein de magie plaît aux enfants.",
+      "hint": "ie à la fin.",
+      "tricky": "ie"
+    },
+    {
+      "id": "série",
+      "word": "série",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Cette série est passionnante.",
+      "hint": "Finit par ie.",
+      "tricky": "ie"
+    },
+    {
+      "id": "partie",
+      "word": "partie",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Nous jouons une partie de cartes.",
+      "hint": "ie à la fin.",
+      "tricky": "ie"
+    },
+    {
+      "id": "sortie",
+      "word": "sortie",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "La sortie est à quinze heures.",
+      "hint": "ie à la fin.",
+      "tricky": "ie"
+    },
+    {
+      "id": "pierre",
+      "word": "pierre",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Il lance une pierre dans l'eau.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "bière",
+      "word": "bière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il boit une bière fraîche.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "lumière",
+      "word": "lumière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "La lumière est douce le matin.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "premier",
+      "word": "premier",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Il est arrivé premier.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "dernier",
+      "word": "dernier",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "C'est le dernier train.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "janvier",
+      "word": "janvier",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Le mois de janvier est froid.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "février",
+      "word": "février",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Le mois de février est court.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "panier",
+      "word": "panier",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Elle porte un panier de fruits.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "quartier",
+      "word": "quartier",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Ce quartier est très calme.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "métier",
+      "word": "métier",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Son métier est boulanger.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "ciel",
+      "word": "ciel",
+      "level": 1,
+      "category": "EI_IE",
+      "example": "Le ciel est dégagé.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "fier",
+      "word": "fier",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il est fier de son travail.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "prière",
+      "word": "prière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il dit une prière le soir.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "manière",
+      "word": "manière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il parle d'une manière douce.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "matière",
+      "word": "matière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Cette matière scolaire est utile.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "rivière",
+      "word": "rivière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "La rivière traverse le village.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "poussière",
+      "word": "poussière",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Il y a de la poussière sur l'étagère.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "clavier",
+      "word": "clavier",
+      "level": 2,
+      "category": "EI_IE",
+      "example": "Le clavier est neuf.",
+      "hint": "ie au milieu.",
+      "tricky": "ie"
+    },
+    {
+      "id": "grand",
+      "word": "grand",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le parc est grand et vert.",
+      "hint": "Le d final ne s'entend pas.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "petit",
+      "word": "petit",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le chat est petit et noir.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "froid",
+      "word": "froid",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Il fait froid ce matin.",
+      "hint": "Le d final ne s'entend pas.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "chaud",
+      "word": "chaud",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le thé est encore chaud.",
+      "hint": "Le d final est muet.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "vert",
+      "word": "vert",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le feu est vert.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "fort",
+      "word": "fort",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le vent est fort aujourd'hui.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "bord",
+      "word": "bord",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Nous marchons au bord de l'eau.",
+      "hint": "Le d final est muet.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "tard",
+      "word": "tard",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Il rentre tard le soir.",
+      "hint": "Le d final ne s'entend pas.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "mort",
+      "word": "mort",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le vieux chêne est mort.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "court",
+      "word": "court",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le trajet est court.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "lourd",
+      "word": "lourd",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Ce carton est lourd.",
+      "hint": "Le d final est muet.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "blond",
+      "word": "blond",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Son frère est blond.",
+      "hint": "Le d final est muet.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "blanc",
+      "word": "blanc",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le mur est blanc.",
+      "hint": "Le c final est muet.",
+      "tricky": "c muet"
+    },
+    {
+      "id": "franc",
+      "word": "franc",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il parle d'un ton franc.",
+      "hint": "Le c final ne s'entend pas.",
+      "tricky": "c muet"
+    },
+    {
+      "id": "dont",
+      "word": "dont",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le livre dont je parle est ici.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "fond",
+      "word": "fond",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le fond de la casserole est noir.",
+      "hint": "Le d final est muet.",
+      "tricky": "d muet"
+    },
+    {
+      "id": "pont",
+      "word": "pont",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le pont traverse la rivière.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "temps",
+      "word": "temps",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le temps est couvert.",
+      "hint": "Le p et le s ne s'entendent pas.",
+      "tricky": "ps muet"
+    },
+    {
+      "id": "corps",
+      "word": "corps",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le corps humain est fragile.",
+      "hint": "Le p et le s sont muets.",
+      "tricky": "ps muet"
+    },
+    {
+      "id": "champ",
+      "word": "champ",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le champ est plein de blé.",
+      "hint": "Le p final est muet.",
+      "tricky": "p muet"
+    },
+    {
+      "id": "camp",
+      "word": "camp",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le camp de vacances est calme.",
+      "hint": "Le p final est muet.",
+      "tricky": "p muet"
+    },
+    {
+      "id": "doigt",
+      "word": "doigt",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il montre le ciel du doigt.",
+      "hint": "Le g et le t sont muets.",
+      "tricky": "gt muet"
+    },
+    {
+      "id": "poing",
+      "word": "poing",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il serre le poing.",
+      "hint": "Le g final est muet.",
+      "tricky": "g muet"
+    },
+    {
+      "id": "long",
+      "word": "long",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le trajet est long.",
+      "hint": "Le g final ne s'entend pas.",
+      "tricky": "g muet"
+    },
+    {
+      "id": "sang",
+      "word": "sang",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le don du sang est utile.",
+      "hint": "Le g final est muet.",
+      "tricky": "g muet"
+    },
+    {
+      "id": "rang",
+      "word": "rang",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il est assis au premier rang.",
+      "hint": "Le g final ne s'entend pas.",
+      "tricky": "g muet"
+    },
+    {
+      "id": "lit",
+      "word": "lit",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le lit est près de la fenêtre.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "rat",
+      "word": "rat",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Un rat traverse la cour.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "nez",
+      "word": "nez",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Il a le nez rouge.",
+      "hint": "Le z final est muet.",
+      "tricky": "z muet"
+    },
+    {
+      "id": "prix",
+      "word": "prix",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Le prix du pain a changé.",
+      "hint": "Le x final est muet.",
+      "tricky": "x muet"
+    },
+    {
+      "id": "voix",
+      "word": "voix",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Sa voix est claire.",
+      "hint": "Le x final ne s'entend pas.",
+      "tricky": "x muet"
+    },
+    {
+      "id": "croix",
+      "word": "croix",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "La croix est sur la carte.",
+      "hint": "Le x final est muet.",
+      "tricky": "x muet"
+    },
+    {
+      "id": "noix",
+      "word": "noix",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il casse une noix.",
+      "hint": "Le x final ne s'entend pas.",
+      "tricky": "x muet"
+    },
+    {
+      "id": "toux",
+      "word": "toux",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Sa toux dure depuis trois jours.",
+      "hint": "Le x final est muet.",
+      "tricky": "x muet"
+    },
+    {
+      "id": "paquet",
+      "word": "paquet",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le paquet est sur la table.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "carnet",
+      "word": "carnet",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il note tout dans son carnet.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "poulet",
+      "word": "poulet",
+      "level": 1,
+      "category": "SILENT_LETTERS",
+      "example": "Le poulet rôtit au four.",
+      "hint": "Le t final ne s'entend pas.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "forêt",
+      "word": "forêt",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Nous marchons dans la forêt.",
+      "hint": "Le t final est muet.",
+      "tricky": "t muet"
+    },
+    {
+      "id": "hôpital",
+      "word": "hôpital",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il travaille à l'hôpital.",
+      "hint": "Le h initial ne s'entend pas.",
+      "tricky": "h muet"
+    },
+    {
+      "id": "habitude",
+      "word": "habitude",
+      "level": 2,
+      "category": "SILENT_LETTERS",
+      "example": "Il prend l'habitude de marcher.",
+      "hint": "Le h initial est muet.",
+      "tricky": "h muet"
+    },
+    {
+      "id": "attention",
+      "word": "attention",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Il faut faire attention au feu.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "question",
+      "word": "question",
+      "level": 1,
+      "category": "TION_SION_CIAN",
+      "example": "Pose ta question à la fin.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "action",
+      "word": "action",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Le film commence par une action forte.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "station",
+      "word": "station",
+      "level": 1,
+      "category": "TION_SION_CIAN",
+      "example": "La station de bus est proche.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "nation",
+      "word": "nation",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Chaque nation a son drapeau.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "option",
+      "word": "option",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "C'est une bonne option.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "situation",
+      "word": "situation",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La situation est calme.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "solution",
+      "word": "solution",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Ta solution est simple.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "réunion",
+      "word": "réunion",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La réunion commence à dix heures.",
+      "hint": "Finit par ion.",
+      "tricky": "ion"
+    },
+    {
+      "id": "opinion",
+      "word": "opinion",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Donne-moi ton opinion.",
+      "hint": "Finit par ion.",
+      "tricky": "ion"
+    },
+    {
+      "id": "décision",
+      "word": "décision",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "C'est une décision difficile.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "télévision",
+      "word": "télévision",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Nous regardons la télévision le soir.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "révision",
+      "word": "révision",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Il fait une révision avant l'examen.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "confusion",
+      "word": "confusion",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La confusion a duré deux heures.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "conclusion",
+      "word": "conclusion",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Voici ma conclusion finale.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "exposition",
+      "word": "exposition",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "L'exposition ouvre samedi.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "permission",
+      "word": "permission",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Il demande la permission de sortir.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "discussion",
+      "word": "discussion",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La discussion a été calme.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "profession",
+      "word": "profession",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Elle aime sa profession.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "expression",
+      "word": "expression",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Cette expression est drôle.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "impression",
+      "word": "impression",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Il a une bonne impression du quartier.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "mission",
+      "word": "mission",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La mission se termine demain.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "information",
+      "word": "information",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "J'ai une information utile.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "éducation",
+      "word": "éducation",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "L'éducation aide les enfants.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "invitation",
+      "word": "invitation",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "J'ai reçu une invitation hier.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "création",
+      "word": "création",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La création de l'atelier a pris un an.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "direction",
+      "word": "direction",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Il prend la direction du parc.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "opération",
+      "word": "opération",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "L'opération se passe bien.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "population",
+      "word": "population",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La population augmente chaque année.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "tradition",
+      "word": "tradition",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Cette tradition dure depuis longtemps.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "addition",
+      "word": "addition",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "L'addition est sur la table.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "admission",
+      "word": "admission",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "L'admission est gratuite ce mois-ci.",
+      "hint": "Finit par ssion.",
+      "tricky": "ssion"
+    },
+    {
+      "id": "occasion",
+      "word": "occasion",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "C'est une belle occasion.",
+      "hint": "Finit par sion.",
+      "tricky": "sion"
+    },
+    {
+      "id": "condition",
+      "word": "condition",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La condition est simple.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "collection",
+      "word": "collection",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Sa collection de timbres est grande.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "connexion",
+      "word": "connexion",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "La connexion est lente aujourd'hui.",
+      "hint": "Finit par xion.",
+      "tricky": "xion"
+    },
+    {
+      "id": "infection",
+      "word": "infection",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "Le médecin soigne une infection.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "précaution",
+      "word": "précaution",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "C'est une bonne précaution.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "intention",
+      "word": "intention",
+      "level": 2,
+      "category": "TION_SION_CIAN",
+      "example": "Il a l'intention de venir.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "construction",
+      "word": "construction",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La construction avance bien.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "production",
+      "word": "production",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La production a doublé.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "célébration",
+      "word": "célébration",
+      "level": 3,
+      "category": "TION_SION_CIAN",
+      "example": "La célébration dure toute la soirée.",
+      "hint": "Finit par tion.",
+      "tricky": "tion"
+    },
+    {
+      "id": "capable",
+      "word": "capable",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Il est capable de finir seul.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "coupable",
+      "word": "coupable",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Il se sent coupable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "aimable",
+      "word": "aimable",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Ta voisine est aimable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "agréable",
+      "word": "agréable",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le repas est agréable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "durable",
+      "word": "durable",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Un sac durable coûte plus cher.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "admirable",
+      "word": "admirable",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Son travail est admirable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "raisonnable",
+      "word": "raisonnable",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Le prix est raisonnable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "disponible",
+      "word": "disponible",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le médecin est disponible.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "terrible",
+      "word": "terrible",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Il y a un bruit terrible.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "horrible",
+      "word": "horrible",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Le temps est horrible.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "sensible",
+      "word": "sensible",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Il est sensible à la musique.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "responsable",
+      "word": "responsable",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Elle est responsable du magasin.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "flexible",
+      "word": "flexible",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "L'horaire est flexible.",
+      "hint": "Finit par ible.",
+      "tricky": "ible"
+    },
+    {
+      "id": "incroyable",
+      "word": "incroyable",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le spectacle est incroyable.",
+      "hint": "Finit par able.",
+      "tricky": "able"
+    },
+    {
+      "id": "confiance",
+      "word": "confiance",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "J'ai confiance en toi.",
+      "hint": "Finit par ance.",
+      "tricky": "ance"
+    },
+    {
+      "id": "importance",
+      "word": "importance",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "L'importance du tri est claire.",
+      "hint": "Finit par ance.",
+      "tricky": "ance"
+    },
+    {
+      "id": "distance",
+      "word": "distance",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "La distance est courte.",
+      "hint": "Finit par ance.",
+      "tricky": "ance"
+    },
+    {
+      "id": "balance",
+      "word": "balance",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "La balance indique deux kilos.",
+      "hint": "Finit par ance.",
+      "tricky": "ance"
+    },
+    {
+      "id": "différence",
+      "word": "différence",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "La différence est petite.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "expérience",
+      "word": "expérience",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Il a de l'expérience.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "silence",
+      "word": "silence",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le silence revient le soir.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "absence",
+      "word": "absence",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Son absence est remarquée.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "patience",
+      "word": "patience",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Il faut de la patience.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "présence",
+      "word": "présence",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Sa présence rassure.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "audience",
+      "word": "audience",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "L'audience commence à midi.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "urgence",
+      "word": "urgence",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "L'urgence est signalée.",
+      "hint": "Finit par ence.",
+      "tricky": "ence"
+    },
+    {
+      "id": "important",
+      "word": "important",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Il est important de partir.",
+      "hint": "Finit par ant.",
+      "tricky": "ant"
+    },
+    {
+      "id": "patient",
+      "word": "patient",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le patient attend son tour.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "accident",
+      "word": "accident",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Un accident bloque la route.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "argument",
+      "word": "argument",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Ton argument est solide.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "moment",
+      "word": "moment",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Attends un moment.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "parent",
+      "word": "parent",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Chaque parent est invité.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "présent",
+      "word": "présent",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Il est présent ce matin.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "récent",
+      "word": "récent",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Ce livre est récent.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "content",
+      "word": "content",
+      "level": 1,
+      "category": "WEAK_ENDINGS",
+      "example": "Je suis content de te voir.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "prudent",
+      "word": "prudent",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Il faut être prudent.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "puissant",
+      "word": "puissant",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Le moteur est puissant.",
+      "hint": "Finit par ant.",
+      "tricky": "ant"
+    },
+    {
+      "id": "élégant",
+      "word": "élégant",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Son manteau est élégant.",
+      "hint": "Finit par ant.",
+      "tricky": "ant"
+    },
+    {
+      "id": "méchant",
+      "word": "méchant",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le chien n'est pas méchant.",
+      "hint": "Finit par ant.",
+      "tricky": "ant"
+    },
+    {
+      "id": "constant",
+      "word": "constant",
+      "level": 3,
+      "category": "WEAK_ENDINGS",
+      "example": "Le bruit est constant.",
+      "hint": "Finit par ant.",
+      "tricky": "ant"
+    },
+    {
+      "id": "évident",
+      "word": "évident",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le résultat est évident.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    },
+    {
+      "id": "excellent",
+      "word": "excellent",
+      "level": 2,
+      "category": "WEAK_ENDINGS",
+      "example": "Le repas est excellent.",
+      "hint": "Finit par ent.",
+      "tricky": "ent"
+    }
+  ]
+}

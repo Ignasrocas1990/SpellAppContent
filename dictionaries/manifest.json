@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "languages": [
+    {
+      "code": "en-GB",
+      "displayName": "British English",
+      "bundled": true,
+      "dictionaryFile": null,
+      "dictionaryVersion": 1,
+      "wordCount": 314,
+      "sizeBytes": 0,
+      "sha256": null
+    },
+    {
+      "code": "fr-FR",
+      "displayName": "French",
+      "bundled": false,
+      "dictionaryFile": "fr-FR.json",
+      "dictionaryVersion": 1,
+      "wordCount": 338,
+      "sizeBytes": 75169,
+      "sha256": "c704b61f0d8b7751cbb57321682741fd0c78c97c225669df97b90ee1d7f1ce1a"
+    }
+  ]
+}
