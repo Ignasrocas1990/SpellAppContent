@@ -6,7 +6,7 @@
       "displayName": "British English",
       "bundled": true,
       "dictionaryFile": null,
-      "dictionaryVersion": 1,
+      "dictionaryVersion": 2,
       "wordCount": 314,
       "sizeBytes": 0,
       "sha256": null
@@ -16,10 +16,10 @@
       "displayName": "French",
       "bundled": false,
       "dictionaryFile": "fr-FR.json",
-      "dictionaryVersion": 1,
+      "dictionaryVersion": 2,
       "wordCount": 338,
-      "sizeBytes": 75169,
-      "sha256": "c704b61f0d8b7751cbb57321682741fd0c78c97c225669df97b90ee1d7f1ce1a"
+      "sizeBytes": 96120,
+      "sha256": "7b5e42624f6ddc59d064f90f61353d96ba8c773aeeebb5ec22ca3e14b95c0956"
     }
   ]
 }

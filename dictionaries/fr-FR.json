@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "language": "fr-FR",
   "locale": "fr-FR",
   "sources": [
@@ -31,7 +31,10 @@
       "word": "manger",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il aime manger des fruits.",
+      "examples": [
+        "Il aime manger des fruits.",
+        "Nous allons manger à midi."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -40,7 +43,10 @@
       "word": "parler",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle veut parler français.",
+      "examples": [
+        "Elle veut parler français.",
+        "Il faut parler plus lentement."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -49,7 +55,10 @@
       "word": "danser",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Ils vont danser ce soir.",
+      "examples": [
+        "Ils vont danser ce soir.",
+        "Elle aime danser avec ses amis."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -58,7 +67,10 @@
       "word": "chanter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Les enfants aiment chanter.",
+      "examples": [
+        "Les enfants aiment chanter.",
+        "Nous allons chanter une chanson."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -67,7 +79,10 @@
       "word": "jouer",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il veut jouer dehors.",
+      "examples": [
+        "Il veut jouer dehors.",
+        "Les enfants aiment jouer aux cartes."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -76,7 +91,10 @@
       "word": "marcher",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut marcher doucement.",
+      "examples": [
+        "Il faut marcher doucement.",
+        "Je vais marcher jusqu'au marché."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -85,7 +103,10 @@
       "word": "regarder",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle veut regarder le film.",
+      "examples": [
+        "Elle veut regarder le film.",
+        "Nous allons regarder les photos."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -94,7 +115,10 @@
       "word": "écouter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut écouter la consigne.",
+      "examples": [
+        "Il faut écouter la consigne.",
+        "Elle aime écouter la radio."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -103,7 +127,10 @@
       "word": "travailler",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il va travailler demain.",
+      "examples": [
+        "Il va travailler demain.",
+        "Elle va travailler à la maison."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -112,7 +139,10 @@
       "word": "habiter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il veut habiter près du parc.",
+      "examples": [
+        "Il veut habiter près du parc.",
+        "Nous voulons habiter dans un village."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -121,7 +151,10 @@
       "word": "demander",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il veut demander de l'aide.",
+      "examples": [
+        "Il veut demander de l'aide.",
+        "Je vais demander le prix."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -130,7 +163,10 @@
       "word": "trouver",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Je vais trouver la clé.",
+      "examples": [
+        "Je vais trouver la clé.",
+        "Il faut trouver une place."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -139,7 +175,10 @@
       "word": "donner",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut donner un billet.",
+      "examples": [
+        "Il faut donner un billet.",
+        "Elle va donner un livre à son frère."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -148,7 +187,10 @@
       "word": "garder",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle veut garder le secret.",
+      "examples": [
+        "Elle veut garder le secret.",
+        "Il faut garder la facture."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -157,7 +199,10 @@
       "word": "porter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il peut porter le sac.",
+      "examples": [
+        "Il peut porter le sac.",
+        "Elle aime porter une robe bleue."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -166,7 +211,10 @@
       "word": "monter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut monter les escaliers.",
+      "examples": [
+        "Il faut monter les escaliers.",
+        "Nous allons monter dans le train."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -175,7 +223,10 @@
       "word": "tomber",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Attention, tu peux tomber.",
+      "examples": [
+        "Attention, tu peux tomber.",
+        "La feuille va tomber."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -184,7 +235,10 @@
       "word": "rentrer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il va rentrer tard.",
+      "examples": [
+        "Il va rentrer tard.",
+        "Nous devons rentrer avant la nuit."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -193,7 +247,10 @@
       "word": "entrer",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle vient d'entrer.",
+      "examples": [
+        "Elle vient d'entrer.",
+        "Vous pouvez entrer maintenant."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -202,7 +259,10 @@
       "word": "chercher",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Il veut chercher ses clés.",
+      "examples": [
+        "Il veut chercher ses clés.",
+        "Je vais chercher du pain."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -211,7 +271,10 @@
       "word": "acheter",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle va acheter du pain.",
+      "examples": [
+        "Elle va acheter du pain.",
+        "Il faut acheter des légumes."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -220,7 +283,10 @@
       "word": "oublier",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il ne faut pas oublier le livre.",
+      "examples": [
+        "Il ne faut pas oublier le livre.",
+        "Je ne veux pas oublier ton nom."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -229,7 +295,10 @@
       "word": "essayer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il veut essayer ce manteau.",
+      "examples": [
+        "Il veut essayer ce manteau.",
+        "Tu peux essayer cette chaise."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -238,7 +307,10 @@
       "word": "envoyer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle va envoyer une lettre.",
+      "examples": [
+        "Elle va envoyer une lettre.",
+        "Il va envoyer un message."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -247,7 +319,10 @@
       "word": "changer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut changer de train.",
+      "examples": [
+        "Il faut changer de train.",
+        "Il faut changer les draps."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -256,7 +331,10 @@
       "word": "partager",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Ils veulent partager le gâteau.",
+      "examples": [
+        "Ils veulent partager le gâteau.",
+        "Nous allons partager une pizza."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -265,7 +343,10 @@
       "word": "expliquer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Le guide va expliquer la visite.",
+      "examples": [
+        "Le guide va expliquer la visite.",
+        "Je peux expliquer la règle."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -274,7 +355,10 @@
       "word": "espérer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut espérer le beau temps.",
+      "examples": [
+        "Il faut espérer le beau temps.",
+        "Nous pouvons espérer un beau printemps."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -283,7 +367,10 @@
       "word": "préférer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle semble préférer le thé.",
+      "examples": [
+        "Elle semble préférer le thé.",
+        "Ils vont préférer le menu simple."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -292,7 +379,10 @@
       "word": "répéter",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Le professeur va répéter la phrase.",
+      "examples": [
+        "Le professeur va répéter la phrase.",
+        "Il faut répéter le numéro."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -301,7 +391,10 @@
       "word": "visiter",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Ils veulent visiter le musée.",
+      "examples": [
+        "Ils veulent visiter le musée.",
+        "Nous allons visiter la cathédrale."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -310,7 +403,10 @@
       "word": "profiter",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut profiter du soleil.",
+      "examples": [
+        "Il faut profiter du soleil.",
+        "Il faut profiter du week-end."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -319,7 +415,10 @@
       "word": "décider",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle doit décider ce soir.",
+      "examples": [
+        "Elle doit décider ce soir.",
+        "Nous allons décider demain matin."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -328,7 +427,10 @@
       "word": "éviter",
       "level": 3,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut éviter la foule.",
+      "examples": [
+        "Il faut éviter la foule.",
+        "Il faut éviter ce chemin."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -337,7 +439,10 @@
       "word": "terminer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il vient de terminer son travail.",
+      "examples": [
+        "Il vient de terminer son travail.",
+        "Elle veut terminer son livre."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -346,7 +451,10 @@
       "word": "préparer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle va préparer le repas.",
+      "examples": [
+        "Elle va préparer le repas.",
+        "Nous allons préparer le petit déjeuner."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -355,7 +463,10 @@
       "word": "réserver",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut réserver une table.",
+      "examples": [
+        "Il faut réserver une table.",
+        "Je vais réserver deux places."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -364,7 +475,10 @@
       "word": "présenter",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il va présenter son projet.",
+      "examples": [
+        "Il va présenter son projet.",
+        "Elle va présenter sa carte."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -373,7 +487,10 @@
       "word": "continuer",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut continuer jusqu'au bout.",
+      "examples": [
+        "Il faut continuer jusqu'au bout.",
+        "Vous pouvez continuer la lecture."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -382,7 +499,10 @@
       "word": "commencer",
       "level": 1,
       "category": "BRITISH_ENDINGS",
-      "example": "Le film va commencer.",
+      "examples": [
+        "Le film va commencer.",
+        "Nous allons commencer le repas."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -391,7 +511,10 @@
       "word": "féliciter",
       "level": 3,
       "category": "BRITISH_ENDINGS",
-      "example": "Il faut féliciter les gagnants.",
+      "examples": [
+        "Il faut féliciter les gagnants.",
+        "Je veux féliciter ma sœur."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -400,7 +523,10 @@
       "word": "remercier",
       "level": 2,
       "category": "BRITISH_ENDINGS",
-      "example": "Elle vient de remercier le guide.",
+      "examples": [
+        "Elle vient de remercier le guide.",
+        "Il faut remercier les voisins."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -409,7 +535,10 @@
       "word": "belle",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Quelle belle journée !",
+      "examples": [
+        "Quelle belle journée !",
+        "La vue est belle depuis la fenêtre."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -418,7 +547,10 @@
       "word": "ville",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "La ville est calme le soir.",
+      "examples": [
+        "La ville est calme le soir.",
+        "Nous aimons la ville en automne."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -427,7 +559,10 @@
       "word": "pomme",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il mange une pomme.",
+      "examples": [
+        "Il mange une pomme.",
+        "Je coupe une pomme pour le dessert."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -436,7 +571,10 @@
       "word": "homme",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Cet homme attend le bus.",
+      "examples": [
+        "Cet homme attend le bus.",
+        "Le vieil homme marche lentement."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -445,7 +583,10 @@
       "word": "femme",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "La femme lit un livre.",
+      "examples": [
+        "La femme lit un livre.",
+        "Cette femme est médecin."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -454,7 +595,10 @@
       "word": "classe",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "La classe commence à neuf heures.",
+      "examples": [
+        "La classe commence à neuf heures.",
+        "Il y a vingt élèves dans la classe."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -463,7 +607,10 @@
       "word": "lettre",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Je vais écrire une lettre.",
+      "examples": [
+        "Je vais écrire une lettre.",
+        "Il faut poster cette lettre."
+      ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
     },
@@ -472,7 +619,10 @@
       "word": "appeler",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Je vais appeler ma sœur.",
+      "examples": [
+        "Je vais appeler ma sœur.",
+        "Je dois appeler le plombier."
+      ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
     },
@@ -481,7 +631,10 @@
       "word": "apporter",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut apporter un gâteau.",
+      "examples": [
+        "Il faut apporter un gâteau.",
+        "Tu peux apporter ton sac."
+      ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
     },
@@ -490,7 +643,10 @@
       "word": "apprendre",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Elle veut apprendre le français.",
+      "examples": [
+        "Elle veut apprendre le français.",
+        "Je veux apprendre à nager."
+      ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
     },
@@ -499,7 +655,10 @@
       "word": "arriver",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Le train va arriver.",
+      "examples": [
+        "Le train va arriver.",
+        "Nous allons arriver avant midi."
+      ],
       "hint": "Deux r au milieu.",
       "tricky": "double r"
     },
@@ -508,7 +667,10 @@
       "word": "erreur",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il y a une erreur sur la note.",
+      "examples": [
+        "Il y a une erreur sur la note.",
+        "Il faut corriger cette erreur."
+      ],
       "hint": "Deux r au milieu.",
       "tricky": "double r"
     },
@@ -517,7 +679,10 @@
       "word": "ballon",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "L'enfant lance un ballon.",
+      "examples": [
+        "L'enfant lance un ballon.",
+        "Le chien court après le ballon."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -526,7 +691,10 @@
       "word": "bonne",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "C'est une bonne idée.",
+      "examples": [
+        "C'est une bonne idée.",
+        "La soupe est bonne ce soir."
+      ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
     },
@@ -535,7 +703,10 @@
       "word": "année",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il part pour une année entière.",
+      "examples": [
+        "Il part pour une année entière.",
+        "Cette année, nous restons en France."
+      ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
     },
@@ -544,7 +715,10 @@
       "word": "soirée",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "La soirée finit tard.",
+      "examples": [
+        "La soirée finit tard.",
+        "Nous passons une belle soirée."
+      ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
     },
@@ -553,7 +727,10 @@
       "word": "journée",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Bonne journée à tous !",
+      "examples": [
+        "Bonne journée à tous !",
+        "La journée commence tôt."
+      ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
     },
@@ -562,7 +739,10 @@
       "word": "idée",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "J'ai une idée simple.",
+      "examples": [
+        "J'ai une idée simple.",
+        "Quelle est ton idée ?"
+      ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
     },
@@ -571,7 +751,10 @@
       "word": "difficile",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Cet exercice est difficile.",
+      "examples": [
+        "Cet exercice est difficile.",
+        "Le choix est difficile."
+      ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
     },
@@ -580,7 +763,10 @@
       "word": "effort",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Fais un petit effort.",
+      "examples": [
+        "Fais un petit effort.",
+        "Le résultat vaut cet effort."
+      ],
       "hint": "Deux f au début.",
       "tricky": "double f"
     },
@@ -589,7 +775,10 @@
       "word": "offrir",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Je veux offrir un cadeau.",
+      "examples": [
+        "Je veux offrir un cadeau.",
+        "Elle va offrir des fleurs à sa mère."
+      ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
     },
@@ -598,7 +787,10 @@
       "word": "souffrir",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il ne veut pas souffrir.",
+      "examples": [
+        "Il ne veut pas souffrir.",
+        "Il commence à souffrir du dos."
+      ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
     },
@@ -607,7 +799,10 @@
       "word": "tasse",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il boit une tasse de thé.",
+      "examples": [
+        "Il boit une tasse de thé.",
+        "Je pose la tasse sur la table."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -616,7 +811,10 @@
       "word": "pousser",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut pousser la porte.",
+      "examples": [
+        "Il faut pousser la porte.",
+        "Il faut pousser la table."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -625,7 +823,10 @@
       "word": "passer",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Je vais passer te voir.",
+      "examples": [
+        "Je vais passer te voir.",
+        "Nous allons passer le week-end à la mer."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -634,7 +835,10 @@
       "word": "casser",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Ne va pas casser le verre.",
+      "examples": [
+        "Ne va pas casser le verre.",
+        "La branche peut casser avec le vent."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -643,7 +847,10 @@
       "word": "laisser",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut laisser un message.",
+      "examples": [
+        "Il faut laisser un message.",
+        "Tu peux laisser ton manteau ici."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -652,7 +859,10 @@
       "word": "réussir",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Elle veut réussir son examen.",
+      "examples": [
+        "Elle veut réussir son examen.",
+        "Nous allons réussir ce projet."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -661,7 +871,10 @@
       "word": "possible",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "C'est possible pour demain.",
+      "examples": [
+        "C'est possible pour demain.",
+        "Est-il possible de payer par carte ?"
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -670,7 +883,10 @@
       "word": "nécessaire",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il est nécessaire de réserver.",
+      "examples": [
+        "Il est nécessaire de réserver.",
+        "Cette carte est nécessaire pour entrer."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -679,7 +895,10 @@
       "word": "adresse",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Donne-moi ton adresse.",
+      "examples": [
+        "Donne-moi ton adresse.",
+        "Écris l'adresse sur l'enveloppe."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -688,7 +907,10 @@
       "word": "presse",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "La presse parle de la fête.",
+      "examples": [
+        "La presse parle de la fête.",
+        "Il lit la presse chaque matin."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -697,7 +919,10 @@
       "word": "salle",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "La salle est grande.",
+      "examples": [
+        "La salle est grande.",
+        "La salle de bains est propre."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -706,7 +931,10 @@
       "word": "balle",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il lance la balle.",
+      "examples": [
+        "Il lance la balle.",
+        "Les enfants jouent avec une balle."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -715,7 +943,10 @@
       "word": "colline",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "La maison est sur la colline.",
+      "examples": [
+        "La maison est sur la colline.",
+        "Nous montons la colline à pied."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -724,7 +955,10 @@
       "word": "bouteille",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "La bouteille est vide.",
+      "examples": [
+        "La bouteille est vide.",
+        "Il apporte une bouteille d'eau."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -733,7 +967,10 @@
       "word": "feuille",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Une feuille tombe de l'arbre.",
+      "examples": [
+        "Une feuille tombe de l'arbre.",
+        "Il écrit sur une feuille blanche."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -742,7 +979,10 @@
       "word": "accueil",
       "level": 3,
       "category": "DOUBLE_LETTERS",
-      "example": "L'accueil ouvre à huit heures.",
+      "examples": [
+        "L'accueil ouvre à huit heures.",
+        "Le bureau d'accueil est à droite."
+      ],
       "hint": "Deux c au début.",
       "tricky": "double c"
     },
@@ -751,7 +991,10 @@
       "word": "occuper",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il va occuper la grande table.",
+      "examples": [
+        "Il va occuper la grande table.",
+        "Cette table peut occuper six personnes."
+      ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
     },
@@ -760,7 +1003,10 @@
       "word": "succès",
       "level": 3,
       "category": "DOUBLE_LETTERS",
-      "example": "Le spectacle a eu du succès.",
+      "examples": [
+        "Le spectacle a eu du succès.",
+        "La fête a eu un grand succès."
+      ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
     },
@@ -769,7 +1015,10 @@
       "word": "accent",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il parle avec un accent du nord.",
+      "examples": [
+        "Il parle avec un accent du nord.",
+        "Son accent est facile à comprendre."
+      ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
     },
@@ -778,7 +1027,10 @@
       "word": "additionner",
       "level": 3,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut additionner les deux nombres.",
+      "examples": [
+        "Il faut additionner les deux nombres.",
+        "Il faut additionner ces deux prix."
+      ],
       "hint": "Deux d au milieu.",
       "tricky": "double d"
     },
@@ -787,7 +1039,10 @@
       "word": "commande",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "La commande arrive demain.",
+      "examples": [
+        "La commande arrive demain.",
+        "Je passe une commande au restaurant."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -796,7 +1051,10 @@
       "word": "annuler",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut annuler la réunion.",
+      "examples": [
+        "Il faut annuler la réunion.",
+        "Nous devons annuler la sortie."
+      ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
     },
@@ -805,7 +1063,10 @@
       "word": "nettoyer",
       "level": 2,
       "category": "DOUBLE_LETTERS",
-      "example": "Je vais nettoyer la cuisine.",
+      "examples": [
+        "Je vais nettoyer la cuisine.",
+        "Il faut nettoyer la table."
+      ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
     },
@@ -814,7 +1075,10 @@
       "word": "attendre",
       "level": 1,
       "category": "DOUBLE_LETTERS",
-      "example": "Il faut attendre le bus.",
+      "examples": [
+        "Il faut attendre le bus.",
+        "Je vais attendre devant la porte."
+      ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
     },
@@ -823,7 +1087,10 @@
       "word": "beaucoup",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il a beaucoup de livres.",
+      "examples": [
+        "Il a beaucoup de livres.",
+        "Elle travaille beaucoup cette semaine."
+      ],
       "hint": "Souvent suivi de « de ».",
       "tricky": "eau au début"
     },
@@ -832,7 +1099,10 @@
       "word": "toujours",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Elle arrive toujours à l'heure.",
+      "examples": [
+        "Elle arrive toujours à l'heure.",
+        "Il garde toujours son parapluie."
+      ],
       "hint": "Mot invariable qui finit par s.",
       "tricky": "s final"
     },
@@ -841,7 +1111,10 @@
       "word": "pourquoi",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Dis-moi pourquoi tu ris.",
+      "examples": [
+        "Dis-moi pourquoi tu ris.",
+        "Je sais pourquoi il est parti."
+      ],
       "hint": "Demande une cause.",
       "tricky": "pour plus quoi"
     },
@@ -850,7 +1123,10 @@
       "word": "maintenant",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Je pars maintenant.",
+      "examples": [
+        "Je pars maintenant.",
+        "Il faut partir maintenant."
+      ],
       "hint": "Veut dire tout de suite.",
       "tricky": "main plus tenant"
     },
@@ -859,7 +1135,10 @@
       "word": "quelque",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Donne-moi quelque chose.",
+      "examples": [
+        "Donne-moi quelque chose.",
+        "J'ai quelque chose pour toi."
+      ],
       "hint": "Souvent devant « chose ».",
       "tricky": "quel plus que"
     },
@@ -868,7 +1147,10 @@
       "word": "chacun",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il faut que chacun apporte un plat.",
+      "examples": [
+        "Il faut que chacun apporte un plat.",
+        "Nous avons chacun un billet."
+      ],
       "hint": "Chaque personne.",
       "tricky": "un à la fin"
     },
@@ -877,7 +1159,10 @@
       "word": "entre",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Le livre est entre nous deux.",
+      "examples": [
+        "Le livre est entre nous deux.",
+        "Il y a un grand arbre entre les maisons."
+      ],
       "hint": "Au milieu de deux choses.",
       "tricky": "e muet final"
     },
@@ -886,7 +1171,10 @@
       "word": "encore",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Tu veux encore du thé ?",
+      "examples": [
+        "Tu veux encore du thé ?",
+        "Il reste encore du gâteau."
+      ],
       "hint": "Une fois de plus.",
       "tricky": "enc plus ore"
     },
@@ -895,7 +1183,10 @@
       "word": "jamais",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il ne boit jamais de café.",
+      "examples": [
+        "Il ne boit jamais de café.",
+        "Elle n'oublie jamais son sac."
+      ],
       "hint": "Mot négatif.",
       "tricky": "jam plus ais"
     },
@@ -904,7 +1195,10 @@
       "word": "depuis",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il pleut depuis ce matin.",
+      "examples": [
+        "Il pleut depuis ce matin.",
+        "Je connais Marie depuis longtemps."
+      ],
       "hint": "Marque le début dans le temps.",
       "tricky": "de plus puis"
     },
@@ -913,7 +1207,10 @@
       "word": "pendant",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Elle lit pendant le trajet.",
+      "examples": [
+        "Elle lit pendant le trajet.",
+        "Il travaille pendant la nuit."
+      ],
       "hint": "Durée d'une action.",
       "tricky": "pen plus dant"
     },
@@ -922,7 +1219,10 @@
       "word": "ensuite",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Finis ton travail, ensuite tu sors.",
+      "examples": [
+        "Finis ton travail, ensuite tu sors.",
+        "Nous prenons le café, ensuite nous partons."
+      ],
       "hint": "Après cela.",
       "tricky": "en plus suite"
     },
@@ -931,7 +1231,10 @@
       "word": "puis",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Je mange, puis je sors.",
+      "examples": [
+        "Je mange, puis je sors.",
+        "Il ouvre la boîte, puis il rit."
+      ],
       "hint": "Mot de liaison qui finit par s.",
       "tricky": "p-u-i-s"
     },
@@ -940,7 +1243,10 @@
       "word": "aussi",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Moi aussi, je viens.",
+      "examples": [
+        "Moi aussi, je viens.",
+        "Elle parle aussi anglais."
+      ],
       "hint": "Veut dire également.",
       "tricky": "au plus ssi"
     },
@@ -949,7 +1255,10 @@
       "word": "très",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il fait très froid.",
+      "examples": [
+        "Il fait très froid.",
+        "Le thé est très chaud."
+      ],
       "hint": "Accent grave sur le e.",
       "tricky": "accent grave"
     },
@@ -958,7 +1267,10 @@
       "word": "après",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "On se voit après le repas.",
+      "examples": [
+        "On se voit après le repas.",
+        "Nous sortons après le dîner."
+      ],
       "hint": "Indique ce qui suit.",
       "tricky": "accent grave sur le e"
     },
@@ -967,7 +1279,10 @@
       "word": "avant",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Viens avant huit heures.",
+      "examples": [
+        "Viens avant huit heures.",
+        "Il faut payer avant de partir."
+      ],
       "hint": "Contraire de après.",
       "tricky": "a plus vant"
     },
@@ -976,7 +1291,10 @@
       "word": "dehors",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Les enfants jouent dehors.",
+      "examples": [
+        "Les enfants jouent dehors.",
+        "Le chien dort dehors."
+      ],
       "hint": "Contraire de dedans.",
       "tricky": "de plus hors"
     },
@@ -985,7 +1303,10 @@
       "word": "dedans",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Le chat reste dedans.",
+      "examples": [
+        "Le chat reste dedans.",
+        "Il fait chaud dedans en hiver."
+      ],
       "hint": "Contraire de dehors.",
       "tricky": "de plus dans"
     },
@@ -994,7 +1315,10 @@
       "word": "demain",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "À demain matin !",
+      "examples": [
+        "À demain matin !",
+        "Nous partons demain à midi."
+      ],
       "hint": "Le jour qui suit.",
       "tricky": "de plus main"
     },
@@ -1003,7 +1327,10 @@
       "word": "hier",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Je l'ai vu hier.",
+      "examples": [
+        "Je l'ai vu hier.",
+        "Il a plu hier soir."
+      ],
       "hint": "Le jour qui précède.",
       "tricky": "h aspiré"
     },
@@ -1012,7 +1339,10 @@
       "word": "bientôt",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "La pluie va bientôt cesser.",
+      "examples": [
+        "La pluie va bientôt cesser.",
+        "Le printemps arrive bientôt."
+      ],
       "hint": "Dans peu de temps.",
       "tricky": "accent circonflexe"
     },
@@ -1021,7 +1351,10 @@
       "word": "souvent",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Je viens souvent ici.",
+      "examples": [
+        "Je viens souvent ici.",
+        "Nous allons souvent au marché."
+      ],
       "hint": "Fréquemment.",
       "tricky": "sou plus vent"
     },
@@ -1030,7 +1363,10 @@
       "word": "parfois",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il pleut parfois en été.",
+      "examples": [
+        "Il pleut parfois en été.",
+        "Je bois parfois du thé le soir."
+      ],
       "hint": "Quelquefois.",
       "tricky": "par plus fois"
     },
@@ -1039,7 +1375,10 @@
       "word": "presque",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il est presque midi.",
+      "examples": [
+        "Il est presque midi.",
+        "Le travail est presque fini."
+      ],
       "hint": "Il ne manque pas grand-chose.",
       "tricky": "pres plus que"
     },
@@ -1048,7 +1387,10 @@
       "word": "vraiment",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "C'est vraiment délicieux.",
+      "examples": [
+        "C'est vraiment délicieux.",
+        "Elle est vraiment contente ce matin."
+      ],
       "hint": "Pour insister.",
       "tricky": "vrai plus ment"
     },
@@ -1057,7 +1399,10 @@
       "word": "surtout",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Ne sois pas en retard, surtout.",
+      "examples": [
+        "Ne sois pas en retard, surtout.",
+        "Il faut surtout fermer la porte."
+      ],
       "hint": "Avant tout.",
       "tricky": "sur plus tout"
     },
@@ -1066,7 +1411,10 @@
       "word": "pourtant",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il est petit, pourtant il porte tout.",
+      "examples": [
+        "Il est petit, pourtant il porte tout.",
+        "Il fait froid, pourtant nous sortons."
+      ],
       "hint": "Marque l'opposition.",
       "tricky": "pour plus tant"
     },
@@ -1075,7 +1423,10 @@
       "word": "cependant",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Le magasin ferme tôt, cependant.",
+      "examples": [
+        "Le magasin ferme tôt, cependant.",
+        "Le chemin est long, cependant il est agréable."
+      ],
       "hint": "Marque le contraste.",
       "tricky": "ce plus pendant"
     },
@@ -1084,7 +1435,10 @@
       "word": "heureusement",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Le bus arrive, heureusement.",
+      "examples": [
+        "Le bus arrive, heureusement.",
+        "Personne n'est blessé, heureusement."
+      ],
       "hint": "Marque une bonne nouvelle.",
       "tricky": "heureux plus ment"
     },
@@ -1093,7 +1447,10 @@
       "word": "malheureusement",
       "level": 3,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il pleut, malheureusement.",
+      "examples": [
+        "Il pleut, malheureusement.",
+        "Le match est annulé, malheureusement."
+      ],
       "hint": "Marque une mauvaise nouvelle.",
       "tricky": "mal plus heureux plus ment"
     },
@@ -1102,7 +1459,10 @@
       "word": "évidemment",
       "level": 3,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il a, évidemment, oublié.",
+      "examples": [
+        "Il a, évidemment, oublié.",
+        "Nous acceptons l'invitation, évidemment."
+      ],
       "hint": "Cela va de soi.",
       "tricky": "accent aigu"
     },
@@ -1111,7 +1471,10 @@
       "word": "rarement",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il sort rarement le soir.",
+      "examples": [
+        "Il sort rarement le soir.",
+        "Elle regarde rarement la télévision."
+      ],
       "hint": "Peu de fois.",
       "tricky": "rare plus ment"
     },
@@ -1120,7 +1483,10 @@
       "word": "tellement",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Il est tellement gentil.",
+      "examples": [
+        "Il est tellement gentil.",
+        "Il pleut tellement ce matin."
+      ],
       "hint": "Si fort, à ce point.",
       "tricky": "telle plus ment"
     },
@@ -1129,7 +1495,10 @@
       "word": "finalement",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Nous restons ici, finalement.",
+      "examples": [
+        "Nous restons ici, finalement.",
+        "Il a finalement trouvé la clé."
+      ],
       "hint": "À la fin.",
       "tricky": "final plus e plus ment"
     },
@@ -1138,7 +1507,10 @@
       "word": "simplement",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Réponds simplement à la lettre.",
+      "examples": [
+        "Réponds simplement à la lettre.",
+        "Il faut simplement signer ici."
+      ],
       "hint": "De façon simple.",
       "tricky": "simple plus ment"
     },
@@ -1147,7 +1519,10 @@
       "word": "derrière",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Le jardin est derrière la maison.",
+      "examples": [
+        "Le jardin est derrière la maison.",
+        "Le chat dort derrière le canapé."
+      ],
       "hint": "Contraire de devant.",
       "tricky": "r plus ière"
     },
@@ -1156,7 +1531,10 @@
       "word": "devant",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Attends-moi devant la porte.",
+      "examples": [
+        "Attends-moi devant la porte.",
+        "La voiture est devant la maison."
+      ],
       "hint": "Contraire de derrière.",
       "tricky": "de plus vant"
     },
@@ -1165,7 +1543,10 @@
       "word": "ensemble",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Nous chantons ensemble.",
+      "examples": [
+        "Nous chantons ensemble.",
+        "Nous préparons le repas ensemble."
+      ],
       "hint": "Avec les autres.",
       "tricky": "en plus semble"
     },
@@ -1174,7 +1555,10 @@
       "word": "combien",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Sais-tu combien coûte ce pain ?",
+      "examples": [
+        "Sais-tu combien coûte ce pain ?",
+        "Il demande combien coûtent les billets."
+      ],
       "hint": "Demande une quantité.",
       "tricky": "com plus bien"
     },
@@ -1183,7 +1567,10 @@
       "word": "merci",
       "level": 1,
       "category": "EVERYDAY_TRICKY",
-      "example": "Un grand merci pour le thé.",
+      "examples": [
+        "Un grand merci pour le thé.",
+        "Je dis merci au chauffeur."
+      ],
       "hint": "Mot de politesse.",
       "tricky": "c final"
     },
@@ -1192,7 +1579,10 @@
       "word": "ailleurs",
       "level": 2,
       "category": "EVERYDAY_TRICKY",
-      "example": "Nous cherchons un logement ailleurs.",
+      "examples": [
+        "Nous cherchons un logement ailleurs.",
+        "Il cherche du travail ailleurs."
+      ],
       "hint": "Dans un autre endroit.",
       "tricky": "ail plus leurs"
     },
@@ -1201,7 +1591,10 @@
       "word": "rouge",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "La pomme est rouge.",
+      "examples": [
+        "La pomme est rouge.",
+        "Elle porte un manteau rouge."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou au milieu"
     },
@@ -1210,7 +1603,10 @@
       "word": "jour",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Le jour se lève.",
+      "examples": [
+        "Le jour se lève.",
+        "Nous partons le jour même."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1219,7 +1615,10 @@
       "word": "bonjour",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Dis bonjour à ta voisine.",
+      "examples": [
+        "Dis bonjour à ta voisine.",
+        "Je dis bonjour au gardien."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1228,7 +1627,10 @@
       "word": "courir",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il aime courir le matin.",
+      "examples": [
+        "Il aime courir le matin.",
+        "Il faut courir pour prendre le bus."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1237,7 +1639,10 @@
       "word": "pour",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Ce cadeau est pour toi.",
+      "examples": [
+        "Ce cadeau est pour toi.",
+        "Il travaille pour une petite entreprise."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1246,7 +1651,10 @@
       "word": "mourir",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "La plante va mourir sans eau.",
+      "examples": [
+        "La plante va mourir sans eau.",
+        "Les fleurs vont mourir sans eau."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1255,7 +1663,10 @@
       "word": "nourrir",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il faut nourrir le chat.",
+      "examples": [
+        "Il faut nourrir le chat.",
+        "Elle va nourrir les oiseaux."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1264,7 +1675,10 @@
       "word": "pouvoir",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Je veux pouvoir venir.",
+      "examples": [
+        "Je veux pouvoir venir.",
+        "Je veux pouvoir partir tôt."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1273,7 +1687,10 @@
       "word": "vouloir",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il faut vouloir réussir.",
+      "examples": [
+        "Il faut vouloir réussir.",
+        "Ils vont vouloir un autre essai."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1282,7 +1699,10 @@
       "word": "douze",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il a douze billes.",
+      "examples": [
+        "Il a douze billes.",
+        "Le gâteau coûte douze euros."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1291,7 +1711,10 @@
       "word": "pouce",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il se coupe le pouce.",
+      "examples": [
+        "Il se coupe le pouce.",
+        "Il donne un coup de pouce à son frère."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1300,7 +1723,10 @@
       "word": "bouche",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Ferme la bouche en mangeant.",
+      "examples": [
+        "Ferme la bouche en mangeant.",
+        "Il a la bouche sèche."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1309,7 +1735,10 @@
       "word": "douche",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il prend une douche le matin.",
+      "examples": [
+        "Il prend une douche le matin.",
+        "Il faut réparer la douche."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1318,7 +1747,10 @@
       "word": "bougie",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Allume une bougie sur la table.",
+      "examples": [
+        "Allume une bougie sur la table.",
+        "La bougie éclaire la chambre."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1327,7 +1759,10 @@
       "word": "boulevard",
       "level": 3,
       "category": "OUGH_WORDS",
-      "example": "La banque est sur le boulevard.",
+      "examples": [
+        "La banque est sur le boulevard.",
+        "Le bus longe le boulevard."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1336,7 +1771,10 @@
       "word": "bouquet",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il offre un bouquet de fleurs.",
+      "examples": [
+        "Il offre un bouquet de fleurs.",
+        "Le bouquet est sur la table."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1345,7 +1783,10 @@
       "word": "boutique",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "La boutique ouvre à neuf heures.",
+      "examples": [
+        "La boutique ouvre à neuf heures.",
+        "La boutique vend des chaussures."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1354,7 +1795,10 @@
       "word": "boule",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "L'enfant lance une boule de neige.",
+      "examples": [
+        "L'enfant lance une boule de neige.",
+        "L'enfant tient une boule de glace."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1363,7 +1807,10 @@
       "word": "poudre",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il ajoute de la poudre de cacao.",
+      "examples": [
+        "Il ajoute de la poudre de cacao.",
+        "Le sucre en poudre est dans le placard."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1372,7 +1819,10 @@
       "word": "poule",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "La poule picore dans la cour.",
+      "examples": [
+        "La poule picore dans la cour.",
+        "La poule reste près de la ferme."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1381,7 +1831,10 @@
       "word": "poupée",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "La petite fille tient une poupée.",
+      "examples": [
+        "La petite fille tient une poupée.",
+        "La poupée est sur le lit."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1390,7 +1843,10 @@
       "word": "route",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "La route est longue.",
+      "examples": [
+        "La route est longue.",
+        "La route traverse la forêt."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1399,7 +1855,10 @@
       "word": "roue",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "La roue du vélo tourne.",
+      "examples": [
+        "La roue du vélo tourne.",
+        "Il change une roue de vélo."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1408,7 +1867,10 @@
       "word": "rouleau",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Prends un rouleau de papier.",
+      "examples": [
+        "Prends un rouleau de papier.",
+        "Il peint le mur avec un rouleau."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1417,7 +1879,10 @@
       "word": "rougeur",
       "level": 3,
       "category": "OUGH_WORDS",
-      "example": "Une rougeur apparaît sur sa joue.",
+      "examples": [
+        "Une rougeur apparaît sur sa joue.",
+        "Une légère rougeur couvre son visage."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1426,7 +1891,10 @@
       "word": "coutume",
       "level": 3,
       "category": "OUGH_WORDS",
-      "example": "C'est une vieille coutume locale.",
+      "examples": [
+        "C'est une vieille coutume locale.",
+        "Il faut respecter cette coutume."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1435,7 +1903,10 @@
       "word": "culture",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "La culture locale est riche.",
+      "examples": [
+        "La culture locale est riche.",
+        "La culture du blé est importante ici."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1444,7 +1915,10 @@
       "word": "fourchette",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il mange avec une fourchette.",
+      "examples": [
+        "Il mange avec une fourchette.",
+        "La fourchette est à côté de l'assiette."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1453,7 +1927,10 @@
       "word": "fournir",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Le magasin peut fournir le pain.",
+      "examples": [
+        "Le magasin peut fournir le pain.",
+        "Il faut fournir un justificatif."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1462,7 +1939,10 @@
       "word": "retour",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il est de retour demain.",
+      "examples": [
+        "Il est de retour demain.",
+        "Nous attendons le retour du printemps."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1471,7 +1951,10 @@
       "word": "autour",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Les enfants jouent autour de la table.",
+      "examples": [
+        "Les enfants jouent autour de la table.",
+        "Il y a des fleurs autour de la maison."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1480,7 +1963,10 @@
       "word": "tourner",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Il faut tourner à droite.",
+      "examples": [
+        "Il faut tourner à droite.",
+        "La roue va tourner."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1489,7 +1975,10 @@
       "word": "sourire",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "Elle a un grand sourire.",
+      "examples": [
+        "Elle a un grand sourire.",
+        "Il répond avec un sourire."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1498,7 +1987,10 @@
       "word": "souvenir",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "J'ai un bon souvenir de ce jour.",
+      "examples": [
+        "J'ai un bon souvenir de ce jour.",
+        "Il garde un souvenir de son voyage."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1507,7 +1999,10 @@
       "word": "secours",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Appelle les secours tout de suite.",
+      "examples": [
+        "Appelle les secours tout de suite.",
+        "Le poste de secours est sur la plage."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1516,7 +2011,10 @@
       "word": "discours",
       "level": 3,
       "category": "OUGH_WORDS",
-      "example": "Son discours a plu à tous.",
+      "examples": [
+        "Son discours a plu à tous.",
+        "Il prépare un discours pour demain."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1525,7 +2023,10 @@
       "word": "secouer",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il faut secouer la bouteille.",
+      "examples": [
+        "Il faut secouer la bouteille.",
+        "Il faut secouer le tapis."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1534,7 +2035,10 @@
       "word": "couloir",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Le couloir est éclairé.",
+      "examples": [
+        "Le couloir est éclairé.",
+        "Les chaises sont dans le couloir."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1543,7 +2047,10 @@
       "word": "couleur",
       "level": 1,
       "category": "OUGH_WORDS",
-      "example": "La couleur du ciel change.",
+      "examples": [
+        "La couleur du ciel change.",
+        "Cette couleur te va bien."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1552,7 +2059,10 @@
       "word": "courage",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Il faut du courage pour continuer.",
+      "examples": [
+        "Il faut du courage pour continuer.",
+        "Elle accepte avec courage."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1561,7 +2071,10 @@
       "word": "doux",
       "level": 2,
       "category": "OUGH_WORDS",
-      "example": "Le pain est doux ce matin.",
+      "examples": [
+        "Le pain est doux ce matin.",
+        "Le pull est doux et chaud."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1570,7 +2083,10 @@
       "word": "velours",
       "level": 3,
       "category": "OUGH_WORDS",
-      "example": "Le fauteuil est en velours.",
+      "examples": [
+        "Le fauteuil est en velours.",
+        "La robe est en velours bleu."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1579,7 +2095,10 @@
       "word": "neige",
       "level": 1,
       "category": "EI_IE",
-      "example": "La neige tombe doucement.",
+      "examples": [
+        "La neige tombe doucement.",
+        "Il y a de la neige sur les toits."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1588,7 +2107,10 @@
       "word": "seize",
       "level": 1,
       "category": "EI_IE",
-      "example": "Il a seize ans.",
+      "examples": [
+        "Il a seize ans.",
+        "La salle contient seize tables."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1597,7 +2119,10 @@
       "word": "reine",
       "level": 2,
       "category": "EI_IE",
-      "example": "La reine visite la ville.",
+      "examples": [
+        "La reine visite la ville.",
+        "La reine habite au château."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1606,7 +2131,10 @@
       "word": "peindre",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il aime peindre des paysages.",
+      "examples": [
+        "Il aime peindre des paysages.",
+        "Le mur est facile à peindre."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1615,7 +2143,10 @@
       "word": "ceinture",
       "level": 2,
       "category": "EI_IE",
-      "example": "Elle attache sa ceinture.",
+      "examples": [
+        "Elle attache sa ceinture.",
+        "La ceinture est trop serrée."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1624,7 +2155,10 @@
       "word": "veine",
       "level": 2,
       "category": "EI_IE",
-      "example": "Le médecin cherche une veine.",
+      "examples": [
+        "Le médecin cherche une veine.",
+        "La veine est bleue sous la peau."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1633,7 +2167,10 @@
       "word": "pleine",
       "level": 2,
       "category": "EI_IE",
-      "example": "La lune est pleine ce soir.",
+      "examples": [
+        "La lune est pleine ce soir.",
+        "La bouteille est pleine d'eau."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1642,7 +2179,10 @@
       "word": "treize",
       "level": 1,
       "category": "EI_IE",
-      "example": "Il a treize cartes.",
+      "examples": [
+        "Il a treize cartes.",
+        "Ma sœur a treize ans."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1651,7 +2191,10 @@
       "word": "baleine",
       "level": 2,
       "category": "EI_IE",
-      "example": "La baleine nage au large.",
+      "examples": [
+        "La baleine nage au large.",
+        "La baleine est un grand animal."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1660,7 +2203,10 @@
       "word": "peine",
       "level": 1,
       "category": "EI_IE",
-      "example": "Il marche avec peine.",
+      "examples": [
+        "Il marche avec peine.",
+        "Cela vaut la peine d'attendre."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1669,7 +2215,10 @@
       "word": "beige",
       "level": 1,
       "category": "EI_IE",
-      "example": "Le mur est beige clair.",
+      "examples": [
+        "Le mur est beige clair.",
+        "Il porte un pantalon beige."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1678,7 +2227,10 @@
       "word": "beignet",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il mange un beignet chaud.",
+      "examples": [
+        "Il mange un beignet chaud.",
+        "Ce beignet est très bon."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1687,7 +2239,10 @@
       "word": "peigne",
       "level": 2,
       "category": "EI_IE",
-      "example": "Elle utilise un peigne fin.",
+      "examples": [
+        "Elle utilise un peigne fin.",
+        "Le peigne est sur la commode."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1696,7 +2251,10 @@
       "word": "enseigne",
       "level": 2,
       "category": "EI_IE",
-      "example": "Le magasin a une enseigne bleue.",
+      "examples": [
+        "Le magasin a une enseigne bleue.",
+        "L'enseigne indique la boulangerie."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1705,7 +2263,10 @@
       "word": "atteindre",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il veut atteindre le sommet.",
+      "examples": [
+        "Il veut atteindre le sommet.",
+        "Le train va atteindre Paris à midi."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1714,7 +2275,10 @@
       "word": "éteindre",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il faut éteindre la lumière.",
+      "examples": [
+        "Il faut éteindre la lumière.",
+        "Pense à éteindre le four."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1723,7 +2287,10 @@
       "word": "teint",
       "level": 3,
       "category": "EI_IE",
-      "example": "Elle a le teint clair.",
+      "examples": [
+        "Elle a le teint clair.",
+        "Le teint de bébé est doux."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1732,7 +2299,10 @@
       "word": "sein",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il porte la lettre sur son sein.",
+      "examples": [
+        "Il porte la lettre sur son sein.",
+        "Elle presse le bébé contre son sein."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -1741,7 +2311,10 @@
       "word": "vie",
       "level": 1,
       "category": "EI_IE",
-      "example": "La vie à la campagne est calme.",
+      "examples": [
+        "La vie à la campagne est calme.",
+        "Il gagne sa vie en écrivant."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -1750,7 +2323,10 @@
       "word": "amie",
       "level": 1,
       "category": "EI_IE",
-      "example": "Mon amie arrive ce soir.",
+      "examples": [
+        "Mon amie arrive ce soir.",
+        "Une amie de ma mère travaille ici."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -1759,7 +2335,10 @@
       "word": "magie",
       "level": 2,
       "category": "EI_IE",
-      "example": "Le spectacle plein de magie plaît aux enfants.",
+      "examples": [
+        "Le spectacle plein de magie plaît aux enfants.",
+        "Le magicien fait de la magie."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -1768,7 +2347,10 @@
       "word": "série",
       "level": 2,
       "category": "EI_IE",
-      "example": "Cette série est passionnante.",
+      "examples": [
+        "Cette série est passionnante.",
+        "Il regarde une série policière."
+      ],
       "hint": "Finit par ie.",
       "tricky": "ie"
     },
@@ -1777,7 +2359,10 @@
       "word": "partie",
       "level": 1,
       "category": "EI_IE",
-      "example": "Nous jouons une partie de cartes.",
+      "examples": [
+        "Nous jouons une partie de cartes.",
+        "La partie d'échecs est serrée."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -1786,7 +2371,10 @@
       "word": "sortie",
       "level": 1,
       "category": "EI_IE",
-      "example": "La sortie est à quinze heures.",
+      "examples": [
+        "La sortie est à quinze heures.",
+        "Nous préparons une sortie au musée."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -1795,7 +2383,10 @@
       "word": "pierre",
       "level": 1,
       "category": "EI_IE",
-      "example": "Il lance une pierre dans l'eau.",
+      "examples": [
+        "Il lance une pierre dans l'eau.",
+        "Le mur est en pierre."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1804,7 +2395,10 @@
       "word": "bière",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il boit une bière fraîche.",
+      "examples": [
+        "Il boit une bière fraîche.",
+        "La brasserie vend une bière locale."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1813,7 +2407,10 @@
       "word": "lumière",
       "level": 2,
       "category": "EI_IE",
-      "example": "La lumière est douce le matin.",
+      "examples": [
+        "La lumière est douce le matin.",
+        "La lumière entre par la fenêtre."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1822,7 +2419,10 @@
       "word": "premier",
       "level": 1,
       "category": "EI_IE",
-      "example": "Il est arrivé premier.",
+      "examples": [
+        "Il est arrivé premier.",
+        "Il habite au premier étage."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1831,7 +2431,10 @@
       "word": "dernier",
       "level": 1,
       "category": "EI_IE",
-      "example": "C'est le dernier train.",
+      "examples": [
+        "C'est le dernier train.",
+        "Nous prenons le dernier bus."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1840,7 +2443,10 @@
       "word": "janvier",
       "level": 1,
       "category": "EI_IE",
-      "example": "Le mois de janvier est froid.",
+      "examples": [
+        "Le mois de janvier est froid.",
+        "Les soldes commencent en janvier."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1849,7 +2455,10 @@
       "word": "février",
       "level": 1,
       "category": "EI_IE",
-      "example": "Le mois de février est court.",
+      "examples": [
+        "Le mois de février est court.",
+        "Il neige souvent en février."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1858,7 +2467,10 @@
       "word": "panier",
       "level": 2,
       "category": "EI_IE",
-      "example": "Elle porte un panier de fruits.",
+      "examples": [
+        "Elle porte un panier de fruits.",
+        "Le panier est plein de légumes."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1867,7 +2479,10 @@
       "word": "quartier",
       "level": 2,
       "category": "EI_IE",
-      "example": "Ce quartier est très calme.",
+      "examples": [
+        "Ce quartier est très calme.",
+        "Il y a une pharmacie dans le quartier."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1876,7 +2491,10 @@
       "word": "métier",
       "level": 2,
       "category": "EI_IE",
-      "example": "Son métier est boulanger.",
+      "examples": [
+        "Son métier est boulanger.",
+        "Chacun fait son métier avec soin."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1885,7 +2503,10 @@
       "word": "ciel",
       "level": 1,
       "category": "EI_IE",
-      "example": "Le ciel est dégagé.",
+      "examples": [
+        "Le ciel est dégagé.",
+        "Les oiseaux volent dans le ciel."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1894,7 +2515,10 @@
       "word": "fier",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il est fier de son travail.",
+      "examples": [
+        "Il est fier de son travail.",
+        "Il semble fier de sa réussite."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1903,7 +2527,10 @@
       "word": "prière",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il dit une prière le soir.",
+      "examples": [
+        "Il dit une prière le soir.",
+        "Il fait une prière avant le repas."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1912,7 +2539,10 @@
       "word": "manière",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il parle d'une manière douce.",
+      "examples": [
+        "Il parle d'une manière douce.",
+        "De cette manière, tout est plus simple."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1921,7 +2551,10 @@
       "word": "matière",
       "level": 2,
       "category": "EI_IE",
-      "example": "Cette matière scolaire est utile.",
+      "examples": [
+        "Cette matière scolaire est utile.",
+        "Le bois est une matière naturelle."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1930,7 +2563,10 @@
       "word": "rivière",
       "level": 2,
       "category": "EI_IE",
-      "example": "La rivière traverse le village.",
+      "examples": [
+        "La rivière traverse le village.",
+        "Les enfants jouent près de la rivière."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1939,7 +2575,10 @@
       "word": "poussière",
       "level": 2,
       "category": "EI_IE",
-      "example": "Il y a de la poussière sur l'étagère.",
+      "examples": [
+        "Il y a de la poussière sur l'étagère.",
+        "Il essuie la poussière chaque samedi."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1948,7 +2587,10 @@
       "word": "clavier",
       "level": 2,
       "category": "EI_IE",
-      "example": "Le clavier est neuf.",
+      "examples": [
+        "Le clavier est neuf.",
+        "Il écrit vite sur le clavier."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -1957,7 +2599,10 @@
       "word": "grand",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le parc est grand et vert.",
+      "examples": [
+        "Le parc est grand et vert.",
+        "Elle a un grand sac."
+      ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
     },
@@ -1966,7 +2611,10 @@
       "word": "petit",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le chat est petit et noir.",
+      "examples": [
+        "Le chat est petit et noir.",
+        "Il boit un petit café."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -1975,7 +2623,10 @@
       "word": "froid",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Il fait froid ce matin.",
+      "examples": [
+        "Il fait froid ce matin.",
+        "Le vent froid entre par la porte."
+      ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
     },
@@ -1984,7 +2635,10 @@
       "word": "chaud",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le thé est encore chaud.",
+      "examples": [
+        "Le thé est encore chaud.",
+        "Il fait chaud près du feu."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -1993,7 +2647,10 @@
       "word": "vert",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le feu est vert.",
+      "examples": [
+        "Le feu est vert.",
+        "Il porte un pull vert."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2002,7 +2659,10 @@
       "word": "fort",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le vent est fort aujourd'hui.",
+      "examples": [
+        "Le vent est fort aujourd'hui.",
+        "Ce café est fort."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2011,7 +2671,10 @@
       "word": "bord",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Nous marchons au bord de l'eau.",
+      "examples": [
+        "Nous marchons au bord de l'eau.",
+        "Le verre est au bord du lavabo."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2020,7 +2683,10 @@
       "word": "tard",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Il rentre tard le soir.",
+      "examples": [
+        "Il rentre tard le soir.",
+        "Le magasin ferme tard le samedi."
+      ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
     },
@@ -2029,7 +2695,10 @@
       "word": "mort",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le vieux chêne est mort.",
+      "examples": [
+        "Le vieux chêne est mort.",
+        "Il ne faut pas avoir peur de la mort."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2038,7 +2707,10 @@
       "word": "court",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le trajet est court.",
+      "examples": [
+        "Le trajet est court.",
+        "Le film est court."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2047,7 +2719,10 @@
       "word": "lourd",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Ce carton est lourd.",
+      "examples": [
+        "Ce carton est lourd.",
+        "Le manteau est lourd et chaud."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2056,7 +2731,10 @@
       "word": "blond",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Son frère est blond.",
+      "examples": [
+        "Son frère est blond.",
+        "Le garçon est petit et blond."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2065,7 +2743,10 @@
       "word": "blanc",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le mur est blanc.",
+      "examples": [
+        "Le mur est blanc.",
+        "Il porte un tee-shirt blanc."
+      ],
       "hint": "Le c final est muet.",
       "tricky": "c muet"
     },
@@ -2074,7 +2755,10 @@
       "word": "franc",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il parle d'un ton franc.",
+      "examples": [
+        "Il parle d'un ton franc.",
+        "Son rire est franc et joyeux."
+      ],
       "hint": "Le c final ne s'entend pas.",
       "tricky": "c muet"
     },
@@ -2083,7 +2767,10 @@
       "word": "dont",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le livre dont je parle est ici.",
+      "examples": [
+        "Le livre dont je parle est ici.",
+        "Voici l'ami dont je t'ai parlé."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2092,7 +2779,10 @@
       "word": "fond",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le fond de la casserole est noir.",
+      "examples": [
+        "Le fond de la casserole est noir.",
+        "Au fond de la salle, il y a une porte."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2101,7 +2791,10 @@
       "word": "pont",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le pont traverse la rivière.",
+      "examples": [
+        "Le pont traverse la rivière.",
+        "Nous traversons le pont à pied."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2110,7 +2803,10 @@
       "word": "temps",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le temps est couvert.",
+      "examples": [
+        "Le temps est couvert.",
+        "Nous avons du temps cet après-midi."
+      ],
       "hint": "Le p et le s ne s'entendent pas.",
       "tricky": "ps muet"
     },
@@ -2119,7 +2815,10 @@
       "word": "corps",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le corps humain est fragile.",
+      "examples": [
+        "Le corps humain est fragile.",
+        "Le sport fortifie le corps."
+      ],
       "hint": "Le p et le s sont muets.",
       "tricky": "ps muet"
     },
@@ -2128,7 +2827,10 @@
       "word": "champ",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le champ est plein de blé.",
+      "examples": [
+        "Le champ est plein de blé.",
+        "Le fermier travaille dans son champ."
+      ],
       "hint": "Le p final est muet.",
       "tricky": "p muet"
     },
@@ -2137,7 +2839,10 @@
       "word": "camp",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le camp de vacances est calme.",
+      "examples": [
+        "Le camp de vacances est calme.",
+        "Ils installent le camp près de la rivière."
+      ],
       "hint": "Le p final est muet.",
       "tricky": "p muet"
     },
@@ -2146,7 +2851,10 @@
       "word": "doigt",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il montre le ciel du doigt.",
+      "examples": [
+        "Il montre le ciel du doigt.",
+        "Elle porte une bague au doigt."
+      ],
       "hint": "Le g et le t sont muets.",
       "tricky": "gt muet"
     },
@@ -2155,7 +2863,10 @@
       "word": "poing",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il serre le poing.",
+      "examples": [
+        "Il serre le poing.",
+        "Elle tient le poing fermé."
+      ],
       "hint": "Le g final est muet.",
       "tricky": "g muet"
     },
@@ -2164,7 +2875,10 @@
       "word": "long",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le trajet est long.",
+      "examples": [
+        "Le trajet est long.",
+        "Il porte un long manteau."
+      ],
       "hint": "Le g final ne s'entend pas.",
       "tricky": "g muet"
     },
@@ -2173,7 +2887,10 @@
       "word": "sang",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le don du sang est utile.",
+      "examples": [
+        "Le don du sang est utile.",
+        "Il faut prendre une analyse de sang."
+      ],
       "hint": "Le g final est muet.",
       "tricky": "g muet"
     },
@@ -2182,7 +2899,10 @@
       "word": "rang",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il est assis au premier rang.",
+      "examples": [
+        "Il est assis au premier rang.",
+        "Chaque rang a dix chaises."
+      ],
       "hint": "Le g final ne s'entend pas.",
       "tricky": "g muet"
     },
@@ -2191,7 +2911,10 @@
       "word": "lit",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le lit est près de la fenêtre.",
+      "examples": [
+        "Le lit est près de la fenêtre.",
+        "Il fait son lit chaque matin."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2200,7 +2923,10 @@
       "word": "rat",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Un rat traverse la cour.",
+      "examples": [
+        "Un rat traverse la cour.",
+        "Le rat se cache sous l'armoire."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2209,7 +2935,10 @@
       "word": "nez",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Il a le nez rouge.",
+      "examples": [
+        "Il a le nez rouge.",
+        "Son nez est froid."
+      ],
       "hint": "Le z final est muet.",
       "tricky": "z muet"
     },
@@ -2218,7 +2947,10 @@
       "word": "prix",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Le prix du pain a changé.",
+      "examples": [
+        "Le prix du pain a changé.",
+        "Le restaurant a reçu un prix."
+      ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
     },
@@ -2227,7 +2959,10 @@
       "word": "voix",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Sa voix est claire.",
+      "examples": [
+        "Sa voix est claire.",
+        "Elle parle à voix basse."
+      ],
       "hint": "Le x final ne s'entend pas.",
       "tricky": "x muet"
     },
@@ -2236,7 +2971,10 @@
       "word": "croix",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "La croix est sur la carte.",
+      "examples": [
+        "La croix est sur la carte.",
+        "Une croix marque l'église."
+      ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
     },
@@ -2245,7 +2983,10 @@
       "word": "noix",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il casse une noix.",
+      "examples": [
+        "Il casse une noix.",
+        "Il y a une noix dans le gâteau."
+      ],
       "hint": "Le x final ne s'entend pas.",
       "tricky": "x muet"
     },
@@ -2254,7 +2995,10 @@
       "word": "toux",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Sa toux dure depuis trois jours.",
+      "examples": [
+        "Sa toux dure depuis trois jours.",
+        "Le sirop calme la toux."
+      ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
     },
@@ -2263,7 +3007,10 @@
       "word": "paquet",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le paquet est sur la table.",
+      "examples": [
+        "Le paquet est sur la table.",
+        "J'achète un paquet de biscuits."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2272,7 +3019,10 @@
       "word": "carnet",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il note tout dans son carnet.",
+      "examples": [
+        "Il note tout dans son carnet.",
+        "Le carnet est dans ma poche."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2281,7 +3031,10 @@
       "word": "poulet",
       "level": 1,
       "category": "SILENT_LETTERS",
-      "example": "Le poulet rôtit au four.",
+      "examples": [
+        "Le poulet rôtit au four.",
+        "Nous mangeons du poulet le dimanche."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2290,7 +3043,10 @@
       "word": "forêt",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Nous marchons dans la forêt.",
+      "examples": [
+        "Nous marchons dans la forêt.",
+        "La forêt est calme le matin."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2299,7 +3055,10 @@
       "word": "hôpital",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il travaille à l'hôpital.",
+      "examples": [
+        "Il travaille à l'hôpital.",
+        "L'hôpital est près de la gare."
+      ],
       "hint": "Le h initial ne s'entend pas.",
       "tricky": "h muet"
     },
@@ -2308,7 +3067,10 @@
       "word": "habitude",
       "level": 2,
       "category": "SILENT_LETTERS",
-      "example": "Il prend l'habitude de marcher.",
+      "examples": [
+        "Il prend l'habitude de marcher.",
+        "C'est une bonne habitude."
+      ],
       "hint": "Le h initial est muet.",
       "tricky": "h muet"
     },
@@ -2317,7 +3079,10 @@
       "word": "attention",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Il faut faire attention au feu.",
+      "examples": [
+        "Il faut faire attention au feu.",
+        "Merci de votre attention."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2326,7 +3091,10 @@
       "word": "question",
       "level": 1,
       "category": "TION_SION_CIAN",
-      "example": "Pose ta question à la fin.",
+      "examples": [
+        "Pose ta question à la fin.",
+        "Il répond à chaque question."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2335,7 +3103,10 @@
       "word": "action",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Le film commence par une action forte.",
+      "examples": [
+        "Le film commence par une action forte.",
+        "Le verbe exprime une action."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2344,7 +3115,10 @@
       "word": "station",
       "level": 1,
       "category": "TION_SION_CIAN",
-      "example": "La station de bus est proche.",
+      "examples": [
+        "La station de bus est proche.",
+        "Nous attendons à la station de métro."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2353,7 +3127,10 @@
       "word": "nation",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Chaque nation a son drapeau.",
+      "examples": [
+        "Chaque nation a son drapeau.",
+        "Le drapeau représente la nation."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2362,7 +3139,10 @@
       "word": "option",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "C'est une bonne option.",
+      "examples": [
+        "C'est une bonne option.",
+        "Chaque option a un prix."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2371,7 +3151,10 @@
       "word": "situation",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La situation est calme.",
+      "examples": [
+        "La situation est calme.",
+        "Il faut comprendre la situation."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2380,7 +3163,10 @@
       "word": "solution",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Ta solution est simple.",
+      "examples": [
+        "Ta solution est simple.",
+        "Il cherche une solution au problème."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2389,7 +3175,10 @@
       "word": "réunion",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La réunion commence à dix heures.",
+      "examples": [
+        "La réunion commence à dix heures.",
+        "Il y a une réunion demain."
+      ],
       "hint": "Finit par ion.",
       "tricky": "ion"
     },
@@ -2398,7 +3187,10 @@
       "word": "opinion",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Donne-moi ton opinion.",
+      "examples": [
+        "Donne-moi ton opinion.",
+        "Je partage ton opinion."
+      ],
       "hint": "Finit par ion.",
       "tricky": "ion"
     },
@@ -2407,7 +3199,10 @@
       "word": "décision",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "C'est une décision difficile.",
+      "examples": [
+        "C'est une décision difficile.",
+        "La décision est prise."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2416,7 +3211,10 @@
       "word": "télévision",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Nous regardons la télévision le soir.",
+      "examples": [
+        "Nous regardons la télévision le soir.",
+        "Il travaille dans la télévision."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2425,7 +3223,10 @@
       "word": "révision",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Il fait une révision avant l'examen.",
+      "examples": [
+        "Il fait une révision avant l'examen.",
+        "Une révision rapide suffit."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2434,7 +3235,10 @@
       "word": "confusion",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La confusion a duré deux heures.",
+      "examples": [
+        "La confusion a duré deux heures.",
+        "Il y a eu une confusion de dates."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2443,7 +3247,10 @@
       "word": "conclusion",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Voici ma conclusion finale.",
+      "examples": [
+        "Voici ma conclusion finale.",
+        "Il arrive à la même conclusion."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2452,7 +3259,10 @@
       "word": "exposition",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "L'exposition ouvre samedi.",
+      "examples": [
+        "L'exposition ouvre samedi.",
+        "L'exposition de photos plaît beaucoup."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2461,7 +3271,10 @@
       "word": "permission",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Il demande la permission de sortir.",
+      "examples": [
+        "Il demande la permission de sortir.",
+        "Il donne sa permission."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2470,7 +3283,10 @@
       "word": "discussion",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La discussion a été calme.",
+      "examples": [
+        "La discussion a été calme.",
+        "Nous avons eu une longue discussion."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2479,7 +3295,10 @@
       "word": "profession",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Elle aime sa profession.",
+      "examples": [
+        "Elle aime sa profession.",
+        "La médecine est une belle profession."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2488,7 +3307,10 @@
       "word": "expression",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Cette expression est drôle.",
+      "examples": [
+        "Cette expression est drôle.",
+        "Son visage a une expression douce."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2497,7 +3319,10 @@
       "word": "impression",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Il a une bonne impression du quartier.",
+      "examples": [
+        "Il a une bonne impression du quartier.",
+        "Il a l'impression d'avoir oublié quelque chose."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2506,7 +3331,10 @@
       "word": "mission",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La mission se termine demain.",
+      "examples": [
+        "La mission se termine demain.",
+        "Il part en mission pour trois jours."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2515,7 +3343,10 @@
       "word": "information",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "J'ai une information utile.",
+      "examples": [
+        "J'ai une information utile.",
+        "Il demande une information à l'accueil."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2524,7 +3355,10 @@
       "word": "éducation",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "L'éducation aide les enfants.",
+      "examples": [
+        "L'éducation aide les enfants.",
+        "Il a reçu une bonne éducation."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2533,7 +3367,10 @@
       "word": "invitation",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "J'ai reçu une invitation hier.",
+      "examples": [
+        "J'ai reçu une invitation hier.",
+        "L'invitation est sur la table."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2542,7 +3379,10 @@
       "word": "création",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La création de l'atelier a pris un an.",
+      "examples": [
+        "La création de l'atelier a pris un an.",
+        "La création d'une entreprise est difficile."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2551,7 +3391,10 @@
       "word": "direction",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Il prend la direction du parc.",
+      "examples": [
+        "Il prend la direction du parc.",
+        "La flèche indique la direction."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2560,7 +3403,10 @@
       "word": "opération",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "L'opération se passe bien.",
+      "examples": [
+        "L'opération se passe bien.",
+        "Il fait une opération de maths."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2569,7 +3415,10 @@
       "word": "population",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La population augmente chaque année.",
+      "examples": [
+        "La population augmente chaque année.",
+        "La population locale soutient le projet."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2578,7 +3427,10 @@
       "word": "tradition",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Cette tradition dure depuis longtemps.",
+      "examples": [
+        "Cette tradition dure depuis longtemps.",
+        "La tradition se transmet en famille."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2587,7 +3439,10 @@
       "word": "addition",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "L'addition est sur la table.",
+      "examples": [
+        "L'addition est sur la table.",
+        "Il paie l'addition."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2596,7 +3451,10 @@
       "word": "admission",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "L'admission est gratuite ce mois-ci.",
+      "examples": [
+        "L'admission est gratuite ce mois-ci.",
+        "Il demande son admission à l'école."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -2605,7 +3463,10 @@
       "word": "occasion",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "C'est une belle occasion.",
+      "examples": [
+        "C'est une belle occasion.",
+        "À cette occasion, il invite ses amis."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -2614,7 +3475,10 @@
       "word": "condition",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La condition est simple.",
+      "examples": [
+        "La condition est simple.",
+        "La voiture est en bonne condition."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2623,7 +3487,10 @@
       "word": "collection",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Sa collection de timbres est grande.",
+      "examples": [
+        "Sa collection de timbres est grande.",
+        "Cette collection est rare."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2632,7 +3499,10 @@
       "word": "connexion",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "La connexion est lente aujourd'hui.",
+      "examples": [
+        "La connexion est lente aujourd'hui.",
+        "La connexion internet fonctionne."
+      ],
       "hint": "Finit par xion.",
       "tricky": "xion"
     },
@@ -2641,7 +3511,10 @@
       "word": "infection",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "Le médecin soigne une infection.",
+      "examples": [
+        "Le médecin soigne une infection.",
+        "Il guérit d'une infection."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2650,7 +3523,10 @@
       "word": "précaution",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "C'est une bonne précaution.",
+      "examples": [
+        "C'est une bonne précaution.",
+        "Par précaution, il ferme le gaz."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2659,7 +3535,10 @@
       "word": "intention",
       "level": 2,
       "category": "TION_SION_CIAN",
-      "example": "Il a l'intention de venir.",
+      "examples": [
+        "Il a l'intention de venir.",
+        "Je n'ai pas l'intention de changer."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2668,7 +3547,10 @@
       "word": "construction",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La construction avance bien.",
+      "examples": [
+        "La construction avance bien.",
+        "Le chef suit la construction."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2677,7 +3559,10 @@
       "word": "production",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La production a doublé.",
+      "examples": [
+        "La production a doublé.",
+        "L'usine arrête sa production."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2686,7 +3571,10 @@
       "word": "célébration",
       "level": 3,
       "category": "TION_SION_CIAN",
-      "example": "La célébration dure toute la soirée.",
+      "examples": [
+        "La célébration dure toute la soirée.",
+        "Ils préparent la célébration."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -2695,7 +3583,10 @@
       "word": "capable",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Il est capable de finir seul.",
+      "examples": [
+        "Il est capable de finir seul.",
+        "Elle est capable de conduire."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2704,7 +3595,10 @@
       "word": "coupable",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Il se sent coupable.",
+      "examples": [
+        "Il se sent coupable.",
+        "Le juge le déclare coupable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2713,7 +3607,10 @@
       "word": "aimable",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Ta voisine est aimable.",
+      "examples": [
+        "Ta voisine est aimable.",
+        "Un accueil aimable fait plaisir."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2722,7 +3619,10 @@
       "word": "agréable",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le repas est agréable.",
+      "examples": [
+        "Le repas est agréable.",
+        "Il fait un temps agréable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2731,7 +3631,10 @@
       "word": "durable",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Un sac durable coûte plus cher.",
+      "examples": [
+        "Un sac durable coûte plus cher.",
+        "Il cherche une solution durable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2740,7 +3643,10 @@
       "word": "admirable",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Son travail est admirable.",
+      "examples": [
+        "Son travail est admirable.",
+        "Elle fait un effort admirable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2749,7 +3655,10 @@
       "word": "raisonnable",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Le prix est raisonnable.",
+      "examples": [
+        "Le prix est raisonnable.",
+        "Il est raisonnable de partir tôt."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2758,7 +3667,10 @@
       "word": "disponible",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le médecin est disponible.",
+      "examples": [
+        "Le médecin est disponible.",
+        "Je suis disponible demain matin."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2767,7 +3679,10 @@
       "word": "terrible",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Il y a un bruit terrible.",
+      "examples": [
+        "Il y a un bruit terrible.",
+        "Il fait un froid terrible."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2776,7 +3691,10 @@
       "word": "horrible",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Le temps est horrible.",
+      "examples": [
+        "Le temps est horrible.",
+        "C'est une histoire horrible."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2785,7 +3703,10 @@
       "word": "sensible",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Il est sensible à la musique.",
+      "examples": [
+        "Il est sensible à la musique.",
+        "Elle est sensible aux bruits."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2794,7 +3715,10 @@
       "word": "responsable",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Elle est responsable du magasin.",
+      "examples": [
+        "Elle est responsable du magasin.",
+        "Chacun est responsable de son sac."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2803,7 +3727,10 @@
       "word": "flexible",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "L'horaire est flexible.",
+      "examples": [
+        "L'horaire est flexible.",
+        "Le plastique est léger et flexible."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -2812,7 +3739,10 @@
       "word": "incroyable",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le spectacle est incroyable.",
+      "examples": [
+        "Le spectacle est incroyable.",
+        "Il raconte une histoire incroyable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -2821,7 +3751,10 @@
       "word": "confiance",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "J'ai confiance en toi.",
+      "examples": [
+        "J'ai confiance en toi.",
+        "La confiance se gagne."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -2830,7 +3763,10 @@
       "word": "importance",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "L'importance du tri est claire.",
+      "examples": [
+        "L'importance du tri est claire.",
+        "Cette règle a son importance."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -2839,7 +3775,10 @@
       "word": "distance",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "La distance est courte.",
+      "examples": [
+        "La distance est courte.",
+        "Nous gardons la distance."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -2848,7 +3787,10 @@
       "word": "balance",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "La balance indique deux kilos.",
+      "examples": [
+        "La balance indique deux kilos.",
+        "Il utilise une balance pour peser le pain."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -2857,7 +3799,10 @@
       "word": "différence",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "La différence est petite.",
+      "examples": [
+        "La différence est petite.",
+        "Je vois la différence maintenant."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2866,7 +3811,10 @@
       "word": "expérience",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Il a de l'expérience.",
+      "examples": [
+        "Il a de l'expérience.",
+        "Il tente l'expérience."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2875,7 +3823,10 @@
       "word": "silence",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le silence revient le soir.",
+      "examples": [
+        "Le silence revient le soir.",
+        "Le silence est total."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2884,7 +3835,10 @@
       "word": "absence",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Son absence est remarquée.",
+      "examples": [
+        "Son absence est remarquée.",
+        "Pendant son absence, je garde les clés."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2893,7 +3847,10 @@
       "word": "patience",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Il faut de la patience.",
+      "examples": [
+        "Il faut de la patience.",
+        "Elle écoute avec patience."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2902,7 +3859,10 @@
       "word": "présence",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Sa présence rassure.",
+      "examples": [
+        "Sa présence rassure.",
+        "Merci de votre présence."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2911,7 +3871,10 @@
       "word": "audience",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "L'audience commence à midi.",
+      "examples": [
+        "L'audience commence à midi.",
+        "Le public suit l'audience."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2920,7 +3883,10 @@
       "word": "urgence",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "L'urgence est signalée.",
+      "examples": [
+        "L'urgence est signalée.",
+        "Il faut agir avec urgence."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -2929,7 +3895,10 @@
       "word": "important",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Il est important de partir.",
+      "examples": [
+        "Il est important de partir.",
+        "Il joue un rôle important."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -2938,7 +3907,10 @@
       "word": "patient",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le patient attend son tour.",
+      "examples": [
+        "Le patient attend son tour.",
+        "Ce patient a rendez-vous à trois heures."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2947,7 +3919,10 @@
       "word": "accident",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Un accident bloque la route.",
+      "examples": [
+        "Un accident bloque la route.",
+        "Un accident est vite arrivé."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2956,7 +3931,10 @@
       "word": "argument",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Ton argument est solide.",
+      "examples": [
+        "Ton argument est solide.",
+        "C'est un argument de poids."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2965,7 +3943,10 @@
       "word": "moment",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Attends un moment.",
+      "examples": [
+        "Attends un moment.",
+        "Il arrive dans un moment."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2974,7 +3955,10 @@
       "word": "parent",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Chaque parent est invité.",
+      "examples": [
+        "Chaque parent est invité.",
+        "Le parent signe le carnet."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2983,7 +3967,10 @@
       "word": "présent",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Il est présent ce matin.",
+      "examples": [
+        "Il est présent ce matin.",
+        "Le verbe est au présent."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -2992,7 +3979,10 @@
       "word": "récent",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Ce livre est récent.",
+      "examples": [
+        "Ce livre est récent.",
+        "L'article est récent."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3001,7 +3991,10 @@
       "word": "content",
       "level": 1,
       "category": "WEAK_ENDINGS",
-      "example": "Je suis content de te voir.",
+      "examples": [
+        "Je suis content de te voir.",
+        "Le chien a l'air content."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3010,7 +4003,10 @@
       "word": "prudent",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Il faut être prudent.",
+      "examples": [
+        "Il faut être prudent.",
+        "Le conducteur est prudent."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3019,7 +4015,10 @@
       "word": "puissant",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Le moteur est puissant.",
+      "examples": [
+        "Le moteur est puissant.",
+        "C'est un outil puissant."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -3028,7 +4027,10 @@
       "word": "élégant",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Son manteau est élégant.",
+      "examples": [
+        "Son manteau est élégant.",
+        "Le salon est simple et élégant."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -3037,7 +4039,10 @@
       "word": "méchant",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le chien n'est pas méchant.",
+      "examples": [
+        "Le chien n'est pas méchant.",
+        "Il répond d'un ton méchant."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -3046,7 +4051,10 @@
       "word": "constant",
       "level": 3,
       "category": "WEAK_ENDINGS",
-      "example": "Le bruit est constant.",
+      "examples": [
+        "Le bruit est constant.",
+        "Le succès demande un travail constant."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -3055,7 +4063,10 @@
       "word": "évident",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le résultat est évident.",
+      "examples": [
+        "Le résultat est évident.",
+        "C'est évident pour tout le monde."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3064,7 +4075,10 @@
       "word": "excellent",
       "level": 2,
       "category": "WEAK_ENDINGS",
-      "example": "Le repas est excellent.",
+      "examples": [
+        "Le repas est excellent.",
+        "Il fait un excellent travail."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     }
