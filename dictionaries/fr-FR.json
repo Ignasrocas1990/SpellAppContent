@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "language": "fr-FR",
   "locale": "fr-FR",
   "sources": [
@@ -35,6 +35,14 @@
         "Il aime manger des fruits.",
         "Nous allons manger à midi."
       ],
+      "meaningClues": [
+        "C'est ce qu'on fait à table quand on a faim.",
+        "Action de prendre un repas."
+      ],
+      "blankSentences": [
+        "Nous allons manger une tarte.",
+        "Elle veut manger une pomme."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -46,6 +54,14 @@
       "examples": [
         "Elle veut parler français.",
         "Il faut parler plus lentement."
+      ],
+      "meaningClues": [
+        "Utiliser des mots pour dire quelque chose.",
+        "S'exprimer à voix haute."
+      ],
+      "blankSentences": [
+        "Il faut parler avec respect.",
+        "Elle va parler à la réunion."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -59,6 +75,14 @@
         "Ils vont danser ce soir.",
         "Elle aime danser avec ses amis."
       ],
+      "meaningClues": [
+        "Bouger le corps en musique.",
+        "C'est ce qu'on fait sur une piste."
+      ],
+      "blankSentences": [
+        "Ils aiment danser lors des fêtes.",
+        "Elle va danser toute la soirée."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -70,6 +94,14 @@
       "examples": [
         "Les enfants aiment chanter.",
         "Nous allons chanter une chanson."
+      ],
+      "meaningClues": [
+        "Faire de la musique avec sa voix.",
+        "Produire des sons mélodieux avec la bouche."
+      ],
+      "blankSentences": [
+        "Nous allons chanter au spectacle.",
+        "Elle adore chanter sous la douche."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -83,6 +115,14 @@
         "Il veut jouer dehors.",
         "Les enfants aiment jouer aux cartes."
       ],
+      "meaningClues": [
+        "S'amuser avec un jeu ou un sport.",
+        "Faire de la musique avec un instrument."
+      ],
+      "blankSentences": [
+        "Les enfants veulent jouer au ballon.",
+        "Il faut jouer ensemble sans tricher."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -94,6 +134,14 @@
       "examples": [
         "Il faut marcher doucement.",
         "Je vais marcher jusqu'au marché."
+      ],
+      "meaningClues": [
+        "Avancer à pied.",
+        "Se déplacer pas à pas."
+      ],
+      "blankSentences": [
+        "Nous aimons marcher dans la forêt.",
+        "Il faut marcher sur le trottoir."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -107,6 +155,14 @@
         "Elle veut regarder le film.",
         "Nous allons regarder les photos."
       ],
+      "meaningClues": [
+        "Diriger ses yeux vers quelque chose.",
+        "Observer avec attention."
+      ],
+      "blankSentences": [
+        "Je vais regarder les étoiles ce soir.",
+        "Elle aime regarder les oiseaux."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -118,6 +174,14 @@
       "examples": [
         "Il faut écouter la consigne.",
         "Elle aime écouter la radio."
+      ],
+      "meaningClues": [
+        "Faire attention aux sons.",
+        "Entendre attentivement quelqu'un."
+      ],
+      "blankSentences": [
+        "Nous devons écouter les consignes.",
+        "J'aime écouter de la musique."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -131,6 +195,14 @@
         "Il va travailler demain.",
         "Elle va travailler à la maison."
       ],
+      "meaningClues": [
+        "Faire un métier ou une tâche.",
+        "Fournir un effort pour son emploi."
+      ],
+      "blankSentences": [
+        "Il doit travailler dans un bureau.",
+        "Elle veut travailler à l'hôpital."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -142,6 +214,14 @@
       "examples": [
         "Il veut habiter près du parc.",
         "Nous voulons habiter dans un village."
+      ],
+      "meaningClues": [
+        "Avoir sa maison quelque part.",
+        "Vivre dans un logement."
+      ],
+      "blankSentences": [
+        "Ils vont habiter au centre.",
+        "Ils préfèrent habiter près de la mer."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -155,6 +235,14 @@
         "Il veut demander de l'aide.",
         "Je vais demander le prix."
       ],
+      "meaningClues": [
+        "Poser une question.",
+        "Dire qu'on veut obtenir quelque chose."
+      ],
+      "blankSentences": [
+        "Il va demander son chemin.",
+        "Je veux demander une information."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -166,6 +254,14 @@
       "examples": [
         "Je vais trouver la clé.",
         "Il faut trouver une place."
+      ],
+      "meaningClues": [
+        "Découvrir ce qu'on cherche.",
+        "Arriver à voir ou à obtenir."
+      ],
+      "blankSentences": [
+        "Elle va trouver un logement.",
+        "Il faut trouver une solution."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -179,6 +275,14 @@
         "Il faut donner un billet.",
         "Elle va donner un livre à son frère."
       ],
+      "meaningClues": [
+        "Faire un cadeau à quelqu'un.",
+        "Passer quelque chose à une autre personne."
+      ],
+      "blankSentences": [
+        "Je vais donner mon avis.",
+        "Il veut donner un conseil."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -190,6 +294,14 @@
       "examples": [
         "Elle veut garder le secret.",
         "Il faut garder la facture."
+      ],
+      "meaningClues": [
+        "Ne pas perdre ou ne pas quitter.",
+        "Conserver pour plus tard."
+      ],
+      "blankSentences": [
+        "Elle doit garder son billet.",
+        "Il veut garder le chien."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -203,6 +315,14 @@
         "Il peut porter le sac.",
         "Elle aime porter une robe bleue."
       ],
+      "meaningClues": [
+        "Avoir un vêtement sur soi.",
+        "Tenir un objet dans ses bras ou ses mains."
+      ],
+      "blankSentences": [
+        "Il faut porter un manteau chaud.",
+        "Elle va porter les courses."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -214,6 +334,14 @@
       "examples": [
         "Il faut monter les escaliers.",
         "Nous allons monter dans le train."
+      ],
+      "meaningClues": [
+        "Aller vers le haut.",
+        "Entrer dans un bus ou un train."
+      ],
+      "blankSentences": [
+        "Nous allons monter sur la colline.",
+        "Il faut monter au premier étage."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -227,6 +355,14 @@
         "Attention, tu peux tomber.",
         "La feuille va tomber."
       ],
+      "meaningClues": [
+        "Aller vers le sol par accident.",
+        "Descendre soudainement."
+      ],
+      "blankSentences": [
+        "La neige va tomber ce soir.",
+        "Attention, tu peux tomber dans l'escalier."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -238,6 +374,14 @@
       "examples": [
         "Il va rentrer tard.",
         "Nous devons rentrer avant la nuit."
+      ],
+      "meaningClues": [
+        "Revenir à la maison.",
+        "Entrer de nouveau quelque part."
+      ],
+      "blankSentences": [
+        "Il doit rentrer avant minuit.",
+        "Nous allons rentrer après le film."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -251,6 +395,14 @@
         "Elle vient d'entrer.",
         "Vous pouvez entrer maintenant."
       ],
+      "meaningClues": [
+        "Passer de l'extérieur à l'intérieur.",
+        "Aller dans une pièce ou un bâtiment."
+      ],
+      "blankSentences": [
+        "Je vais entrer dans la salle.",
+        "Il faut entrer sans bruit."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -262,6 +414,14 @@
       "examples": [
         "Il veut chercher ses clés.",
         "Je vais chercher du pain."
+      ],
+      "meaningClues": [
+        "Essayer de trouver.",
+        "Aller prendre quelqu'un ou quelque chose."
+      ],
+      "blankSentences": [
+        "Je vais chercher un cadeau.",
+        "Elle veut chercher un emploi."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -275,6 +435,14 @@
         "Elle va acheter du pain.",
         "Il faut acheter des légumes."
       ],
+      "meaningClues": [
+        "Payer pour obtenir quelque chose.",
+        "Faire ses courses en magasin."
+      ],
+      "blankSentences": [
+        "Il va acheter une voiture.",
+        "Nous devons acheter des timbres."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -286,6 +454,14 @@
       "examples": [
         "Il ne faut pas oublier le livre.",
         "Je ne veux pas oublier ton nom."
+      ],
+      "meaningClues": [
+        "Ne pas se souvenir.",
+        "Laisser quelque chose quelque part par erreur."
+      ],
+      "blankSentences": [
+        "Il va oublier son rendez-vous.",
+        "Je ne veux pas oublier mon portefeuille."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -299,6 +475,14 @@
         "Il veut essayer ce manteau.",
         "Tu peux essayer cette chaise."
       ],
+      "meaningClues": [
+        "Tenter de faire quelque chose.",
+        "Mettre un vêtement pour voir s'il convient."
+      ],
+      "blankSentences": [
+        "Il veut essayer une robe.",
+        "Tu dois essayer avant de choisir."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -310,6 +494,14 @@
       "examples": [
         "Elle va envoyer une lettre.",
         "Il va envoyer un message."
+      ],
+      "meaningClues": [
+        "Faire partir un message ou un colis.",
+        "Faire arriver quelque chose à quelqu'un."
+      ],
+      "blankSentences": [
+        "Je vais envoyer un colis.",
+        "Elle doit envoyer la facture."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -323,6 +515,14 @@
         "Il faut changer de train.",
         "Il faut changer les draps."
       ],
+      "meaningClues": [
+        "Rendre différent.",
+        "Prendre un autre objet ou un autre train."
+      ],
+      "blankSentences": [
+        "Il veut changer de chemise.",
+        "Nous allons changer de place."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -334,6 +534,14 @@
       "examples": [
         "Ils veulent partager le gâteau.",
         "Nous allons partager une pizza."
+      ],
+      "meaningClues": [
+        "Diviser et donner une partie à chacun.",
+        "Utiliser ou avoir ensemble."
+      ],
+      "blankSentences": [
+        "Elle veut partager son repas.",
+        "Nous allons partager les clés."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -347,6 +555,14 @@
         "Le guide va expliquer la visite.",
         "Je peux expliquer la règle."
       ],
+      "meaningClues": [
+        "Rendre clair avec des mots.",
+        "Donner les détails pour faire comprendre."
+      ],
+      "blankSentences": [
+        "Il va expliquer le problème.",
+        "Le guide va expliquer l'histoire."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -358,6 +574,14 @@
       "examples": [
         "Il faut espérer le beau temps.",
         "Nous pouvons espérer un beau printemps."
+      ],
+      "meaningClues": [
+        "Souhaiter que quelque chose arrive.",
+        "Attendre une bonne nouvelle avec foi."
+      ],
+      "blankSentences": [
+        "Nous allons espérer une réponse vite.",
+        "Il faut espérer que le train arrive."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -371,6 +595,14 @@
         "Elle semble préférer le thé.",
         "Ils vont préférer le menu simple."
       ],
+      "meaningClues": [
+        "Aimer mieux qu'une autre chose.",
+        "Choisir ce qu'on aime le plus."
+      ],
+      "blankSentences": [
+        "Elle va préférer le poisson.",
+        "Je vais préférer une table près de la fenêtre."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -382,6 +614,14 @@
       "examples": [
         "Le professeur va répéter la phrase.",
         "Il faut répéter le numéro."
+      ],
+      "meaningClues": [
+        "Redire la même chose.",
+        "Faire une deuxième fois."
+      ],
+      "blankSentences": [
+        "Il faut répéter la consigne.",
+        "Tu peux répéter ton nom ?"
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -395,6 +635,14 @@
         "Ils veulent visiter le musée.",
         "Nous allons visiter la cathédrale."
       ],
+      "meaningClues": [
+        "Aller voir un lieu ou une personne.",
+        "Faire le tour d'un monument."
+      ],
+      "blankSentences": [
+        "Il veut visiter le château.",
+        "Nous allons visiter le village."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -406,6 +654,14 @@
       "examples": [
         "Il faut profiter du soleil.",
         "Il faut profiter du week-end."
+      ],
+      "meaningClues": [
+        "Utiliser un bon moment pleinement.",
+        "Tirer un bien d'une situation."
+      ],
+      "blankSentences": [
+        "Il faut profiter des vacances.",
+        "Elle veut profiter de la terrasse."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -419,6 +675,14 @@
         "Elle doit décider ce soir.",
         "Nous allons décider demain matin."
       ],
+      "meaningClues": [
+        "Choisir après réflexion.",
+        "Trancher ce qu'on va faire."
+      ],
+      "blankSentences": [
+        "Il faut décider avant midi.",
+        "Elle va décider de rester."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -430,6 +694,14 @@
       "examples": [
         "Il faut éviter la foule.",
         "Il faut éviter ce chemin."
+      ],
+      "meaningClues": [
+        "Faire en sorte de ne pas arriver.",
+        "Passer à côté d'un danger."
+      ],
+      "blankSentences": [
+        "Tu dois éviter le sucre.",
+        "Nous allons éviter les embouteillages."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -443,6 +715,14 @@
         "Il vient de terminer son travail.",
         "Elle veut terminer son livre."
       ],
+      "meaningClues": [
+        "Finir ou arriver au bout.",
+        "Achever une tâche."
+      ],
+      "blankSentences": [
+        "Il va terminer son repas.",
+        "Nous allons terminer le livre."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -454,6 +734,14 @@
       "examples": [
         "Elle va préparer le repas.",
         "Nous allons préparer le petit déjeuner."
+      ],
+      "meaningClues": [
+        "Faire les choses avant un moment.",
+        "Cuire ou organiser d'avance."
+      ],
+      "blankSentences": [
+        "Il va préparer une surprise.",
+        "Elle doit préparer la valise."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -467,6 +755,14 @@
         "Il faut réserver une table.",
         "Je vais réserver deux places."
       ],
+      "meaningClues": [
+        "Retenir une place ou une table.",
+        "Faire garder quelque chose pour plus tard."
+      ],
+      "blankSentences": [
+        "Nous allons réserver un hôtel.",
+        "Elle veut réserver des billets."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -478,6 +774,14 @@
       "examples": [
         "Il va présenter son projet.",
         "Elle va présenter sa carte."
+      ],
+      "meaningClues": [
+        "Montrer ou faire connaître quelqu'un.",
+        "Expliquer un projet à un groupe."
+      ],
+      "blankSentences": [
+        "Il va présenter un nouveau collègue.",
+        "Elle veut présenter ses excuses."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -491,6 +795,14 @@
         "Il faut continuer jusqu'au bout.",
         "Vous pouvez continuer la lecture."
       ],
+      "meaningClues": [
+        "Ne pas s'arrêter.",
+        "Aller plus loin dans une action."
+      ],
+      "blankSentences": [
+        "Vous pouvez continuer sans attendre.",
+        "Il faut continuer jusqu'à la gare."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -502,6 +814,14 @@
       "examples": [
         "Le film va commencer.",
         "Nous allons commencer le repas."
+      ],
+      "meaningClues": [
+        "Débuter une action.",
+        "Être au premier moment."
+      ],
+      "blankSentences": [
+        "Nous allons commencer par la visite.",
+        "Le cours va commencer à neuf heures."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -515,6 +835,14 @@
         "Il faut féliciter les gagnants.",
         "Je veux féliciter ma sœur."
       ],
+      "meaningClues": [
+        "Dire bravo à quelqu'un.",
+        "Faire part de sa joie pour une réussite."
+      ],
+      "blankSentences": [
+        "Je veux féliciter le chef.",
+        "Il faut féliciter les enfants."
+      ],
       "hint": "Finit par er.",
       "tricky": "er"
     },
@@ -526,6 +854,14 @@
       "examples": [
         "Elle vient de remercier le guide.",
         "Il faut remercier les voisins."
+      ],
+      "meaningClues": [
+        "Dire merci à quelqu'un.",
+        "Exprimer sa gratitude."
+      ],
+      "blankSentences": [
+        "Je vais remercier le chauffeur.",
+        "Elle veut remercier ses parents."
       ],
       "hint": "Finit par er.",
       "tricky": "er"
@@ -539,6 +875,14 @@
         "Quelle belle journée !",
         "La vue est belle depuis la fenêtre."
       ],
+      "meaningClues": [
+        "Qui est très jolie à voir.",
+        "Se dit d'une chose très agréable ou réussie."
+      ],
+      "blankSentences": [
+        "C'est une belle vue sur la mer.",
+        "Elle porte une belle robe."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -550,6 +894,14 @@
       "examples": [
         "La ville est calme le soir.",
         "Nous aimons la ville en automne."
+      ],
+      "meaningClues": [
+        "Un grand lieu avec des maisons et des rues.",
+        "Lieu où habitent beaucoup d'habitants."
+      ],
+      "blankSentences": [
+        "La ville est grande et animée.",
+        "Nous visitons la ville à pied."
       ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
@@ -563,6 +915,14 @@
         "Il mange une pomme.",
         "Je coupe une pomme pour le dessert."
       ],
+      "meaningClues": [
+        "Un fruit rond et croquant.",
+        "Fruit rouge ou vert avec un pépin."
+      ],
+      "blankSentences": [
+        "Il croque une pomme verte.",
+        "Je mange une pomme au goûter."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -574,6 +934,14 @@
       "examples": [
         "Cet homme attend le bus.",
         "Le vieil homme marche lentement."
+      ],
+      "meaningClues": [
+        "Un adulte de sexe masculin.",
+        "Une personne qui n'est pas une dame."
+      ],
+      "blankSentences": [
+        "Un homme attend devant la porte.",
+        "Le jeune homme joue au football."
       ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
@@ -587,6 +955,14 @@
         "La femme lit un livre.",
         "Cette femme est médecin."
       ],
+      "meaningClues": [
+        "Une adulte qui n'est pas un homme.",
+        "Personne de sexe féminin."
+      ],
+      "blankSentences": [
+        "Une femme travaille à la poste.",
+        "Cette femme aime les fleurs."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -598,6 +974,14 @@
       "examples": [
         "La classe commence à neuf heures.",
         "Il y a vingt élèves dans la classe."
+      ],
+      "meaningClues": [
+        "Un groupe d'élèves avec un professeur.",
+        "Une salle de cours."
+      ],
+      "blankSentences": [
+        "La classe écoute le maître.",
+        "Mon frère est dans la classe voisine."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -611,6 +995,14 @@
         "Je vais écrire une lettre.",
         "Il faut poster cette lettre."
       ],
+      "meaningClues": [
+        "Un message écrit envoyé par la poste.",
+        "Un signe de l'alphabet."
+      ],
+      "blankSentences": [
+        "Il faut écrire une lettre au maire.",
+        "La lettre A est au début."
+      ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
     },
@@ -622,6 +1014,14 @@
       "examples": [
         "Je vais appeler ma sœur.",
         "Je dois appeler le plombier."
+      ],
+      "meaningClues": [
+        "Téléphoner à quelqu'un.",
+        "Nommer une personne ou une chose."
+      ],
+      "blankSentences": [
+        "Je vais appeler un taxi.",
+        "Il faut appeler le médecin."
       ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
@@ -635,6 +1035,14 @@
         "Il faut apporter un gâteau.",
         "Tu peux apporter ton sac."
       ],
+      "meaningClues": [
+        "Amener quelque chose avec soi.",
+        "Faire venir un objet à un endroit."
+      ],
+      "blankSentences": [
+        "Je vais apporter une bouteille.",
+        "Elle veut apporter des fleurs."
+      ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
     },
@@ -646,6 +1054,14 @@
       "examples": [
         "Elle veut apprendre le français.",
         "Je veux apprendre à nager."
+      ],
+      "meaningClues": [
+        "Étudier pour savoir faire quelque chose.",
+        "Recevoir une leçon ou une connaissance."
+      ],
+      "blankSentences": [
+        "Il veut apprendre la guitare.",
+        "Nous allons apprendre une chanson."
       ],
       "hint": "Deux p au milieu.",
       "tricky": "double p"
@@ -659,6 +1075,14 @@
         "Le train va arriver.",
         "Nous allons arriver avant midi."
       ],
+      "meaningClues": [
+        "Atteindre un lieu.",
+        "Se produire ou venir."
+      ],
+      "blankSentences": [
+        "Le bus va arriver dans cinq minutes.",
+        "Elle doit arriver avant sept heures."
+      ],
       "hint": "Deux r au milieu.",
       "tricky": "double r"
     },
@@ -670,6 +1094,14 @@
       "examples": [
         "Il y a une erreur sur la note.",
         "Il faut corriger cette erreur."
+      ],
+      "meaningClues": [
+        "Une faute ou une chose fausse.",
+        "Ce qui n'est pas juste."
+      ],
+      "blankSentences": [
+        "Il y a une erreur dans le devis.",
+        "Pardonnez-moi cette erreur."
       ],
       "hint": "Deux r au milieu.",
       "tricky": "double r"
@@ -683,6 +1115,14 @@
         "L'enfant lance un ballon.",
         "Le chien court après le ballon."
       ],
+      "meaningClues": [
+        "Une boule gonflée avec laquelle on joue.",
+        "Objet rond en caoutchouc ou en cuir."
+      ],
+      "blankSentences": [
+        "Les enfants frappent le ballon.",
+        "Le ballon a éclaté sur le mur."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -694,6 +1134,14 @@
       "examples": [
         "C'est une bonne idée.",
         "La soupe est bonne ce soir."
+      ],
+      "meaningClues": [
+        "Qui est agréable ou de qualité.",
+        "Qui convient bien."
+      ],
+      "blankSentences": [
+        "La tarte est bonne avec du thé.",
+        "Nous avons passé une bonne journée."
       ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
@@ -707,6 +1155,14 @@
         "Il part pour une année entière.",
         "Cette année, nous restons en France."
       ],
+      "meaningClues": [
+        "Une période de douze mois.",
+        "Le temps qui va de janvier à décembre."
+      ],
+      "blankSentences": [
+        "L'année commence en janvier.",
+        "Il a travaillé toute l'année."
+      ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
     },
@@ -718,6 +1174,14 @@
       "examples": [
         "La soirée finit tard.",
         "Nous passons une belle soirée."
+      ],
+      "meaningClues": [
+        "Le temps entre le dîner et la nuit.",
+        "Une fête qui a lieu le soir."
+      ],
+      "blankSentences": [
+        "Nous passons une soirée calme.",
+        "Elle prépare une soirée entre amis."
       ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
@@ -731,6 +1195,14 @@
         "Bonne journée à tous !",
         "La journée commence tôt."
       ],
+      "meaningClues": [
+        "La période du matin au soir.",
+        "Une durée de vingt-quatre heures."
+      ],
+      "blankSentences": [
+        "La journée a été longue.",
+        "Nous allons passer la journée à la plage."
+      ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
     },
@@ -742,6 +1214,14 @@
       "examples": [
         "J'ai une idée simple.",
         "Quelle est ton idée ?"
+      ],
+      "meaningClues": [
+        "Une pensée ou une invention.",
+        "Ce qu'on a dans l'esprit."
+      ],
+      "blankSentences": [
+        "J'ai une idée pour le repas.",
+        "C'est une idée géniale."
       ],
       "hint": "é puis e",
       "tricky": "deux e à la fin"
@@ -755,6 +1235,14 @@
         "Cet exercice est difficile.",
         "Le choix est difficile."
       ],
+      "meaningClues": [
+        "Qui demande beaucoup d'effort.",
+        "Qui n'est pas facile."
+      ],
+      "blankSentences": [
+        "Le texte est difficile à lire.",
+        "La route est difficile en hiver."
+      ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
     },
@@ -766,6 +1254,14 @@
       "examples": [
         "Fais un petit effort.",
         "Le résultat vaut cet effort."
+      ],
+      "meaningClues": [
+        "Un travail pour réussir quelque chose.",
+        "L'énergie qu'on dépense pour un but."
+      ],
+      "blankSentences": [
+        "Il faut un effort pour se lever.",
+        "Elle a fait un effort pour sourire."
       ],
       "hint": "Deux f au début.",
       "tricky": "double f"
@@ -779,6 +1275,14 @@
         "Je veux offrir un cadeau.",
         "Elle va offrir des fleurs à sa mère."
       ],
+      "meaningClues": [
+        "Donner un cadeau.",
+        "Proposer quelque chose à quelqu'un."
+      ],
+      "blankSentences": [
+        "Il veut offrir une écharpe.",
+        "Nous allons offrir un dessert."
+      ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
     },
@@ -790,6 +1294,14 @@
       "examples": [
         "Il ne veut pas souffrir.",
         "Il commence à souffrir du dos."
+      ],
+      "meaningClues": [
+        "Avoir mal ou éprouver une douleur.",
+        "Subir une chose dure."
+      ],
+      "blankSentences": [
+        "Elle va souffrir si elle ne dort pas.",
+        "Il ne faut pas souffrir en silence."
       ],
       "hint": "Deux f au milieu.",
       "tricky": "double f"
@@ -803,6 +1315,14 @@
         "Il boit une tasse de thé.",
         "Je pose la tasse sur la table."
       ],
+      "meaningClues": [
+        "Un petit récipient pour boire.",
+        "Objet avec une anse pour le café."
+      ],
+      "blankSentences": [
+        "Il y a une tasse sur le bureau.",
+        "Prends une tasse pour le café."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -814,6 +1334,14 @@
       "examples": [
         "Il faut pousser la porte.",
         "Il faut pousser la table."
+      ],
+      "meaningClues": [
+        "Faire bouger avec force.",
+        "Grandir ou sortir de terre."
+      ],
+      "blankSentences": [
+        "Il faut pousser le lit contre le mur.",
+        "Les fleurs vont pousser au printemps."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -827,6 +1355,14 @@
         "Je vais passer te voir.",
         "Nous allons passer le week-end à la mer."
       ],
+      "meaningClues": [
+        "Aller d'un endroit à un autre.",
+        "Donner un objet à quelqu'un."
+      ],
+      "blankSentences": [
+        "Je peux passer chez toi ce soir.",
+        "Peux-tu passer le pain ?"
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -838,6 +1374,14 @@
       "examples": [
         "Ne va pas casser le verre.",
         "La branche peut casser avec le vent."
+      ],
+      "meaningClues": [
+        "Briser ou mettre en morceaux.",
+        "Abîmer une chose dure."
+      ],
+      "blankSentences": [
+        "Il ne faut pas casser le plateau.",
+        "La vague peut casser la vitre."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -851,6 +1395,14 @@
         "Il faut laisser un message.",
         "Tu peux laisser ton manteau ici."
       ],
+      "meaningClues": [
+        "Ne pas emporter avec soi.",
+        "Permettre ou ne pas empêcher."
+      ],
+      "blankSentences": [
+        "Il va laisser la porte ouverte.",
+        "Je peux laisser un mot sur la table."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -862,6 +1414,14 @@
       "examples": [
         "Elle veut réussir son examen.",
         "Nous allons réussir ce projet."
+      ],
+      "meaningClues": [
+        "Atteindre son but.",
+        "Avoir un bon résultat."
+      ],
+      "blankSentences": [
+        "Elle espère réussir le concours.",
+        "Il faut travailler pour réussir."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -875,6 +1435,14 @@
         "C'est possible pour demain.",
         "Est-il possible de payer par carte ?"
       ],
+      "meaningClues": [
+        "Qui peut se faire.",
+        "Qui peut arriver."
+      ],
+      "blankSentences": [
+        "Est-ce possible de venir lundi ?",
+        "Le paiement est possible par chèque."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -886,6 +1454,14 @@
       "examples": [
         "Il est nécessaire de réserver.",
         "Cette carte est nécessaire pour entrer."
+      ],
+      "meaningClues": [
+        "Dont on a besoin.",
+        "Qu'il faut absolument avoir."
+      ],
+      "blankSentences": [
+        "Il est nécessaire d'apporter un stylo.",
+        "Une clé est nécessaire pour ouvrir le local."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -899,6 +1475,14 @@
         "Donne-moi ton adresse.",
         "Écris l'adresse sur l'enveloppe."
       ],
+      "meaningClues": [
+        "L'endroit où on habite.",
+        "Les détails pour envoyer une lettre."
+      ],
+      "blankSentences": [
+        "Il faut noter l'adresse du magasin.",
+        "Donne-moi l'adresse du restaurant."
+      ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
     },
@@ -910,6 +1494,14 @@
       "examples": [
         "La presse parle de la fête.",
         "Il lit la presse chaque matin."
+      ],
+      "meaningClues": [
+        "Les journaux et les revues.",
+        "L'ensemble des médias d'information."
+      ],
+      "blankSentences": [
+        "La presse locale publie une photo.",
+        "Il achète la presse au kiosque."
       ],
       "hint": "Deux s au milieu.",
       "tricky": "double s"
@@ -923,6 +1515,14 @@
         "La salle est grande.",
         "La salle de bains est propre."
       ],
+      "meaningClues": [
+        "Une grande pièce dans un bâtiment.",
+        "L'endroit où se déroule un spectacle."
+      ],
+      "blankSentences": [
+        "La salle de réunion est occupée.",
+        "Nous entrons dans une salle claire."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -934,6 +1534,14 @@
       "examples": [
         "Il lance la balle.",
         "Les enfants jouent avec une balle."
+      ],
+      "meaningClues": [
+        "Un petit objet rond et souple.",
+        "Projectile utilisé dans certains jeux."
+      ],
+      "blankSentences": [
+        "Le chien attrape la balle.",
+        "La balle a roulé sous le lit."
       ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
@@ -947,6 +1555,14 @@
         "La maison est sur la colline.",
         "Nous montons la colline à pied."
       ],
+      "meaningClues": [
+        "Une petite montagne arrondie.",
+        "Une hauteur de terre douce."
+      ],
+      "blankSentences": [
+        "Le sentier monte sur la colline.",
+        "Au sommet de la colline, il y a une croix."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -958,6 +1574,14 @@
       "examples": [
         "La bouteille est vide.",
         "Il apporte une bouteille d'eau."
+      ],
+      "meaningClues": [
+        "Un récipient étroit pour les liquides.",
+        "Objet en verre ou en plastique pour boire."
+      ],
+      "blankSentences": [
+        "Il faut vider la bouteille.",
+        "La bouteille de lait est pleine."
       ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
@@ -971,6 +1595,14 @@
         "Une feuille tombe de l'arbre.",
         "Il écrit sur une feuille blanche."
       ],
+      "meaningClues": [
+        "Une partie plate et verte d'un arbre.",
+        "Un morceau de papier."
+      ],
+      "blankSentences": [
+        "L'enfant ramasse une feuille jaune.",
+        "La feuille de papier est dans le dossier."
+      ],
       "hint": "Deux l au milieu.",
       "tricky": "double l"
     },
@@ -982,6 +1614,14 @@
       "examples": [
         "L'accueil ouvre à huit heures.",
         "Le bureau d'accueil est à droite."
+      ],
+      "meaningClues": [
+        "L'endroit où on reçoit les visiteurs.",
+        "La façon de recevoir quelqu'un."
+      ],
+      "blankSentences": [
+        "L'accueil du musée est très aimable.",
+        "Nous demandons un plan à l'accueil."
       ],
       "hint": "Deux c au début.",
       "tricky": "double c"
@@ -995,6 +1635,14 @@
         "Il va occuper la grande table.",
         "Cette table peut occuper six personnes."
       ],
+      "meaningClues": [
+        "Prendre ou remplir un espace.",
+        "Avoir une tâche ou un poste."
+      ],
+      "blankSentences": [
+        "Les enfants vont occuper le salon.",
+        "Ce canapé peut occuper tout le mur."
+      ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
     },
@@ -1006,6 +1654,14 @@
       "examples": [
         "Le spectacle a eu du succès.",
         "La fête a eu un grand succès."
+      ],
+      "meaningClues": [
+        "Un bon résultat ou une réussite.",
+        "Ce qui plaît au public."
+      ],
+      "blankSentences": [
+        "Le concert a eu un grand succès.",
+        "Son livre a connu un vif succès."
       ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
@@ -1019,6 +1675,14 @@
         "Il parle avec un accent du nord.",
         "Son accent est facile à comprendre."
       ],
+      "meaningClues": [
+        "La façon de prononcer une langue.",
+        "Une marque sur une lettre, comme é."
+      ],
+      "blankSentences": [
+        "Il a un accent anglais.",
+        "L'accent du Sud se remarque vite."
+      ],
       "hint": "Deux c au milieu.",
       "tricky": "double c"
     },
@@ -1030,6 +1694,14 @@
       "examples": [
         "Il faut additionner les deux nombres.",
         "Il faut additionner ces deux prix."
+      ],
+      "meaningClues": [
+        "Calculer la somme de nombres.",
+        "Mettre ensemble deux quantités."
+      ],
+      "blankSentences": [
+        "Il faut additionner les deux totales.",
+        "Le maître va additionner les points."
       ],
       "hint": "Deux d au milieu.",
       "tricky": "double d"
@@ -1043,6 +1715,14 @@
         "La commande arrive demain.",
         "Je passe une commande au restaurant."
       ],
+      "meaningClues": [
+        "Une demande de marchandises ou de plats.",
+        "Ce qu'un client demande à un serveur."
+      ],
+      "blankSentences": [
+        "La commande de livres est arrivée.",
+        "Le serveur prend notre commande."
+      ],
       "hint": "Deux m au milieu.",
       "tricky": "double m"
     },
@@ -1054,6 +1734,14 @@
       "examples": [
         "Il faut annuler la réunion.",
         "Nous devons annuler la sortie."
+      ],
+      "meaningClues": [
+        "Supprimer un rendez-vous ou un projet.",
+        "Défaire ce qui était prévu."
+      ],
+      "blankSentences": [
+        "Il faut annuler le voyage.",
+        "Elle doit annuler son rendez-vous."
       ],
       "hint": "Deux n au milieu.",
       "tricky": "double n"
@@ -1067,6 +1755,14 @@
         "Je vais nettoyer la cuisine.",
         "Il faut nettoyer la table."
       ],
+      "meaningClues": [
+        "Enlever la saleté.",
+        "Rendre propre."
+      ],
+      "blankSentences": [
+        "Je vais nettoyer les vitres.",
+        "Il faut nettoyer le four."
+      ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
     },
@@ -1078,6 +1774,14 @@
       "examples": [
         "Il faut attendre le bus.",
         "Je vais attendre devant la porte."
+      ],
+      "meaningClues": [
+        "Rester jusqu'à ce que quelqu'un arrive.",
+        "Patienter un moment."
+      ],
+      "blankSentences": [
+        "Nous allons attendre le facteur.",
+        "Il faut attendre que la pluie cesse."
       ],
       "hint": "Deux t au milieu.",
       "tricky": "double t"
@@ -1091,6 +1795,14 @@
         "Il a beaucoup de livres.",
         "Elle travaille beaucoup cette semaine."
       ],
+      "meaningClues": [
+        "Une grande quantité.",
+        "Un nombre important."
+      ],
+      "blankSentences": [
+        "Il y a beaucoup de monde au marché.",
+        "Elle a beaucoup aimé le film."
+      ],
       "hint": "Souvent suivi de « de ».",
       "tricky": "eau au début"
     },
@@ -1102,6 +1814,14 @@
       "examples": [
         "Elle arrive toujours à l'heure.",
         "Il garde toujours son parapluie."
+      ],
+      "meaningClues": [
+        "À tout moment ou sans cesse.",
+        "Sans arrêt ou à chaque fois."
+      ],
+      "blankSentences": [
+        "Il est toujours le premier arrivé.",
+        "Elle pense toujours à ses clés."
       ],
       "hint": "Mot invariable qui finit par s.",
       "tricky": "s final"
@@ -1115,6 +1835,14 @@
         "Dis-moi pourquoi tu ris.",
         "Je sais pourquoi il est parti."
       ],
+      "meaningClues": [
+        "Pour quelle raison.",
+        "La question qui demande la cause."
+      ],
+      "blankSentences": [
+        "Dis-moi pourquoi le magasin est fermé.",
+        "Tu veux savoir pourquoi il est parti ?"
+      ],
       "hint": "Demande une cause.",
       "tricky": "pour plus quoi"
     },
@@ -1126,6 +1854,14 @@
       "examples": [
         "Je pars maintenant.",
         "Il faut partir maintenant."
+      ],
+      "meaningClues": [
+        "En ce moment.",
+        "Tout de suite, au présent."
+      ],
+      "blankSentences": [
+        "Le train part maintenant.",
+        "Il faut répondre maintenant."
       ],
       "hint": "Veut dire tout de suite.",
       "tricky": "main plus tenant"
@@ -1139,6 +1875,14 @@
         "Donne-moi quelque chose.",
         "J'ai quelque chose pour toi."
       ],
+      "meaningClues": [
+        "Un petit nombre ou un peu de.",
+        "Sert à former une quantité indéterminée."
+      ],
+      "blankSentences": [
+        "Il faut quelque chose de chaud.",
+        "J'ai quelque part une vieille photo."
+      ],
       "hint": "Souvent devant « chose ».",
       "tricky": "quel plus que"
     },
@@ -1150,6 +1894,14 @@
       "examples": [
         "Il faut que chacun apporte un plat.",
         "Nous avons chacun un billet."
+      ],
+      "meaningClues": [
+        "Toutes les personnes, une par une.",
+        "Chaque individu d'un groupe."
+      ],
+      "blankSentences": [
+        "Que chacun apporte une chaise.",
+        "Nous avons chacun un verre."
       ],
       "hint": "Chaque personne.",
       "tricky": "un à la fin"
@@ -1163,6 +1915,14 @@
         "Le livre est entre nous deux.",
         "Il y a un grand arbre entre les maisons."
       ],
+      "meaningClues": [
+        "Au milieu de deux choses.",
+        "La position au milieu."
+      ],
+      "blankSentences": [
+        "Le canapé est entre la table et le mur.",
+        "Restez entre nous deux."
+      ],
       "hint": "Au milieu de deux choses.",
       "tricky": "e muet final"
     },
@@ -1174,6 +1934,14 @@
       "examples": [
         "Tu veux encore du thé ?",
         "Il reste encore du gâteau."
+      ],
+      "meaningClues": [
+        "Une fois de plus.",
+        "De nouveau ou toujours."
+      ],
+      "blankSentences": [
+        "Tu veux encore du café ?",
+        "Le film dure encore une heure."
       ],
       "hint": "Une fois de plus.",
       "tricky": "enc plus ore"
@@ -1187,6 +1955,14 @@
         "Il ne boit jamais de café.",
         "Elle n'oublie jamais son sac."
       ],
+      "meaningClues": [
+        "En aucun moment.",
+        "À aucune époque."
+      ],
+      "blankSentences": [
+        "Il ne mange jamais de viande.",
+        "Je n'ai jamais vu la mer."
+      ],
       "hint": "Mot négatif.",
       "tricky": "jam plus ais"
     },
@@ -1198,6 +1974,14 @@
       "examples": [
         "Il pleut depuis ce matin.",
         "Je connais Marie depuis longtemps."
+      ],
+      "meaningClues": [
+        "À partir d'un moment du passé jusqu'à maintenant.",
+        "Indique le début d'une durée."
+      ],
+      "blankSentences": [
+        "Elle attend depuis une heure.",
+        "Il fait froid depuis deux jours."
       ],
       "hint": "Marque le début dans le temps.",
       "tricky": "de plus puis"
@@ -1211,6 +1995,14 @@
         "Elle lit pendant le trajet.",
         "Il travaille pendant la nuit."
       ],
+      "meaningClues": [
+        "Durant une période de temps.",
+        "L'espace de temps où une action dure."
+      ],
+      "blankSentences": [
+        "Je dors pendant le vol.",
+        "Elle a vécu pendant dix ans à Nice."
+      ],
       "hint": "Durée d'une action.",
       "tricky": "pen plus dant"
     },
@@ -1222,6 +2014,14 @@
       "examples": [
         "Finis ton travail, ensuite tu sors.",
         "Nous prenons le café, ensuite nous partons."
+      ],
+      "meaningClues": [
+        "Juste après cela.",
+        "Puis, dans l'ordre."
+      ],
+      "blankSentences": [
+        "Il mange, ensuite il part.",
+        "Écris la lettre, ensuite tu l'enverras."
       ],
       "hint": "Après cela.",
       "tricky": "en plus suite"
@@ -1235,6 +2035,14 @@
         "Je mange, puis je sors.",
         "Il ouvre la boîte, puis il rit."
       ],
+      "meaningClues": [
+        "Ensuite ou après cela.",
+        "Marque le moment suivant."
+      ],
+      "blankSentences": [
+        "Je bois un thé, puis je lis.",
+        "Il range la cuisine, puis il sort."
+      ],
       "hint": "Mot de liaison qui finit par s.",
       "tricky": "p-u-i-s"
     },
@@ -1246,6 +2054,14 @@
       "examples": [
         "Moi aussi, je viens.",
         "Elle parle aussi anglais."
+      ],
+      "meaningClues": [
+        "De la même façon ou autant.",
+        "En plus ou également."
+      ],
+      "blankSentences": [
+        "Elle parle aussi espagnol.",
+        "Je viens à la fête aussi."
       ],
       "hint": "Veut dire également.",
       "tricky": "au plus ssi"
@@ -1259,6 +2075,14 @@
         "Il fait très froid.",
         "Le thé est très chaud."
       ],
+      "meaningClues": [
+        "Beaucoup ou fortement.",
+        "Indique un haut degré."
+      ],
+      "blankSentences": [
+        "Le café est très sucré.",
+        "Il fait très froid dehors."
+      ],
       "hint": "Accent grave sur le e.",
       "tricky": "accent grave"
     },
@@ -1270,6 +2094,14 @@
       "examples": [
         "On se voit après le repas.",
         "Nous sortons après le dîner."
+      ],
+      "meaningClues": [
+        "Plus tard qu'un moment donné.",
+        "Derrière dans le temps ou l'espace."
+      ],
+      "blankSentences": [
+        "Nous partirons après le déjeuner.",
+        "Elle appelle sa sœur après le travail."
       ],
       "hint": "Indique ce qui suit.",
       "tricky": "accent grave sur le e"
@@ -1283,6 +2115,14 @@
         "Viens avant huit heures.",
         "Il faut payer avant de partir."
       ],
+      "meaningClues": [
+        "Plus tôt qu'un moment donné.",
+        "Devant dans le temps."
+      ],
+      "blankSentences": [
+        "Pense à fermer avant de partir.",
+        "Il faut réserver avant samedi."
+      ],
       "hint": "Contraire de après.",
       "tricky": "a plus vant"
     },
@@ -1294,6 +2134,14 @@
       "examples": [
         "Les enfants jouent dehors.",
         "Le chien dort dehors."
+      ],
+      "meaningClues": [
+        "À l'extérieur d'un bâtiment.",
+        "Pas dans la maison."
+      ],
+      "blankSentences": [
+        "Nous mangeons dehors quand il fait beau.",
+        "Le chat dort dehors sur le mur."
       ],
       "hint": "Contraire de dedans.",
       "tricky": "de plus hors"
@@ -1307,6 +2155,14 @@
         "Le chat reste dedans.",
         "Il fait chaud dedans en hiver."
       ],
+      "meaningClues": [
+        "À l'intérieur d'un lieu.",
+        "Pas à l'extérieur."
+      ],
+      "blankSentences": [
+        "Il fait doux dedans ce soir.",
+        "Range les jouets dedans."
+      ],
       "hint": "Contraire de dehors.",
       "tricky": "de plus dans"
     },
@@ -1318,6 +2174,14 @@
       "examples": [
         "À demain matin !",
         "Nous partons demain à midi."
+      ],
+      "meaningClues": [
+        "Le jour qui suit aujourd'hui.",
+        "Le jour suivant."
+      ],
+      "blankSentences": [
+        "Nous allons nous voir demain.",
+        "Le marché ouvre demain matin."
       ],
       "hint": "Le jour qui suit.",
       "tricky": "de plus main"
@@ -1331,6 +2195,14 @@
         "Je l'ai vu hier.",
         "Il a plu hier soir."
       ],
+      "meaningClues": [
+        "Le jour qui précède aujourd'hui.",
+        "Le jour d'avant."
+      ],
+      "blankSentences": [
+        "Nous sommes allés au parc hier.",
+        "Elle a fini son travail hier."
+      ],
       "hint": "Le jour qui précède.",
       "tricky": "h aspiré"
     },
@@ -1342,6 +2214,14 @@
       "examples": [
         "La pluie va bientôt cesser.",
         "Le printemps arrive bientôt."
+      ],
+      "meaningClues": [
+        "Dans peu de temps.",
+        "Sous peu."
+      ],
+      "blankSentences": [
+        "Le dîner sera bientôt prêt.",
+        "On se reverra bientôt."
       ],
       "hint": "Dans peu de temps.",
       "tricky": "accent circonflexe"
@@ -1355,6 +2235,14 @@
         "Je viens souvent ici.",
         "Nous allons souvent au marché."
       ],
+      "meaningClues": [
+        "Beaucoup de fois.",
+        "Fréquemment."
+      ],
+      "blankSentences": [
+        "Il va souvent à la bibliothèque.",
+        "Elle nous appelle souvent."
+      ],
       "hint": "Fréquemment.",
       "tricky": "sou plus vent"
     },
@@ -1366,6 +2254,14 @@
       "examples": [
         "Il pleut parfois en été.",
         "Je bois parfois du thé le soir."
+      ],
+      "meaningClues": [
+        "De temps en temps.",
+        "Quelquefois, pas toujours."
+      ],
+      "blankSentences": [
+        "Il vient parfois avec ses enfants.",
+        "Nous mangeons parfois au café."
       ],
       "hint": "Quelquefois.",
       "tricky": "par plus fois"
@@ -1379,6 +2275,14 @@
         "Il est presque midi.",
         "Le travail est presque fini."
       ],
+      "meaningClues": [
+        "À peu de chose près.",
+        "Pas tout à fait, mais très proche."
+      ],
+      "blankSentences": [
+        "Le verre est presque vide.",
+        "Il est presque l'heure du départ."
+      ],
       "hint": "Il ne manque pas grand-chose.",
       "tricky": "pres plus que"
     },
@@ -1390,6 +2294,14 @@
       "examples": [
         "C'est vraiment délicieux.",
         "Elle est vraiment contente ce matin."
+      ],
+      "meaningClues": [
+        "Pour de vrai, sincèrement.",
+        "Tout à fait ou en vérité."
+      ],
+      "blankSentences": [
+        "Elle est vraiment ravie du cadeau.",
+        "Ce gâteau est vraiment bon."
       ],
       "hint": "Pour insister.",
       "tricky": "vrai plus ment"
@@ -1403,6 +2315,14 @@
         "Ne sois pas en retard, surtout.",
         "Il faut surtout fermer la porte."
       ],
+      "meaningClues": [
+        "Plus que tout le reste.",
+        "En particulier, avant tout."
+      ],
+      "blankSentences": [
+        "Il aime surtout la musique.",
+        "Ferme bien la porte, surtout."
+      ],
       "hint": "Avant tout.",
       "tricky": "sur plus tout"
     },
@@ -1414,6 +2334,14 @@
       "examples": [
         "Il est petit, pourtant il porte tout.",
         "Il fait froid, pourtant nous sortons."
+      ],
+      "meaningClues": [
+        "Malgré cela, malgré ce fait.",
+        "Cependant, contre toute attente."
+      ],
+      "blankSentences": [
+        "Il pleut, pourtant nous allons sortir.",
+        "Il est jeune, pourtant il conduit bien."
       ],
       "hint": "Marque l'opposition.",
       "tricky": "pour plus tant"
@@ -1427,6 +2355,14 @@
         "Le magasin ferme tôt, cependant.",
         "Le chemin est long, cependant il est agréable."
       ],
+      "meaningClues": [
+        "Toutefois ou néanmoins.",
+        "Malgré ce qui précède."
+      ],
+      "blankSentences": [
+        "Le magasin est fermé, cependant la lumière brille.",
+        "Il est tard, cependant elle continue."
+      ],
       "hint": "Marque le contraste.",
       "tricky": "ce plus pendant"
     },
@@ -1438,6 +2374,14 @@
       "examples": [
         "Le bus arrive, heureusement.",
         "Personne n'est blessé, heureusement."
+      ],
+      "meaningClues": [
+        "Par chance ou grâce au hasard.",
+        "De façon favorable."
+      ],
+      "blankSentences": [
+        "Le taxi est arrivé heureusement.",
+        "Personne n'a été blessé, heureusement."
       ],
       "hint": "Marque une bonne nouvelle.",
       "tricky": "heureux plus ment"
@@ -1451,6 +2395,14 @@
         "Il pleut, malheureusement.",
         "Le match est annulé, malheureusement."
       ],
+      "meaningClues": [
+        "Par malchance ou tristement.",
+        "De façon regrettable."
+      ],
+      "blankSentences": [
+        "Le concert est annulé, malheureusement.",
+        "Elle a perdu son sac, malheureusement."
+      ],
       "hint": "Marque une mauvaise nouvelle.",
       "tricky": "mal plus heureux plus ment"
     },
@@ -1462,6 +2414,14 @@
       "examples": [
         "Il a, évidemment, oublié.",
         "Nous acceptons l'invitation, évidemment."
+      ],
+      "meaningClues": [
+        "De façon claire et certaine.",
+        "Bien sûr, comme on peut s'y attendre."
+      ],
+      "blankSentences": [
+        "Il va pleuvoir, évidemment.",
+        "Elle accepte, évidemment, avec joie."
       ],
       "hint": "Cela va de soi.",
       "tricky": "accent aigu"
@@ -1475,6 +2435,14 @@
         "Il sort rarement le soir.",
         "Elle regarde rarement la télévision."
       ],
+      "meaningClues": [
+        "Presque jamais.",
+        "Peu de fois."
+      ],
+      "blankSentences": [
+        "Il vient rarement au bureau.",
+        "Nous mangeons rarement dehors."
+      ],
       "hint": "Peu de fois.",
       "tricky": "rare plus ment"
     },
@@ -1486,6 +2454,14 @@
       "examples": [
         "Il est tellement gentil.",
         "Il pleut tellement ce matin."
+      ],
+      "meaningClues": [
+        "À un point très fort.",
+        "Si fort que cela se remarque."
+      ],
+      "blankSentences": [
+        "Il est tellement drôle !",
+        "La file est tellement longue !"
       ],
       "hint": "Si fort, à ce point.",
       "tricky": "telle plus ment"
@@ -1499,6 +2475,14 @@
         "Nous restons ici, finalement.",
         "Il a finalement trouvé la clé."
       ],
+      "meaningClues": [
+        "En fin de compte.",
+        "À la fin, après tout."
+      ],
+      "blankSentences": [
+        "Ils ont finalement pris le train.",
+        "Nous avons finalement choisi la mer."
+      ],
       "hint": "À la fin.",
       "tricky": "final plus e plus ment"
     },
@@ -1510,6 +2494,14 @@
       "examples": [
         "Réponds simplement à la lettre.",
         "Il faut simplement signer ici."
+      ],
+      "meaningClues": [
+        "De façon simple, sans détour.",
+        "Seulement ou juste."
+      ],
+      "blankSentences": [
+        "Il faut simplement remplir ce papier.",
+        "Elle répond simplement à la question."
       ],
       "hint": "De façon simple.",
       "tricky": "simple plus ment"
@@ -1523,6 +2515,14 @@
         "Le jardin est derrière la maison.",
         "Le chat dort derrière le canapé."
       ],
+      "meaningClues": [
+        "À l'arrière de quelque chose.",
+        "À l'opposé de devant."
+      ],
+      "blankSentences": [
+        "Le garage est derrière la maison.",
+        "Ils se cachent derrière le mur."
+      ],
       "hint": "Contraire de devant.",
       "tricky": "r plus ière"
     },
@@ -1534,6 +2534,14 @@
       "examples": [
         "Attends-moi devant la porte.",
         "La voiture est devant la maison."
+      ],
+      "meaningClues": [
+        "À l'avant de quelque chose.",
+        "Face à, dans la direction du regard."
+      ],
+      "blankSentences": [
+        "Le bus s'arrête devant l'école.",
+        "Il attend devant la boulangerie."
       ],
       "hint": "Contraire de derrière.",
       "tricky": "de plus vant"
@@ -1547,6 +2555,14 @@
         "Nous chantons ensemble.",
         "Nous préparons le repas ensemble."
       ],
+      "meaningClues": [
+        "Avec les uns et les autres.",
+        "L'un avec l'autre, en groupe."
+      ],
+      "blankSentences": [
+        "Nous allons marcher ensemble jusqu'au parc.",
+        "Ils jouent ensemble dans la cour."
+      ],
       "hint": "Avec les autres.",
       "tricky": "en plus semble"
     },
@@ -1558,6 +2574,14 @@
       "examples": [
         "Sais-tu combien coûte ce pain ?",
         "Il demande combien coûtent les billets."
+      ],
+      "meaningClues": [
+        "Pour demander une quantité ou un prix.",
+        "Mot de la question sur le nombre."
+      ],
+      "blankSentences": [
+        "Tu sais combien coûte cette veste ?",
+        "Dis-moi combien tu en veux."
       ],
       "hint": "Demande une quantité.",
       "tricky": "com plus bien"
@@ -1571,6 +2595,14 @@
         "Un grand merci pour le thé.",
         "Je dis merci au chauffeur."
       ],
+      "meaningClues": [
+        "Un mot de gratitude.",
+        "Parole de gratitude."
+      ],
+      "blankSentences": [
+        "Je te dis merci pour le repas.",
+        "Un grand merci pour votre aide."
+      ],
       "hint": "Mot de politesse.",
       "tricky": "c final"
     },
@@ -1582,6 +2614,14 @@
       "examples": [
         "Nous cherchons un logement ailleurs.",
         "Il cherche du travail ailleurs."
+      ],
+      "meaningClues": [
+        "Dans un autre lieu.",
+        "À un autre endroit."
+      ],
+      "blankSentences": [
+        "Il faut chercher ailleurs.",
+        "Elle pense souvent à vivre ailleurs."
       ],
       "hint": "Dans un autre endroit.",
       "tricky": "ail plus leurs"
@@ -1595,6 +2635,14 @@
         "La pomme est rouge.",
         "Elle porte un manteau rouge."
       ],
+      "meaningClues": [
+        "La couleur du sang et de la fraise.",
+        "Couleur vive comme une tomate."
+      ],
+      "blankSentences": [
+        "La fleur est rouge vif.",
+        "Il boit du vin rouge."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou au milieu"
     },
@@ -1606,6 +2654,14 @@
       "examples": [
         "Le jour se lève.",
         "Nous partons le jour même."
+      ],
+      "meaningClues": [
+        "La période où il fait clair.",
+        "Une durée de vingt-quatre heures."
+      ],
+      "blankSentences": [
+        "Le jour dure plus longtemps en été.",
+        "Nous partons pour un jour seulement."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1619,6 +2675,14 @@
         "Dis bonjour à ta voisine.",
         "Je dis bonjour au gardien."
       ],
+      "meaningClues": [
+        "Salutation du matin ou de la journée.",
+        "Mot qu'on dit en arrivant."
+      ],
+      "blankSentences": [
+        "Il dit bonjour à la boulangère.",
+        "Dis bonjour aux invités."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1630,6 +2694,14 @@
       "examples": [
         "Il aime courir le matin.",
         "Il faut courir pour prendre le bus."
+      ],
+      "meaningClues": [
+        "Se déplacer très vite à pied.",
+        "Aller vite pour arriver à temps."
+      ],
+      "blankSentences": [
+        "Il faut courir pour attraper le tram.",
+        "Les enfants aiment courir dans le parc."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1643,6 +2715,14 @@
         "Ce cadeau est pour toi.",
         "Il travaille pour une petite entreprise."
       ],
+      "meaningClues": [
+        "Indique le but ou la destination.",
+        "Sert à dire en faveur de qui."
+      ],
+      "blankSentences": [
+        "Ce livre est pour ma sœur.",
+        "Nous partons pour trois jours."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1654,6 +2734,14 @@
       "examples": [
         "La plante va mourir sans eau.",
         "Les fleurs vont mourir sans eau."
+      ],
+      "meaningClues": [
+        "Finir sa vie.",
+        "Perdre la vie."
+      ],
+      "blankSentences": [
+        "Le vieil arbre va mourir.",
+        "Les animaux peuvent mourir de froid."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1667,6 +2755,14 @@
         "Il faut nourrir le chat.",
         "Elle va nourrir les oiseaux."
       ],
+      "meaningClues": [
+        "Donner à manger.",
+        "Fournir la nourriture nécessaire."
+      ],
+      "blankSentences": [
+        "Il faut nourrir les poissons.",
+        "Elle va nourrir le chien."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1678,6 +2774,14 @@
       "examples": [
         "Je veux pouvoir venir.",
         "Je veux pouvoir partir tôt."
+      ],
+      "meaningClues": [
+        "Avoir la capacité de faire.",
+        "Être en mesure de."
+      ],
+      "blankSentences": [
+        "Il veut pouvoir choisir lui-même.",
+        "Je vais pouvoir vous aider."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1691,6 +2795,14 @@
         "Il faut vouloir réussir.",
         "Ils vont vouloir un autre essai."
       ],
+      "meaningClues": [
+        "Désirer quelque chose.",
+        "Avoir l'intention de."
+      ],
+      "blankSentences": [
+        "Elle va vouloir un autre gâteau.",
+        "Ils semblent vouloir partir tôt."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1702,6 +2814,14 @@
       "examples": [
         "Il a douze billes.",
         "Le gâteau coûte douze euros."
+      ],
+      "meaningClues": [
+        "Le nombre 12.",
+        "Le nombre après onze."
+      ],
+      "blankSentences": [
+        "Il y a douze chaises dans la salle.",
+        "La boîte contient douze crayons."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1715,6 +2835,14 @@
         "Il se coupe le pouce.",
         "Il donne un coup de pouce à son frère."
       ],
+      "meaningClues": [
+        "Le doigt le plus court de la main.",
+        "Unité de mesure anglaise."
+      ],
+      "blankSentences": [
+        "Elle lève le pouce pour dire oui.",
+        "Le bébé suce son pouce."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1726,6 +2854,14 @@
       "examples": [
         "Ferme la bouche en mangeant.",
         "Il a la bouche sèche."
+      ],
+      "meaningClues": [
+        "L'ouverture du visage pour manger.",
+        "Partie du corps qui sert à parler."
+      ],
+      "blankSentences": [
+        "Il a la bouche pleine.",
+        "Ouvre la bouche, s'il te plaît."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1739,6 +2875,14 @@
         "Il prend une douche le matin.",
         "Il faut réparer la douche."
       ],
+      "meaningClues": [
+        "De l'eau qui tombe pour se laver.",
+        "Cabine de salle de bains pour se laver."
+      ],
+      "blankSentences": [
+        "La douche est en panne.",
+        "Il prend une douche après le sport."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1750,6 +2894,14 @@
       "examples": [
         "Allume une bougie sur la table.",
         "La bougie éclaire la chambre."
+      ],
+      "meaningClues": [
+        "Un objet qui donne de la lumière.",
+        "Un bâton de cire avec une mèche."
+      ],
+      "blankSentences": [
+        "La bougie brûle sur la table.",
+        "Souffle la bougie du gâteau."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1763,6 +2915,14 @@
         "La banque est sur le boulevard.",
         "Le bus longe le boulevard."
       ],
+      "meaningClues": [
+        "Une grande rue de la ville.",
+        "Une avenue large et longue."
+      ],
+      "blankSentences": [
+        "Il traverse le boulevard au feu.",
+        "Les arbres bordent le boulevard."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1774,6 +2934,14 @@
       "examples": [
         "Il offre un bouquet de fleurs.",
         "Le bouquet est sur la table."
+      ],
+      "meaningClues": [
+        "Un groupe de fleurs attachées.",
+        "Des fleurs offertes dans du papier."
+      ],
+      "blankSentences": [
+        "Elle choisit un bouquet de roses.",
+        "Le bouquet parfume le salon."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1787,6 +2955,14 @@
         "La boutique ouvre à neuf heures.",
         "La boutique vend des chaussures."
       ],
+      "meaningClues": [
+        "Un petit magasin.",
+        "Un lieu où on vend des produits."
+      ],
+      "blankSentences": [
+        "La boutique vend des chapeaux.",
+        "Cette boutique est ouverte le dimanche."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1798,6 +2974,14 @@
       "examples": [
         "L'enfant lance une boule de neige.",
         "L'enfant tient une boule de glace."
+      ],
+      "meaningClues": [
+        "Un objet rond.",
+        "Une forme sphérique."
+      ],
+      "blankSentences": [
+        "Il roule une boule de papier.",
+        "La boule du jeu est lourde."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1811,6 +2995,14 @@
         "Il ajoute de la poudre de cacao.",
         "Le sucre en poudre est dans le placard."
       ],
+      "meaningClues": [
+        "Des grains très fins.",
+        "Ce qui reste quand une matière est broyée."
+      ],
+      "blankSentences": [
+        "La poudre de café sent bon.",
+        "Il faut mélanger la poudre avec de l'eau."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1822,6 +3014,14 @@
       "examples": [
         "La poule picore dans la cour.",
         "La poule reste près de la ferme."
+      ],
+      "meaningClues": [
+        "Un oiseau de ferme qui pond des œufs.",
+        "Femelle du coq."
+      ],
+      "blankSentences": [
+        "La poule pond un œuf chaque matin.",
+        "La poule cherche des graines dans la cour."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1835,6 +3035,14 @@
         "La petite fille tient une poupée.",
         "La poupée est sur le lit."
       ],
+      "meaningClues": [
+        "Un jouet qui ressemble à une petite fille.",
+        "Jouet en forme de bébé."
+      ],
+      "blankSentences": [
+        "Elle dort avec sa poupée.",
+        "La poupée a une robe rouge."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1846,6 +3054,14 @@
       "examples": [
         "La route est longue.",
         "La route traverse la forêt."
+      ],
+      "meaningClues": [
+        "Un chemin pour les voitures.",
+        "La voie qui mène d'un lieu à un autre."
+      ],
+      "blankSentences": [
+        "La route est fermée pour travaux.",
+        "Il faut suivre la route nationale."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1859,6 +3075,14 @@
         "La roue du vélo tourne.",
         "Il change une roue de vélo."
       ],
+      "meaningClues": [
+        "Un objet rond qui tourne.",
+        "Pièce ronde d'une voiture ou d'un vélo."
+      ],
+      "blankSentences": [
+        "La roue arrière est crevée.",
+        "Le moulin tourne sa roue."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1870,6 +3094,14 @@
       "examples": [
         "Prends un rouleau de papier.",
         "Il peint le mur avec un rouleau."
+      ],
+      "meaningClues": [
+        "Un objet cylindrique roulé.",
+        "Cylindre de papier ou de peinture."
+      ],
+      "blankSentences": [
+        "Il achète un rouleau de ruban.",
+        "Le rouleau est dans le placard."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1883,6 +3115,14 @@
         "Une rougeur apparaît sur sa joue.",
         "Une légère rougeur couvre son visage."
       ],
+      "meaningClues": [
+        "Une marque rouge sur la peau.",
+        "Couleur rose ou rouge du visage."
+      ],
+      "blankSentences": [
+        "Une rougeur monte à ses joues.",
+        "Il a une rougeur après le soleil."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1894,6 +3134,14 @@
       "examples": [
         "C'est une vieille coutume locale.",
         "Il faut respecter cette coutume."
+      ],
+      "meaningClues": [
+        "Une habitude ancienne.",
+        "Une tradition d'un pays."
+      ],
+      "blankSentences": [
+        "La coutume veut qu'on offre du pain.",
+        "C'est la coutume ici de boire du thé."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1907,6 +3155,14 @@
         "La culture locale est riche.",
         "La culture du blé est importante ici."
       ],
+      "meaningClues": [
+        "L'ensemble des arts et des idées d'un peuple.",
+        "L'action de cultiver la terre."
+      ],
+      "blankSentences": [
+        "La culture du maïs est courante ici.",
+        "Il s'intéresse à la culture grecque."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1918,6 +3174,14 @@
       "examples": [
         "Il mange avec une fourchette.",
         "La fourchette est à côté de l'assiette."
+      ],
+      "meaningClues": [
+        "Un ustensile à dents pour manger.",
+        "Couvert avec des pointes."
+      ],
+      "blankSentences": [
+        "Il manque une fourchette sur la table.",
+        "Prends une fourchette pour le gâteau."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1931,6 +3195,14 @@
         "Le magasin peut fournir le pain.",
         "Il faut fournir un justificatif."
       ],
+      "meaningClues": [
+        "Donner ou livrer ce qui est nécessaire.",
+        "Mettre à disposition."
+      ],
+      "blankSentences": [
+        "Le magasin va fournir le matériel.",
+        "Elle doit fournir les billets."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1942,6 +3214,14 @@
       "examples": [
         "Il est de retour demain.",
         "Nous attendons le retour du printemps."
+      ],
+      "meaningClues": [
+        "Le fait de revenir.",
+        "La rentrée au point de départ."
+      ],
+      "blankSentences": [
+        "Nous attendons son retour avec joie.",
+        "Le retour du ferry est à six heures."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1955,6 +3235,14 @@
         "Les enfants jouent autour de la table.",
         "Il y a des fleurs autour de la maison."
       ],
+      "meaningClues": [
+        "De tous les côtés d'un objet.",
+        "Dans le voisinage, près d'un lieu."
+      ],
+      "blankSentences": [
+        "Il y a une haie autour du jardin.",
+        "Les amis se rassemblent autour de la table."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1966,6 +3254,14 @@
       "examples": [
         "Il faut tourner à droite.",
         "La roue va tourner."
+      ],
+      "meaningClues": [
+        "Changer de direction.",
+        "Faire bouger en rond."
+      ],
+      "blankSentences": [
+        "Le vent va tourner au nord.",
+        "Il faut tourner la poignée."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -1979,6 +3275,14 @@
         "Elle a un grand sourire.",
         "Il répond avec un sourire."
       ],
+      "meaningClues": [
+        "Un signe de joie avec la bouche.",
+        "Mine heureuse sans parler."
+      ],
+      "blankSentences": [
+        "Elle répond avec un sourire.",
+        "Son sourire invite à la discussion."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -1990,6 +3294,14 @@
       "examples": [
         "J'ai un bon souvenir de ce jour.",
         "Il garde un souvenir de son voyage."
+      ],
+      "meaningClues": [
+        "Ce qu'on garde en mémoire.",
+        "Un objet qui rappelle un moment."
+      ],
+      "blankSentences": [
+        "J'ai un souvenir de cette plage.",
+        "Ce village est un souvenir d'enfance."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -2003,6 +3315,14 @@
         "Appelle les secours tout de suite.",
         "Le poste de secours est sur la plage."
       ],
+      "meaningClues": [
+        "L'aide apportée en cas de danger.",
+        "Les personnes qui aident lors d'un accident."
+      ],
+      "blankSentences": [
+        "Il faut appeler les secours.",
+        "Le poste de secours est ouvert."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -2014,6 +3334,14 @@
       "examples": [
         "Son discours a plu à tous.",
         "Il prépare un discours pour demain."
+      ],
+      "meaningClues": [
+        "Une allocution devant un public.",
+        "Un texte prononcé en public."
+      ],
+      "blankSentences": [
+        "Son discours a duré dix minutes.",
+        "Le maire prépare son discours."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -2027,6 +3355,14 @@
         "Il faut secouer la bouteille.",
         "Il faut secouer le tapis."
       ],
+      "meaningClues": [
+        "Agiter fortement.",
+        "Bouger de haut en bas."
+      ],
+      "blankSentences": [
+        "Il faut secouer l'arbre.",
+        "Elle va secouer les draps."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -2038,6 +3374,14 @@
       "examples": [
         "Le couloir est éclairé.",
         "Les chaises sont dans le couloir."
+      ],
+      "meaningClues": [
+        "Un passage étroit dans un bâtiment.",
+        "Un espace qui mène aux pièces."
+      ],
+      "blankSentences": [
+        "Le couloir mène à la cuisine.",
+        "Il attend dans le couloir."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -2051,6 +3395,14 @@
         "La couleur du ciel change.",
         "Cette couleur te va bien."
       ],
+      "meaningClues": [
+        "Ce que l'on voit comme rouge ou bleu.",
+        "La teinte d'un objet."
+      ],
+      "blankSentences": [
+        "La couleur de la mer est grise.",
+        "Quelle couleur préfères-tu ?"
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -2062,6 +3414,14 @@
       "examples": [
         "Il faut du courage pour continuer.",
         "Elle accepte avec courage."
+      ],
+      "meaningClues": [
+        "La force de ne pas abandonner.",
+        "La bravoure face au danger."
+      ],
+      "blankSentences": [
+        "Il faut du courage pour parler.",
+        "Elle a eu du courage."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -2075,6 +3435,14 @@
         "Le pain est doux ce matin.",
         "Le pull est doux et chaud."
       ],
+      "meaningClues": [
+        "Agréable au toucher.",
+        "Léger et calme, comme un vent d'été."
+      ],
+      "blankSentences": [
+        "Le tissu est doux comme la soie.",
+        "L'air est doux ce soir."
+      ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
     },
@@ -2086,6 +3454,14 @@
       "examples": [
         "Le fauteuil est en velours.",
         "La robe est en velours bleu."
+      ],
+      "meaningClues": [
+        "Un tissu épais et soyeux.",
+        "Étoffe douce au toucher."
+      ],
+      "blankSentences": [
+        "Le coussin est en velours.",
+        "Le velours est vert foncé."
       ],
       "hint": "Contient « ou ».",
       "tricky": "ou"
@@ -2099,6 +3475,14 @@
         "La neige tombe doucement.",
         "Il y a de la neige sur les toits."
       ],
+      "meaningClues": [
+        "De l'eau gelée qui tombe en flocons.",
+        "La matière blanche de l'hiver."
+      ],
+      "blankSentences": [
+        "La neige couvre les montagnes.",
+        "Les enfants jouent dans la neige."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2110,6 +3494,14 @@
       "examples": [
         "Il a seize ans.",
         "La salle contient seize tables."
+      ],
+      "meaningClues": [
+        "Le nombre 16.",
+        "Le nombre après quinze."
+      ],
+      "blankSentences": [
+        "Il y a seize bougies sur le gâteau.",
+        "La classe compte seize élèves."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2123,6 +3515,14 @@
         "La reine visite la ville.",
         "La reine habite au château."
       ],
+      "meaningClues": [
+        "L'épouse d'un roi.",
+        "La femme qui règne sur un pays."
+      ],
+      "blankSentences": [
+        "La reine a visité l'école.",
+        "Le roi et la reine habitent le palais."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2134,6 +3534,14 @@
       "examples": [
         "Il aime peindre des paysages.",
         "Le mur est facile à peindre."
+      ],
+      "meaningClues": [
+        "Faire une image avec des couleurs.",
+        "Couvrir un mur de couleur."
+      ],
+      "blankSentences": [
+        "Il veut peindre la porte en bleu.",
+        "Nous allons peindre la chambre."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2147,6 +3555,14 @@
         "Elle attache sa ceinture.",
         "La ceinture est trop serrée."
       ],
+      "meaningClues": [
+        "Une bande pour attacher un vêtement.",
+        "À mettre autour de la taille en voiture."
+      ],
+      "blankSentences": [
+        "Il boucle sa ceinture avant de partir.",
+        "La ceinture est en cuir."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2158,6 +3574,14 @@
       "examples": [
         "Le médecin cherche une veine.",
         "La veine est bleue sous la peau."
+      ],
+      "meaningClues": [
+        "Un petit vaisseau du sang.",
+        "Un trait bleu sous la peau."
+      ],
+      "blankSentences": [
+        "Il a une veine visible sur la main.",
+        "Le médecin pique dans une veine."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2171,6 +3595,14 @@
         "La lune est pleine ce soir.",
         "La bouteille est pleine d'eau."
       ],
+      "meaningClues": [
+        "Qui est remplie à ras bord.",
+        "Qui n'est pas vide."
+      ],
+      "blankSentences": [
+        "La salle est pleine ce soir.",
+        "La citerne est pleine."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2182,6 +3614,14 @@
       "examples": [
         "Il a treize cartes.",
         "Ma sœur a treize ans."
+      ],
+      "meaningClues": [
+        "Le nombre 13.",
+        "Le nombre après douze."
+      ],
+      "blankSentences": [
+        "Il a treize billes dans sa poche.",
+        "Ils ont treize livres à lire."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2195,6 +3635,14 @@
         "La baleine nage au large.",
         "La baleine est un grand animal."
       ],
+      "meaningClues": [
+        "Un grand animal marin.",
+        "Le plus grand mammifère de l'océan."
+      ],
+      "blankSentences": [
+        "La baleine souffle un jet d'eau.",
+        "Les enfants dessinent une baleine."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2206,6 +3654,14 @@
       "examples": [
         "Il marche avec peine.",
         "Cela vaut la peine d'attendre."
+      ],
+      "meaningClues": [
+        "Un sentiment de tristesse.",
+        "Un petit effort ou une douleur."
+      ],
+      "blankSentences": [
+        "Elle finit son travail avec peine.",
+        "Cela vaut la peine de venir tôt."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2219,6 +3675,14 @@
         "Le mur est beige clair.",
         "Il porte un pantalon beige."
       ],
+      "meaningClues": [
+        "Une couleur claire entre blanc et marron.",
+        "La couleur du sable clair."
+      ],
+      "blankSentences": [
+        "Le canapé est de couleur beige.",
+        "Il porte un pull beige."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2230,6 +3694,14 @@
       "examples": [
         "Il mange un beignet chaud.",
         "Ce beignet est très bon."
+      ],
+      "meaningClues": [
+        "Une pâtisserie ronde et frite.",
+        "Un gâteau sucré cuit dans l'huile."
+      ],
+      "blankSentences": [
+        "Le beignet est sucré.",
+        "Nous mangeons un beignet à la fête."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2243,6 +3715,14 @@
         "Elle utilise un peigne fin.",
         "Le peigne est sur la commode."
       ],
+      "meaningClues": [
+        "Un outil à dents pour coiffer.",
+        "Objet pour démêler les cheveux."
+      ],
+      "blankSentences": [
+        "Elle se coiffe avec un peigne.",
+        "Le peigne est dans la salle de bains."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2254,6 +3734,14 @@
       "examples": [
         "Le magasin a une enseigne bleue.",
         "L'enseigne indique la boulangerie."
+      ],
+      "meaningClues": [
+        "Une pancarte qui indique un magasin.",
+        "Un panneau avec un nom ou un logo."
+      ],
+      "blankSentences": [
+        "L'enseigne clignote au-dessus de la porte.",
+        "La boulangerie a une nouvelle enseigne."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2267,6 +3755,14 @@
         "Il veut atteindre le sommet.",
         "Le train va atteindre Paris à midi."
       ],
+      "meaningClues": [
+        "Arriver jusqu'à un lieu ou un but.",
+        "Joindre un endroit difficile d'accès."
+      ],
+      "blankSentences": [
+        "Nous allons atteindre le village avant midi.",
+        "Il faut atteindre le sommet."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2278,6 +3774,14 @@
       "examples": [
         "Il faut éteindre la lumière.",
         "Pense à éteindre le four."
+      ],
+      "meaningClues": [
+        "Faire cesser la lumière ou le feu.",
+        "Couper un appareil."
+      ],
+      "blankSentences": [
+        "Il faut éteindre les bougies.",
+        "Pense à éteindre la télévision."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2291,6 +3795,14 @@
         "Elle a le teint clair.",
         "Le teint de bébé est doux."
       ],
+      "meaningClues": [
+        "La couleur de la peau.",
+        "L'aspect du visage."
+      ],
+      "blankSentences": [
+        "Son teint est rose et frais.",
+        "Elle a le teint pâle."
+      ],
       "hint": "ei au milieu.",
       "tricky": "ei"
     },
@@ -2302,6 +3814,14 @@
       "examples": [
         "Il porte la lettre sur son sein.",
         "Elle presse le bébé contre son sein."
+      ],
+      "meaningClues": [
+        "La poitrine d'une femme.",
+        "L'intérieur d'un groupe ou d'un lieu."
+      ],
+      "blankSentences": [
+        "Il porte le bébé contre son sein.",
+        "Elle serre le chat contre son sein."
       ],
       "hint": "ei au milieu.",
       "tricky": "ei"
@@ -2315,6 +3835,14 @@
         "La vie à la campagne est calme.",
         "Il gagne sa vie en écrivant."
       ],
+      "meaningClues": [
+        "Le temps entre la naissance et la mort.",
+        "L'existence quotidienne."
+      ],
+      "blankSentences": [
+        "La vie au village est calme.",
+        "Il mène une vie simple."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -2326,6 +3854,14 @@
       "examples": [
         "Mon amie arrive ce soir.",
         "Une amie de ma mère travaille ici."
+      ],
+      "meaningClues": [
+        "Une personne que l'on aime bien.",
+        "Camarade de confiance."
+      ],
+      "blankSentences": [
+        "Mon amie m'appelle ce soir.",
+        "Elle est une amie fidèle."
       ],
       "hint": "ie à la fin.",
       "tricky": "ie"
@@ -2339,6 +3875,14 @@
         "Le spectacle plein de magie plaît aux enfants.",
         "Le magicien fait de la magie."
       ],
+      "meaningClues": [
+        "Un art qui fait des tours surprenants.",
+        "L'effet produit par un tour."
+      ],
+      "blankSentences": [
+        "La magie du spectacle ravit les enfants.",
+        "Il croit encore à la magie."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -2350,6 +3894,14 @@
       "examples": [
         "Cette série est passionnante.",
         "Il regarde une série policière."
+      ],
+      "meaningClues": [
+        "Une émission de télévision à épisodes.",
+        "Un ensemble de choses de même type."
+      ],
+      "blankSentences": [
+        "La série commence à huit heures.",
+        "Cette série a dix épisodes."
       ],
       "hint": "Finit par ie.",
       "tricky": "ie"
@@ -2363,6 +3915,14 @@
         "Nous jouons une partie de cartes.",
         "La partie d'échecs est serrée."
       ],
+      "meaningClues": [
+        "Un morceau d'un tout.",
+        "Un moment passé à jouer ou à s'amuser."
+      ],
+      "blankSentences": [
+        "La partie de football a commencé.",
+        "Il a lu la première partie."
+      ],
       "hint": "ie à la fin.",
       "tricky": "ie"
     },
@@ -2374,6 +3934,14 @@
       "examples": [
         "La sortie est à quinze heures.",
         "Nous préparons une sortie au musée."
+      ],
+      "meaningClues": [
+        "Le moment de quitter un lieu.",
+        "Une promenade ou une visite."
+      ],
+      "blankSentences": [
+        "La sortie de l'école est à midi.",
+        "Nous préparons une sortie au parc."
       ],
       "hint": "ie à la fin.",
       "tricky": "ie"
@@ -2387,6 +3955,14 @@
         "Il lance une pierre dans l'eau.",
         "Le mur est en pierre."
       ],
+      "meaningClues": [
+        "Un morceau de roche.",
+        "Un matériau dur pour construire."
+      ],
+      "blankSentences": [
+        "Il a une pierre dans sa chaussure.",
+        "La vieille maison est en pierre."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2398,6 +3974,14 @@
       "examples": [
         "Il boit une bière fraîche.",
         "La brasserie vend une bière locale."
+      ],
+      "meaningClues": [
+        "Une boisson alcoolisée dorée.",
+        "Boisson faite avec de l'orge."
+      ],
+      "blankSentences": [
+        "Il commande une bière fraîche.",
+        "La bière est servie au comptoir."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2411,6 +3995,14 @@
         "La lumière est douce le matin.",
         "La lumière entre par la fenêtre."
       ],
+      "meaningClues": [
+        "Ce qui éclaire une pièce.",
+        "La clarté du jour."
+      ],
+      "blankSentences": [
+        "La lumière est allumée dans l'entrée.",
+        "Éteins la lumière en sortant."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2422,6 +4014,14 @@
       "examples": [
         "Il est arrivé premier.",
         "Il habite au premier étage."
+      ],
+      "meaningClues": [
+        "Qui est avant tous les autres.",
+        "Le numéro un dans l'ordre."
+      ],
+      "blankSentences": [
+        "Il passe toujours en premier.",
+        "C'est mon premier jour ici."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2435,6 +4035,14 @@
         "C'est le dernier train.",
         "Nous prenons le dernier bus."
       ],
+      "meaningClues": [
+        "Qui est après tous les autres.",
+        "Le plus récent ou le final."
+      ],
+      "blankSentences": [
+        "Il est le dernier arrivé.",
+        "Le dernier étage a une terrasse."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2446,6 +4054,14 @@
       "examples": [
         "Le mois de janvier est froid.",
         "Les soldes commencent en janvier."
+      ],
+      "meaningClues": [
+        "Le premier mois de l'année.",
+        "Le mois des fêtes du nouvel an."
+      ],
+      "blankSentences": [
+        "Le mois de janvier est pluvieux.",
+        "En janvier, les jours sont courts."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2459,6 +4075,14 @@
         "Le mois de février est court.",
         "Il neige souvent en février."
       ],
+      "meaningClues": [
+        "Le deuxième mois de l'année.",
+        "Le mois le plus court."
+      ],
+      "blankSentences": [
+        "En février, il gèle souvent.",
+        "Le carnaval a lieu en février."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2470,6 +4094,14 @@
       "examples": [
         "Elle porte un panier de fruits.",
         "Le panier est plein de légumes."
+      ],
+      "meaningClues": [
+        "Un récipient avec une anse.",
+        "Un objet tressé pour porter des choses."
+      ],
+      "blankSentences": [
+        "Le panier est plein de pommes.",
+        "Elle pose le panier sur l'herbe."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2483,6 +4115,14 @@
         "Ce quartier est très calme.",
         "Il y a une pharmacie dans le quartier."
       ],
+      "meaningClues": [
+        "Une partie d'une ville.",
+        "La zone autour de chez soi."
+      ],
+      "blankSentences": [
+        "Le quartier est calme le soir.",
+        "Il y a un marché dans le quartier."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2494,6 +4134,14 @@
       "examples": [
         "Son métier est boulanger.",
         "Chacun fait son métier avec soin."
+      ],
+      "meaningClues": [
+        "Un travail que l'on fait pour gagner sa vie.",
+        "Une profession apprise avec la pratique."
+      ],
+      "blankSentences": [
+        "Son métier est cuisinier.",
+        "Il apprend un métier manuel."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2507,6 +4155,14 @@
         "Le ciel est dégagé.",
         "Les oiseaux volent dans le ciel."
       ],
+      "meaningClues": [
+        "L'espace bleu au-dessus de nos têtes.",
+        "Ce que l'on voit quand on lève les yeux dehors."
+      ],
+      "blankSentences": [
+        "Le ciel est gris aujourd'hui.",
+        "Les nuages traversent le ciel."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2518,6 +4174,14 @@
       "examples": [
         "Il est fier de son travail.",
         "Il semble fier de sa réussite."
+      ],
+      "meaningClues": [
+        "Content de soi et de son travail.",
+        "Qui ressent de la joie pour un succès."
+      ],
+      "blankSentences": [
+        "Il est fier de sa fille.",
+        "Je suis fier de cette équipe."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2531,6 +4195,14 @@
         "Il dit une prière le soir.",
         "Il fait une prière avant le repas."
       ],
+      "meaningClues": [
+        "Des mots adressés à Dieu.",
+        "Une demande faite avec ferveur."
+      ],
+      "blankSentences": [
+        "Il récite une prière du soir.",
+        "La prière dure quelques minutes."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2542,6 +4214,14 @@
       "examples": [
         "Il parle d'une manière douce.",
         "De cette manière, tout est plus simple."
+      ],
+      "meaningClues": [
+        "La façon de faire quelque chose.",
+        "Le style ou l'allure."
+      ],
+      "blankSentences": [
+        "Il parle d'une manière claire.",
+        "De cette manière, on gagne du temps."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2555,6 +4235,14 @@
         "Cette matière scolaire est utile.",
         "Le bois est une matière naturelle."
       ],
+      "meaningClues": [
+        "Ce dont une chose est faite.",
+        "Une discipline enseignée à l'école."
+      ],
+      "blankSentences": [
+        "La laine est une matière douce.",
+        "Il enseigne une matière nouvelle."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2566,6 +4254,14 @@
       "examples": [
         "La rivière traverse le village.",
         "Les enfants jouent près de la rivière."
+      ],
+      "meaningClues": [
+        "Un cours d'eau qui coule vers la mer.",
+        "Un long ruisseau naturel."
+      ],
+      "blankSentences": [
+        "La rivière est gelée en hiver.",
+        "Nous suivons la rivière à vélo."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2579,6 +4275,14 @@
         "Il y a de la poussière sur l'étagère.",
         "Il essuie la poussière chaque samedi."
       ],
+      "meaningClues": [
+        "De fines particules sur les meubles.",
+        "Ce qui reste sur le sol quand on ne nettoie pas."
+      ],
+      "blankSentences": [
+        "La poussière recouvre les livres.",
+        "Il y a de la poussière partout."
+      ],
       "hint": "ie au milieu.",
       "tricky": "ie"
     },
@@ -2590,6 +4294,14 @@
       "examples": [
         "Le clavier est neuf.",
         "Il écrit vite sur le clavier."
+      ],
+      "meaningClues": [
+        "Un ensemble de touches pour taper.",
+        "Les touches d'un ordinateur ou d'un piano."
+      ],
+      "blankSentences": [
+        "Le clavier de l'ordinateur est noir.",
+        "Il tape vite sur le clavier."
       ],
       "hint": "ie au milieu.",
       "tricky": "ie"
@@ -2603,6 +4315,14 @@
         "Le parc est grand et vert.",
         "Elle a un grand sac."
       ],
+      "meaningClues": [
+        "Qui a une taille importante.",
+        "Qui dépasse la moyenne."
+      ],
+      "blankSentences": [
+        "Le sapin est grand dans la cour.",
+        "Le jardin est grand derrière la maison."
+      ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
     },
@@ -2614,6 +4334,14 @@
       "examples": [
         "Le chat est petit et noir.",
         "Il boit un petit café."
+      ],
+      "meaningClues": [
+        "Qui a une taille réduite.",
+        "Qui est jeune ou peu grand."
+      ],
+      "blankSentences": [
+        "Le chien est petit et blanc.",
+        "Le village est petit mais joli."
       ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
@@ -2627,6 +4355,14 @@
         "Il fait froid ce matin.",
         "Le vent froid entre par la porte."
       ],
+      "meaningClues": [
+        "Qui a une température basse.",
+        "Contraire de chaud."
+      ],
+      "blankSentences": [
+        "Le café est froid maintenant.",
+        "Mets ton manteau, il fait froid."
+      ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
     },
@@ -2638,6 +4374,14 @@
       "examples": [
         "Le thé est encore chaud.",
         "Il fait chaud près du feu."
+      ],
+      "meaningClues": [
+        "Qui a une température élevée.",
+        "Contraire de froid."
+      ],
+      "blankSentences": [
+        "Le repas est encore chaud.",
+        "Il fait très chaud en juillet."
       ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
@@ -2651,6 +4395,14 @@
         "Le feu est vert.",
         "Il porte un pull vert."
       ],
+      "meaningClues": [
+        "La couleur de l'herbe.",
+        "La couleur des feuilles au printemps."
+      ],
+      "blankSentences": [
+        "Le tapis du salon est vert.",
+        "Le pull est vert et chaud."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2662,6 +4414,14 @@
       "examples": [
         "Le vent est fort aujourd'hui.",
         "Ce café est fort."
+      ],
+      "meaningClues": [
+        "Qui a beaucoup de force.",
+        "Qui est puissant ou bruyant."
+      ],
+      "blankSentences": [
+        "Le vent est très fort ce soir.",
+        "Il est fort en calcul."
       ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
@@ -2675,6 +4435,14 @@
         "Nous marchons au bord de l'eau.",
         "Le verre est au bord du lavabo."
       ],
+      "meaningClues": [
+        "Le côté ou l'extrémité d'une chose.",
+        "La limite d'un lieu."
+      ],
+      "blankSentences": [
+        "La tasse est au bord de la table.",
+        "Nous pique-niquons au bord de la rivière."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2686,6 +4454,14 @@
       "examples": [
         "Il rentre tard le soir.",
         "Le magasin ferme tard le samedi."
+      ],
+      "meaningClues": [
+        "Après l'heure prévue.",
+        "Vers la fin de la journée ou de la nuit."
+      ],
+      "blankSentences": [
+        "Le film finit tard ce soir.",
+        "Il ne faut pas rentrer trop tard."
       ],
       "hint": "Le d final ne s'entend pas.",
       "tricky": "d muet"
@@ -2699,6 +4475,14 @@
         "Le vieux chêne est mort.",
         "Il ne faut pas avoir peur de la mort."
       ],
+      "meaningClues": [
+        "Qui n'est plus en vie.",
+        "La fin de la vie."
+      ],
+      "blankSentences": [
+        "L'oiseau est mort sur la route.",
+        "Le vieux chien est mort en hiver."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2710,6 +4494,14 @@
       "examples": [
         "Le trajet est court.",
         "Le film est court."
+      ],
+      "meaningClues": [
+        "Qui dure peu de temps.",
+        "Qui est petit en longueur."
+      ],
+      "blankSentences": [
+        "Le chemin est court jusqu'à la gare.",
+        "Le pont est court mais solide."
       ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
@@ -2723,6 +4515,14 @@
         "Ce carton est lourd.",
         "Le manteau est lourd et chaud."
       ],
+      "meaningClues": [
+        "Qui pèse beaucoup.",
+        "Difficile à porter."
+      ],
+      "blankSentences": [
+        "Le colis est trop lourd.",
+        "Le sac est lourd de livres."
+      ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
     },
@@ -2734,6 +4534,14 @@
       "examples": [
         "Son frère est blond.",
         "Le garçon est petit et blond."
+      ],
+      "meaningClues": [
+        "Qui a les cheveux jaunes clairs.",
+        "De couleur jaune pâle."
+      ],
+      "blankSentences": [
+        "Le garçon est blond aux yeux verts.",
+        "Le blé est blond en août."
       ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
@@ -2747,6 +4555,14 @@
         "Le mur est blanc.",
         "Il porte un tee-shirt blanc."
       ],
+      "meaningClues": [
+        "La couleur de la neige.",
+        "De la couleur du lait."
+      ],
+      "blankSentences": [
+        "Le mur est blanc comme la craie.",
+        "Il porte un manteau blanc."
+      ],
       "hint": "Le c final est muet.",
       "tricky": "c muet"
     },
@@ -2758,6 +4574,14 @@
       "examples": [
         "Il parle d'un ton franc.",
         "Son rire est franc et joyeux."
+      ],
+      "meaningClues": [
+        "Qui parle avec sincérité.",
+        "Qui est direct et ouvert."
+      ],
+      "blankSentences": [
+        "Son avis est franc et clair.",
+        "Il a un rire franc."
       ],
       "hint": "Le c final ne s'entend pas.",
       "tricky": "c muet"
@@ -2771,6 +4595,14 @@
         "Le livre dont je parle est ici.",
         "Voici l'ami dont je t'ai parlé."
       ],
+      "meaningClues": [
+        "Mot qui remplace de qui ou de quoi.",
+        "Indique l'objet d'une conversation."
+      ],
+      "blankSentences": [
+        "Le vélo dont je parle est à vendre.",
+        "Voici le peintre dont tout le monde parle."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2782,6 +4614,14 @@
       "examples": [
         "Le fond de la casserole est noir.",
         "Au fond de la salle, il y a une porte."
+      ],
+      "meaningClues": [
+        "La partie basse d'un récipient.",
+        "Le bout ou le plus loin d'un lieu."
+      ],
+      "blankSentences": [
+        "Le fond du puits est humide.",
+        "Au fond du parc, il y a un étang."
       ],
       "hint": "Le d final est muet.",
       "tricky": "d muet"
@@ -2795,6 +4635,14 @@
         "Le pont traverse la rivière.",
         "Nous traversons le pont à pied."
       ],
+      "meaningClues": [
+        "Une construction pour traverser l'eau.",
+        "La passerelle au-dessus d'une route."
+      ],
+      "blankSentences": [
+        "Le pont est fermé aux voitures.",
+        "Nous marchons sur le pont de pierre."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -2806,6 +4654,14 @@
       "examples": [
         "Le temps est couvert.",
         "Nous avons du temps cet après-midi."
+      ],
+      "meaningClues": [
+        "L'état du ciel, pluie ou soleil.",
+        "La durée qui s'écoule."
+      ],
+      "blankSentences": [
+        "Le temps change vite en montagne.",
+        "Nous n'avons pas le temps de cuisiner."
       ],
       "hint": "Le p et le s ne s'entendent pas.",
       "tricky": "ps muet"
@@ -2819,6 +4675,14 @@
         "Le corps humain est fragile.",
         "Le sport fortifie le corps."
       ],
+      "meaningClues": [
+        "L'ensemble de la personne physique.",
+        "La matière dont une chose est faite."
+      ],
+      "blankSentences": [
+        "Le sport fait du bien au corps.",
+        "Le corps du texte est court."
+      ],
       "hint": "Le p et le s sont muets.",
       "tricky": "ps muet"
     },
@@ -2830,6 +4694,14 @@
       "examples": [
         "Le champ est plein de blé.",
         "Le fermier travaille dans son champ."
+      ],
+      "meaningClues": [
+        "Une terre cultivée à la campagne.",
+        "Un espace libre pour jouer ou un domaine d'étude."
+      ],
+      "blankSentences": [
+        "Le champ est labouré au printemps.",
+        "Les vaches mangent dans le champ."
       ],
       "hint": "Le p final est muet.",
       "tricky": "p muet"
@@ -2843,6 +4715,14 @@
         "Le camp de vacances est calme.",
         "Ils installent le camp près de la rivière."
       ],
+      "meaningClues": [
+        "Un lieu de vacances sous des tentes.",
+        "Un groupe de personnes avec une idée commune."
+      ],
+      "blankSentences": [
+        "Les enfants sont au camp cette semaine.",
+        "Le camp est installé près du lac."
+      ],
       "hint": "Le p final est muet.",
       "tricky": "p muet"
     },
@@ -2854,6 +4734,14 @@
       "examples": [
         "Il montre le ciel du doigt.",
         "Elle porte une bague au doigt."
+      ],
+      "meaningClues": [
+        "Une des cinq extrémités de la main.",
+        "On l'utilise pour montrer ou écrire."
+      ],
+      "blankSentences": [
+        "Il se coupe le doigt en cuisinant.",
+        "Une bague brille à son doigt."
       ],
       "hint": "Le g et le t sont muets.",
       "tricky": "gt muet"
@@ -2867,6 +4755,14 @@
         "Il serre le poing.",
         "Elle tient le poing fermé."
       ],
+      "meaningClues": [
+        "La main fermée.",
+        "Il sert à frapper ou à protester."
+      ],
+      "blankSentences": [
+        "Il frappe du poing sur la table.",
+        "Elle lève le poing pour rire."
+      ],
       "hint": "Le g final est muet.",
       "tricky": "g muet"
     },
@@ -2878,6 +4774,14 @@
       "examples": [
         "Le trajet est long.",
         "Il porte un long manteau."
+      ],
+      "meaningClues": [
+        "Qui a une grande étendue d'un bout à l'autre.",
+        "Qui dure beaucoup de temps."
+      ],
+      "blankSentences": [
+        "Le fleuve est long et large.",
+        "Le trajet est trop long aujourd'hui."
       ],
       "hint": "Le g final ne s'entend pas.",
       "tricky": "g muet"
@@ -2891,6 +4795,14 @@
         "Le don du sang est utile.",
         "Il faut prendre une analyse de sang."
       ],
+      "meaningClues": [
+        "Le liquide rouge des veines.",
+        "Ce qui coule en cas de blessure."
+      ],
+      "blankSentences": [
+        "Le donneur de sang attend.",
+        "Le sang circule dans le corps."
+      ],
       "hint": "Le g final est muet.",
       "tricky": "g muet"
     },
@@ -2902,6 +4814,14 @@
       "examples": [
         "Il est assis au premier rang.",
         "Chaque rang a dix chaises."
+      ],
+      "meaningClues": [
+        "Une ligne de personnes ou de sièges.",
+        "La place où l'on est assis."
+      ],
+      "blankSentences": [
+        "Il est assis au troisième rang.",
+        "Le premier rang est réservé."
       ],
       "hint": "Le g final ne s'entend pas.",
       "tricky": "g muet"
@@ -2915,6 +4835,14 @@
         "Le lit est près de la fenêtre.",
         "Il fait son lit chaque matin."
       ],
+      "meaningClues": [
+        "Un meuble pour dormir.",
+        "Ce qui sert à se coucher."
+      ],
+      "blankSentences": [
+        "Le chat dort sur le lit.",
+        "Il range ses affaires sous le lit."
+      ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
     },
@@ -2926,6 +4854,14 @@
       "examples": [
         "Un rat traverse la cour.",
         "Le rat se cache sous l'armoire."
+      ],
+      "meaningClues": [
+        "Un petit rongeur gris.",
+        "Un animal à la longue queue."
+      ],
+      "blankSentences": [
+        "Un rat sort du trou.",
+        "Le chat poursuit le rat."
       ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
@@ -2939,6 +4875,14 @@
         "Il a le nez rouge.",
         "Son nez est froid."
       ],
+      "meaningClues": [
+        "La partie du visage qui sent.",
+        "Il se trouve entre les yeux et la bouche."
+      ],
+      "blankSentences": [
+        "Il se mouche le nez.",
+        "Le clown a un gros nez rouge."
+      ],
       "hint": "Le z final est muet.",
       "tricky": "z muet"
     },
@@ -2950,6 +4894,14 @@
       "examples": [
         "Le prix du pain a changé.",
         "Le restaurant a reçu un prix."
+      ],
+      "meaningClues": [
+        "Le montant à payer.",
+        "Un trophée ou une récompense."
+      ],
+      "blankSentences": [
+        "Le prix est affiché en vitrine.",
+        "Il gagne le prix de danse."
       ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
@@ -2963,6 +4915,14 @@
         "Sa voix est claire.",
         "Elle parle à voix basse."
       ],
+      "meaningClues": [
+        "La parole, le son de la gorge.",
+        "Ce qu'on entend quand on parle."
+      ],
+      "blankSentences": [
+        "Elle chante avec une voix douce.",
+        "Il parle d'une voix claire."
+      ],
       "hint": "Le x final ne s'entend pas.",
       "tricky": "x muet"
     },
@@ -2974,6 +4934,14 @@
       "examples": [
         "La croix est sur la carte.",
         "Une croix marque l'église."
+      ],
+      "meaningClues": [
+        "Une forme faite de deux traits.",
+        "Un signe en forme de X ou +."
+      ],
+      "blankSentences": [
+        "Il y a une croix sur le clocher.",
+        "Le maître fait une croix au tableau."
       ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
@@ -2987,6 +4955,14 @@
         "Il casse une noix.",
         "Il y a une noix dans le gâteau."
       ],
+      "meaningClues": [
+        "Un fruit dur avec une coque.",
+        "Ce que l'on mange à la fin d'un repas."
+      ],
+      "blankSentences": [
+        "Il ouvre une noix fraîche.",
+        "La noix est dans le bol."
+      ],
       "hint": "Le x final ne s'entend pas.",
       "tricky": "x muet"
     },
@@ -2998,6 +4974,14 @@
       "examples": [
         "Sa toux dure depuis trois jours.",
         "Le sirop calme la toux."
+      ],
+      "meaningClues": [
+        "Un bruit sec de la gorge.",
+        "Un réflexe qui accompagne le rhume."
+      ],
+      "blankSentences": [
+        "Sa toux réveille le bébé.",
+        "Le miel calme la toux."
       ],
       "hint": "Le x final est muet.",
       "tricky": "x muet"
@@ -3011,6 +4995,14 @@
         "Le paquet est sur la table.",
         "J'achète un paquet de biscuits."
       ],
+      "meaningClues": [
+        "Un assemblage emballé dans du papier.",
+        "Un ensemble d'objets attachés."
+      ],
+      "blankSentences": [
+        "Le facteur livre un paquet.",
+        "Ouvre le paquet avec précaution."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -3022,6 +5014,14 @@
       "examples": [
         "Il note tout dans son carnet.",
         "Le carnet est dans ma poche."
+      ],
+      "meaningClues": [
+        "Un petit cahier pour noter.",
+        "Un livret avec des pages."
+      ],
+      "blankSentences": [
+        "Il écrit dans son carnet.",
+        "Le carnet de timbres est presque vide."
       ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
@@ -3035,6 +5035,14 @@
         "Le poulet rôtit au four.",
         "Nous mangeons du poulet le dimanche."
       ],
+      "meaningClues": [
+        "Un oiseau de ferme.",
+        "Sa viande est blanche et se mange rôtie."
+      ],
+      "blankSentences": [
+        "Nous cuisons un poulet au four.",
+        "Le poulet est servi avec des légumes."
+      ],
       "hint": "Le t final ne s'entend pas.",
       "tricky": "t muet"
     },
@@ -3046,6 +5054,14 @@
       "examples": [
         "Nous marchons dans la forêt.",
         "La forêt est calme le matin."
+      ],
+      "meaningClues": [
+        "Un grand espace couvert d'arbres.",
+        "Un bois très étendu."
+      ],
+      "blankSentences": [
+        "La forêt abrite des cerfs.",
+        "La pluie rend la forêt verte."
       ],
       "hint": "Le t final est muet.",
       "tricky": "t muet"
@@ -3059,6 +5075,14 @@
         "Il travaille à l'hôpital.",
         "L'hôpital est près de la gare."
       ],
+      "meaningClues": [
+        "Un bâtiment où l'on soigne les malades.",
+        "Le lieu d'une opération ou d'une naissance."
+      ],
+      "blankSentences": [
+        "L'hôpital a un nouveau service.",
+        "Elle travaille dans un hôpital."
+      ],
       "hint": "Le h initial ne s'entend pas.",
       "tricky": "h muet"
     },
@@ -3070,6 +5094,14 @@
       "examples": [
         "Il prend l'habitude de marcher.",
         "C'est une bonne habitude."
+      ],
+      "meaningClues": [
+        "Une action faite souvent.",
+        "Ce qu'on fait toujours de la même façon."
+      ],
+      "blankSentences": [
+        "Il a l'habitude de lire le soir.",
+        "C'est une habitude à changer."
       ],
       "hint": "Le h initial est muet.",
       "tricky": "h muet"
@@ -3083,6 +5115,14 @@
         "Il faut faire attention au feu.",
         "Merci de votre attention."
       ],
+      "meaningClues": [
+        "Le soin porté à quelque chose.",
+        "Action de regarder ou d'écouter avec soin."
+      ],
+      "blankSentences": [
+        "Fais attention à la marche.",
+        "Il attire l'attention de tous."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3094,6 +5134,14 @@
       "examples": [
         "Pose ta question à la fin.",
         "Il répond à chaque question."
+      ],
+      "meaningClues": [
+        "Une phrase pour demander une réponse.",
+        "Un sujet à débattre."
+      ],
+      "blankSentences": [
+        "La question est difficile.",
+        "Il pose une question au maire."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3107,6 +5155,14 @@
         "Le film commence par une action forte.",
         "Le verbe exprime une action."
       ],
+      "meaningClues": [
+        "Ce que l'on fait.",
+        "Le contraire de la parole."
+      ],
+      "blankSentences": [
+        "L'action du film est vive.",
+        "Il passe à l'action."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3118,6 +5174,14 @@
       "examples": [
         "La station de bus est proche.",
         "Nous attendons à la station de métro."
+      ],
+      "meaningClues": [
+        "Un arrêt de bus ou de métro.",
+        "Un lieu de repos ou de sport en montagne."
+      ],
+      "blankSentences": [
+        "La navette part de la station.",
+        "Nous descendons à la prochaine station."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3131,6 +5195,14 @@
         "Chaque nation a son drapeau.",
         "Le drapeau représente la nation."
       ],
+      "meaningClues": [
+        "Un peuple et son pays.",
+        "Un grand groupe humain avec un drapeau."
+      ],
+      "blankSentences": [
+        "La nation tout entière fête la victoire.",
+        "Chaque nation a son hymne."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3142,6 +5214,14 @@
       "examples": [
         "C'est une bonne option.",
         "Chaque option a un prix."
+      ],
+      "meaningClues": [
+        "Un choix parmi d'autres.",
+        "Une possibilité offerte."
+      ],
+      "blankSentences": [
+        "Il choisit l'option la moins chère.",
+        "L'option du train est agréable."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3155,6 +5235,14 @@
         "La situation est calme.",
         "Il faut comprendre la situation."
       ],
+      "meaningClues": [
+        "L'état des choses à un moment.",
+        "Le lieu où se trouve un objet."
+      ],
+      "blankSentences": [
+        "La situation s'améliore.",
+        "Décris-moi la situation."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3166,6 +5254,14 @@
       "examples": [
         "Ta solution est simple.",
         "Il cherche une solution au problème."
+      ],
+      "meaningClues": [
+        "La réponse à une difficulté.",
+        "Le moyen de résoudre un problème."
+      ],
+      "blankSentences": [
+        "La solution est sur la dernière page.",
+        "Il propose une solution simple."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3179,6 +5275,14 @@
         "La réunion commence à dix heures.",
         "Il y a une réunion demain."
       ],
+      "meaningClues": [
+        "Un rassemblement de personnes pour parler.",
+        "Une séance de travail en groupe."
+      ],
+      "blankSentences": [
+        "La réunion se tient dans la salle.",
+        "Il note la date de la réunion."
+      ],
       "hint": "Finit par ion.",
       "tricky": "ion"
     },
@@ -3190,6 +5294,14 @@
       "examples": [
         "Donne-moi ton opinion.",
         "Je partage ton opinion."
+      ],
+      "meaningClues": [
+        "Ce qu'une personne pense.",
+        "Un avis personnel."
+      ],
+      "blankSentences": [
+        "Il change d'opinion.",
+        "Donne ton opinion honnêtement."
       ],
       "hint": "Finit par ion.",
       "tricky": "ion"
@@ -3203,6 +5315,14 @@
         "C'est une décision difficile.",
         "La décision est prise."
       ],
+      "meaningClues": [
+        "Le choix fait après réflexion.",
+        "Ce qui tranche une question."
+      ],
+      "blankSentences": [
+        "La décision est annoncée demain.",
+        "Il écoute la décision du jury."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -3214,6 +5334,14 @@
       "examples": [
         "Nous regardons la télévision le soir.",
         "Il travaille dans la télévision."
+      ],
+      "meaningClues": [
+        "Un appareil qui diffuse des images.",
+        "Le média qui montre des émissions."
+      ],
+      "blankSentences": [
+        "La télévision reste allumée.",
+        "Nous regardons la télévision ensemble."
       ],
       "hint": "Finit par sion.",
       "tricky": "sion"
@@ -3227,6 +5355,14 @@
         "Il fait une révision avant l'examen.",
         "Une révision rapide suffit."
       ],
+      "meaningClues": [
+        "L'étude avant un examen.",
+        "La mise à jour d'un texte."
+      ],
+      "blankSentences": [
+        "Il fait une révision ce soir.",
+        "La révision du plan prend du temps."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -3238,6 +5374,14 @@
       "examples": [
         "La confusion a duré deux heures.",
         "Il y a eu une confusion de dates."
+      ],
+      "meaningClues": [
+        "Un mélange qui trouble l'esprit.",
+        "Une erreur entre deux choses proches."
+      ],
+      "blankSentences": [
+        "La confusion des noms est fréquente.",
+        "La confusion règne dans le couloir."
       ],
       "hint": "Finit par sion.",
       "tricky": "sion"
@@ -3251,6 +5395,14 @@
         "Voici ma conclusion finale.",
         "Il arrive à la même conclusion."
       ],
+      "meaningClues": [
+        "La fin d'un raisonnement.",
+        "Le dernier mot d'un texte."
+      ],
+      "blankSentences": [
+        "La conclusion du livre m'a plu.",
+        "Nous arrivons à la conclusion finale."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -3262,6 +5414,14 @@
       "examples": [
         "L'exposition ouvre samedi.",
         "L'exposition de photos plaît beaucoup."
+      ],
+      "meaningClues": [
+        "Une présentation d'œuvres au public.",
+        "Le fait de montrer des tableaux."
+      ],
+      "blankSentences": [
+        "L'exposition de sculpture attire du monde.",
+        "Il visite une exposition de photos."
       ],
       "hint": "Finit par sion.",
       "tricky": "sion"
@@ -3275,6 +5435,14 @@
         "Il demande la permission de sortir.",
         "Il donne sa permission."
       ],
+      "meaningClues": [
+        "L'accord pour faire quelque chose.",
+        "Le droit d'agir."
+      ],
+      "blankSentences": [
+        "Il obtient la permission de sortir.",
+        "Demande la permission à ton chef."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -3286,6 +5454,14 @@
       "examples": [
         "La discussion a été calme.",
         "Nous avons eu une longue discussion."
+      ],
+      "meaningClues": [
+        "Un échange de paroles.",
+        "Un débat sur un sujet."
+      ],
+      "blankSentences": [
+        "La discussion dure une heure.",
+        "Nous ouvrons la discussion."
       ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
@@ -3299,6 +5475,14 @@
         "Elle aime sa profession.",
         "La médecine est une belle profession."
       ],
+      "meaningClues": [
+        "Un métier avec une formation.",
+        "Le travail choisi pour la vie."
+      ],
+      "blankSentences": [
+        "Il exerce la profession d'architecte.",
+        "La profession d'avocat le tente."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -3310,6 +5494,14 @@
       "examples": [
         "Cette expression est drôle.",
         "Son visage a une expression douce."
+      ],
+      "meaningClues": [
+        "Une phrase toute faite.",
+        "Le regard qui montre un sentiment."
+      ],
+      "blankSentences": [
+        "Son expression change soudainement.",
+        "Cette expression populaire est ancienne."
       ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
@@ -3323,6 +5515,14 @@
         "Il a une bonne impression du quartier.",
         "Il a l'impression d'avoir oublié quelque chose."
       ],
+      "meaningClues": [
+        "Le sentiment que d'abord on ressent.",
+        "Une marque laissée après avoir appuyé."
+      ],
+      "blankSentences": [
+        "J'ai une bonne impression de l'hôtel.",
+        "L'impression du tissu reste visible."
+      ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
     },
@@ -3334,6 +5534,14 @@
       "examples": [
         "La mission se termine demain.",
         "Il part en mission pour trois jours."
+      ],
+      "meaningClues": [
+        "Un travail confié à quelqu'un.",
+        "Un objectif à accomplir."
+      ],
+      "blankSentences": [
+        "La mission du guide est de nous montrer la ville.",
+        "Il accepte la mission avec plaisir."
       ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
@@ -3347,6 +5555,14 @@
         "J'ai une information utile.",
         "Il demande une information à l'accueil."
       ],
+      "meaningClues": [
+        "Un renseignement ou une nouvelle.",
+        "Ce que l'on transmet au public."
+      ],
+      "blankSentences": [
+        "L'information est affichée à l'entrée.",
+        "Il donne une information précise."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3358,6 +5574,14 @@
       "examples": [
         "L'éducation aide les enfants.",
         "Il a reçu une bonne éducation."
+      ],
+      "meaningClues": [
+        "L'apprentissage des règles de la vie.",
+        "L'enseignement donné aux enfants."
+      ],
+      "blankSentences": [
+        "L'éducation demande de la patience.",
+        "Il reçoit une éducation stricte."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3371,6 +5595,14 @@
         "J'ai reçu une invitation hier.",
         "L'invitation est sur la table."
       ],
+      "meaningClues": [
+        "Une demande pour venir à la fête.",
+        "Un carton qui invite."
+      ],
+      "blankSentences": [
+        "L'invitation arrive par la poste.",
+        "Il accepte l'invitation avec joie."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3382,6 +5614,14 @@
       "examples": [
         "La création de l'atelier a pris un an.",
         "La création d'une entreprise est difficile."
+      ],
+      "meaningClues": [
+        "L'invention ou la naissance d'une chose.",
+        "Ce que l'on fait de nouveau."
+      ],
+      "blankSentences": [
+        "La création du club date de mai.",
+        "La création artistique encourage les élèves."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3395,6 +5635,14 @@
         "Il prend la direction du parc.",
         "La flèche indique la direction."
       ],
+      "meaningClues": [
+        "Le chemin à suivre.",
+        "Le groupe de personnes qui gère."
+      ],
+      "blankSentences": [
+        "Le panneau indique une direction.",
+        "Il part dans la direction du port."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3406,6 +5654,14 @@
       "examples": [
         "L'opération se passe bien.",
         "Il fait une opération de maths."
+      ],
+      "meaningClues": [
+        "Une intervention chirurgicale.",
+        "Un calcul ou un travail précis."
+      ],
+      "blankSentences": [
+        "L'opération a été un succès.",
+        "La banque fait une opération de change."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3419,6 +5675,14 @@
         "La population augmente chaque année.",
         "La population locale soutient le projet."
       ],
+      "meaningClues": [
+        "L'ensemble des habitants.",
+        "Le nombre d'habitants d'un lieu."
+      ],
+      "blankSentences": [
+        "La population locale travaille au port.",
+        "La population de l'île augmente."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3430,6 +5694,14 @@
       "examples": [
         "Cette tradition dure depuis longtemps.",
         "La tradition se transmet en famille."
+      ],
+      "meaningClues": [
+        "Une coutume transmise.",
+        "Ce qui se fait depuis longtemps."
+      ],
+      "blankSentences": [
+        "La tradition veut qu'on partage le pain.",
+        "Cette tradition remonte au Moyen Âge."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3443,6 +5715,14 @@
         "L'addition est sur la table.",
         "Il paie l'addition."
       ],
+      "meaningClues": [
+        "Une somme à payer au restaurant.",
+        "Une opération d'arithmétique."
+      ],
+      "blankSentences": [
+        "L'addition est chère ce soir.",
+        "Il règle l'addition sans attendre."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3454,6 +5734,14 @@
       "examples": [
         "L'admission est gratuite ce mois-ci.",
         "Il demande son admission à l'école."
+      ],
+      "meaningClues": [
+        "L'entrée dans un lieu.",
+        "L'acceptation d'un élève."
+      ],
+      "blankSentences": [
+        "L'admission est annoncée par courrier.",
+        "Le concours d'admission a lieu en mai."
       ],
       "hint": "Finit par ssion.",
       "tricky": "ssion"
@@ -3467,6 +5755,14 @@
         "C'est une belle occasion.",
         "À cette occasion, il invite ses amis."
       ],
+      "meaningClues": [
+        "Une bonne possibilité.",
+        "Un événement spécial."
+      ],
+      "blankSentences": [
+        "L'occasion est trop belle.",
+        "Il porte son costume pour l'occasion."
+      ],
       "hint": "Finit par sion.",
       "tricky": "sion"
     },
@@ -3478,6 +5774,14 @@
       "examples": [
         "La condition est simple.",
         "La voiture est en bonne condition."
+      ],
+      "meaningClues": [
+        "Une chose exigée pour réussir.",
+        "L'état dans lequel se trouve une chose."
+      ],
+      "blankSentences": [
+        "La condition est inscrite au contrat.",
+        "Il accepte la condition imposée."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3491,6 +5795,14 @@
         "Sa collection de timbres est grande.",
         "Cette collection est rare."
       ],
+      "meaningClues": [
+        "Un ensemble d'objets rassemblés.",
+        "Une série de modèles choisis."
+      ],
+      "blankSentences": [
+        "La collection de cartes postales est magnifique.",
+        "Il expose sa collection au musée."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3502,6 +5814,14 @@
       "examples": [
         "La connexion est lente aujourd'hui.",
         "La connexion internet fonctionne."
+      ],
+      "meaningClues": [
+        "L'accès à un réseau ou à un appareil.",
+        "Un lien entre deux choses."
+      ],
+      "blankSentences": [
+        "La connexion internet est coupée.",
+        "La connexion au serveur prend du temps."
       ],
       "hint": "Finit par xion.",
       "tricky": "xion"
@@ -3515,6 +5835,14 @@
         "Le médecin soigne une infection.",
         "Il guérit d'une infection."
       ],
+      "meaningClues": [
+        "Une maladie causée par un microbe.",
+        "Une contamination du corps."
+      ],
+      "blankSentences": [
+        "L'infection se soigne avec des antibiotiques.",
+        "Le patient guérit d'une infection."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3526,6 +5854,14 @@
       "examples": [
         "C'est une bonne précaution.",
         "Par précaution, il ferme le gaz."
+      ],
+      "meaningClues": [
+        "Un soin pris par prudence.",
+        "Ce qu'on fait pour éviter un danger."
+      ],
+      "blankSentences": [
+        "Il prend une précaution utile.",
+        "La précaution la plus simple est de fermer la porte."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3539,6 +5875,14 @@
         "Il a l'intention de venir.",
         "Je n'ai pas l'intention de changer."
       ],
+      "meaningClues": [
+        "Le but qu'on veut atteindre.",
+        "Ce qu'on a dans l'idée de faire."
+      ],
+      "blankSentences": [
+        "Il annonce son intention de partir.",
+        "Elle n'a aucune intention de changer."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3550,6 +5894,14 @@
       "examples": [
         "La construction avance bien.",
         "Le chef suit la construction."
+      ],
+      "meaningClues": [
+        "L'action de bâtir.",
+        "Un bâtiment en travaux ou fini."
+      ],
+      "blankSentences": [
+        "La construction du pont avance.",
+        "Le site de construction est fermé."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3563,6 +5915,14 @@
         "La production a doublé.",
         "L'usine arrête sa production."
       ],
+      "meaningClues": [
+        "Ce qui est fabriqué dans une usine.",
+        "Le fait de créer une œuvre."
+      ],
+      "blankSentences": [
+        "La production de fromage augmente.",
+        "La production dépasse la demande."
+      ],
       "hint": "Finit par tion.",
       "tricky": "tion"
     },
@@ -3574,6 +5934,14 @@
       "examples": [
         "La célébration dure toute la soirée.",
         "Ils préparent la célébration."
+      ],
+      "meaningClues": [
+        "Une fête qui commémore un événement.",
+        "Le déroulement d'une cérémonie."
+      ],
+      "blankSentences": [
+        "La célébration au village dure deux jours.",
+        "Nous assistons à la célébration."
       ],
       "hint": "Finit par tion.",
       "tricky": "tion"
@@ -3587,6 +5955,14 @@
         "Il est capable de finir seul.",
         "Elle est capable de conduire."
       ],
+      "meaningClues": [
+        "Qui peut accomplir une chose.",
+        "Qui a les compétences requises."
+      ],
+      "blankSentences": [
+        "Il est capable de réparer la toiture.",
+        "Elle est capable de parler trois langues."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -3598,6 +5974,14 @@
       "examples": [
         "Il se sent coupable.",
         "Le juge le déclare coupable."
+      ],
+      "meaningClues": [
+        "Qui a commis une faute.",
+        "Qui est responsable d'un délit."
+      ],
+      "blankSentences": [
+        "L'accusé se dit coupable.",
+        "Le tribunal le juge coupable."
       ],
       "hint": "Finit par able.",
       "tricky": "able"
@@ -3611,6 +5995,14 @@
         "Ta voisine est aimable.",
         "Un accueil aimable fait plaisir."
       ],
+      "meaningClues": [
+        "Qui est gentil et accueillant.",
+        "Qui fait plaisir par sa politesse."
+      ],
+      "blankSentences": [
+        "Le libraire est aimable.",
+        "Une réponse aimable rassure."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -3622,6 +6014,14 @@
       "examples": [
         "Le repas est agréable.",
         "Il fait un temps agréable."
+      ],
+      "meaningClues": [
+        "Qui fait plaisir ou qui est doux.",
+        "Qui est plaisant à vivre."
+      ],
+      "blankSentences": [
+        "Le séjour est agréable.",
+        "Une promenade agréable au bord de l'eau."
       ],
       "hint": "Finit par able.",
       "tricky": "able"
@@ -3635,6 +6035,14 @@
         "Un sac durable coûte plus cher.",
         "Il cherche une solution durable."
       ],
+      "meaningClues": [
+        "Qui dure longtemps.",
+        "Qui résiste au temps."
+      ],
+      "blankSentences": [
+        "Ce meuble est durable.",
+        "Un toit durable protège la maison."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -3646,6 +6054,14 @@
       "examples": [
         "Son travail est admirable.",
         "Elle fait un effort admirable."
+      ],
+      "meaningClues": [
+        "Qui mérite l'admiration.",
+        "Qui est remarquable et beau."
+      ],
+      "blankSentences": [
+        "Son courage est admirable.",
+        "Un geste admirable sauve la situation."
       ],
       "hint": "Finit par able.",
       "tricky": "able"
@@ -3659,6 +6075,14 @@
         "Le prix est raisonnable.",
         "Il est raisonnable de partir tôt."
       ],
+      "meaningClues": [
+        "Qui écoute la raison.",
+        "Qui est sensé et mesuré."
+      ],
+      "blankSentences": [
+        "Il est raisonnable de réserver tôt.",
+        "Le prix demande un effort raisonnable."
+      ],
       "hint": "Finit par able.",
       "tricky": "able"
     },
@@ -3670,6 +6094,14 @@
       "examples": [
         "Le médecin est disponible.",
         "Je suis disponible demain matin."
+      ],
+      "meaningClues": [
+        "Qui est libre de répondre présent.",
+        "Qui peut être utilisé."
+      ],
+      "blankSentences": [
+        "Le local est disponible en mai.",
+        "Elle est disponible cet après-midi."
       ],
       "hint": "Finit par ible.",
       "tricky": "ible"
@@ -3683,6 +6115,14 @@
         "Il y a un bruit terrible.",
         "Il fait un froid terrible."
       ],
+      "meaningClues": [
+        "Qui est très mauvais ou effrayant.",
+        "Qui provoque la peur."
+      ],
+      "blankSentences": [
+        "La tempête est terrible ce soir.",
+        "Il a une terrible peur du noir."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -3694,6 +6134,14 @@
       "examples": [
         "Le temps est horrible.",
         "C'est une histoire horrible."
+      ],
+      "meaningClues": [
+        "Qui est très désagréable.",
+        "Qui fait horreur."
+      ],
+      "blankSentences": [
+        "Le film est horrible à regarder.",
+        "Une horrible odeur sort de la cave."
       ],
       "hint": "Finit par ible.",
       "tricky": "ible"
@@ -3707,6 +6155,14 @@
         "Il est sensible à la musique.",
         "Elle est sensible aux bruits."
       ],
+      "meaningClues": [
+        "Qui ressent fortement les choses.",
+        "Qui est facilement ému."
+      ],
+      "blankSentences": [
+        "Il est sensible au froid.",
+        "Elle est sensible aux petits gestes."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -3718,6 +6174,14 @@
       "examples": [
         "Elle est responsable du magasin.",
         "Chacun est responsable de son sac."
+      ],
+      "meaningClues": [
+        "Qui doit répondre de ses actes.",
+        "Qui a la charge de quelque chose."
+      ],
+      "blankSentences": [
+        "Il est responsable de la clé.",
+        "Le chef est responsable de l'équipe."
       ],
       "hint": "Finit par ible.",
       "tricky": "ible"
@@ -3731,6 +6195,14 @@
         "L'horaire est flexible.",
         "Le plastique est léger et flexible."
       ],
+      "meaningClues": [
+        "Qui se plie facilement.",
+        "Qui s'adapte aux changements."
+      ],
+      "blankSentences": [
+        "Le tapis est flexible et léger.",
+        "Son emploi du temps est flexible."
+      ],
       "hint": "Finit par ible.",
       "tricky": "ible"
     },
@@ -3742,6 +6214,14 @@
       "examples": [
         "Le spectacle est incroyable.",
         "Il raconte une histoire incroyable."
+      ],
+      "meaningClues": [
+        "Qui paraît impossible à croire.",
+        "Qui surprend beaucoup."
+      ],
+      "blankSentences": [
+        "Le résultat est incroyable.",
+        "Une histoire incroyable circule en ville."
       ],
       "hint": "Finit par able.",
       "tricky": "able"
@@ -3755,6 +6235,14 @@
         "J'ai confiance en toi.",
         "La confiance se gagne."
       ],
+      "meaningClues": [
+        "Le sentiment de croire en quelqu'un.",
+        "La sécurité que donne une personne."
+      ],
+      "blankSentences": [
+        "Il a confiance en ses amis.",
+        "La confiance grandit avec le temps."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -3766,6 +6254,14 @@
       "examples": [
         "L'importance du tri est claire.",
         "Cette règle a son importance."
+      ],
+      "meaningClues": [
+        "Le poids ou la valeur d'une chose.",
+        "Ce qui compte beaucoup."
+      ],
+      "blankSentences": [
+        "Cette règle a beaucoup d'importance.",
+        "Il souligne l'importance du contrôle."
       ],
       "hint": "Finit par ance.",
       "tricky": "ance"
@@ -3779,6 +6275,14 @@
         "La distance est courte.",
         "Nous gardons la distance."
       ],
+      "meaningClues": [
+        "L'espace qui sépare deux lieux.",
+        "Le chemin à parcourir."
+      ],
+      "blankSentences": [
+        "La distance entre les villes est grande.",
+        "Il garde la distance par prudence."
+      ],
       "hint": "Finit par ance.",
       "tricky": "ance"
     },
@@ -3790,6 +6294,14 @@
       "examples": [
         "La balance indique deux kilos.",
         "Il utilise une balance pour peser le pain."
+      ],
+      "meaningClues": [
+        "Un instrument pour peser.",
+        "L'équilibre entre deux côtés."
+      ],
+      "blankSentences": [
+        "La balance du marché est juste.",
+        "La balance penche d'un côté."
       ],
       "hint": "Finit par ance.",
       "tricky": "ance"
@@ -3803,6 +6315,14 @@
         "La différence est petite.",
         "Je vois la différence maintenant."
       ],
+      "meaningClues": [
+        "Ce qui sépare deux choses.",
+        "L'écart entre deux valeurs."
+      ],
+      "blankSentences": [
+        "La différence entre les jumeaux est petite.",
+        "Il y a une grande différence de goût."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -3814,6 +6334,14 @@
       "examples": [
         "Il a de l'expérience.",
         "Il tente l'expérience."
+      ],
+      "meaningClues": [
+        "Le savoir acquis par la pratique.",
+        "Une épreuve vécue."
+      ],
+      "blankSentences": [
+        "Cette expérience lui a tout appris.",
+        "Il tente une expérience nouvelle."
       ],
       "hint": "Finit par ence.",
       "tricky": "ence"
@@ -3827,6 +6355,14 @@
         "Le silence revient le soir.",
         "Le silence est total."
       ],
+      "meaningClues": [
+        "L'absence de bruit.",
+        "Le fait de ne pas parler."
+      ],
+      "blankSentences": [
+        "Le silence de la nuit est doux.",
+        "Il demande le silence dans la salle."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -3838,6 +6374,14 @@
       "examples": [
         "Son absence est remarquée.",
         "Pendant son absence, je garde les clés."
+      ],
+      "meaningClues": [
+        "Le fait de ne pas être là.",
+        "Le manque de quelque chose."
+      ],
+      "blankSentences": [
+        "Son absence au dîner étonne.",
+        "L'absence de pluie inquiète les jardiniers."
       ],
       "hint": "Finit par ence.",
       "tricky": "ence"
@@ -3851,6 +6395,14 @@
         "Il faut de la patience.",
         "Elle écoute avec patience."
       ],
+      "meaningClues": [
+        "La qualité de savoir attendre.",
+        "Le calme devant la difficulté."
+      ],
+      "blankSentences": [
+        "Il faut de la patience avec les enfants.",
+        "Elle montre une grande patience."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -3862,6 +6414,14 @@
       "examples": [
         "Sa présence rassure.",
         "Merci de votre présence."
+      ],
+      "meaningClues": [
+        "Le fait d'être là.",
+        "L'effet d'une personne dans un lieu."
+      ],
+      "blankSentences": [
+        "Sa présence au cours est notée.",
+        "La présence des secours rassure."
       ],
       "hint": "Finit par ence.",
       "tricky": "ence"
@@ -3875,6 +6435,14 @@
         "L'audience commence à midi.",
         "Le public suit l'audience."
       ],
+      "meaningClues": [
+        "L'écoute accordée à une demande.",
+        "Le groupe de personnes qui écoutent."
+      ],
+      "blankSentences": [
+        "L'audience du maire dure une heure.",
+        "Le tribunal fixe l'audience à midi."
+      ],
       "hint": "Finit par ence.",
       "tricky": "ence"
     },
@@ -3886,6 +6454,14 @@
       "examples": [
         "L'urgence est signalée.",
         "Il faut agir avec urgence."
+      ],
+      "meaningClues": [
+        "Un besoin d'agir tout de suite.",
+        "Le manque de temps pressant."
+      ],
+      "blankSentences": [
+        "L'urgence de la réparation est claire.",
+        "Il part en urgence à la clinique."
       ],
       "hint": "Finit par ence.",
       "tricky": "ence"
@@ -3899,6 +6475,14 @@
         "Il est important de partir.",
         "Il joue un rôle important."
       ],
+      "meaningClues": [
+        "Qui a beaucoup de valeur.",
+        "Qui compte vraiment."
+      ],
+      "blankSentences": [
+        "Ce dossier est important pour nous.",
+        "Le rôle du guide est important."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -3910,6 +6494,14 @@
       "examples": [
         "Le patient attend son tour.",
         "Ce patient a rendez-vous à trois heures."
+      ],
+      "meaningClues": [
+        "Une personne soignée à l'hôpital.",
+        "Qui sait attendre sans se plaindre."
+      ],
+      "blankSentences": [
+        "Le patient est en chambre deux.",
+        "Il est patient avec les enfants."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
@@ -3923,6 +6515,14 @@
         "Un accident bloque la route.",
         "Un accident est vite arrivé."
       ],
+      "meaningClues": [
+        "Un événement imprévu et souvent grave.",
+        "Un choc entre deux véhicules."
+      ],
+      "blankSentences": [
+        "Un accident a blessé un piéton.",
+        "L'accident est arrivé ce matin."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3934,6 +6534,14 @@
       "examples": [
         "Ton argument est solide.",
         "C'est un argument de poids."
+      ],
+      "meaningClues": [
+        "Une raison pour prouver quelque chose.",
+        "Ce que l'on avance dans un débat."
+      ],
+      "blankSentences": [
+        "Il donne un bon argument.",
+        "L'argument du prix est faible."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
@@ -3947,6 +6555,14 @@
         "Attends un moment.",
         "Il arrive dans un moment."
       ],
+      "meaningClues": [
+        "Une durée courte.",
+        "Un instant précis."
+      ],
+      "blankSentences": [
+        "Un moment de calme suit la pluie.",
+        "Le moment de partir est venu."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3958,6 +6574,14 @@
       "examples": [
         "Chaque parent est invité.",
         "Le parent signe le carnet."
+      ],
+      "meaningClues": [
+        "Le père ou la mère.",
+        "Un membre de la famille proche."
+      ],
+      "blankSentences": [
+        "Un parent accompagne l'enfant.",
+        "Chaque parent reçoit la lettre."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
@@ -3971,6 +6595,14 @@
         "Il est présent ce matin.",
         "Le verbe est au présent."
       ],
+      "meaningClues": [
+        "Qui est là en ce moment.",
+        "Le temps d'aujourd'hui."
+      ],
+      "blankSentences": [
+        "Il est présent à la réunion.",
+        "Le présent dure un instant."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -3982,6 +6614,14 @@
       "examples": [
         "Ce livre est récent.",
         "L'article est récent."
+      ],
+      "meaningClues": [
+        "Qui est nouveau ou d'hier.",
+        "Qui vient d'arriver."
+      ],
+      "blankSentences": [
+        "Ce film est récent.",
+        "Un événement récent a changé la ville."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
@@ -3995,6 +6635,14 @@
         "Je suis content de te voir.",
         "Le chien a l'air content."
       ],
+      "meaningClues": [
+        "Qui est heureux.",
+        "Qui montre sa joie."
+      ],
+      "blankSentences": [
+        "Il est content de son cadeau.",
+        "Il est content de voir sa sœur."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -4006,6 +6654,14 @@
       "examples": [
         "Il faut être prudent.",
         "Le conducteur est prudent."
+      ],
+      "meaningClues": [
+        "Qui agit avec attention.",
+        "Qui évite les dangers."
+      ],
+      "blankSentences": [
+        "Il est prudent sur la route.",
+        "Il faut rester prudent avec le feu."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
@@ -4019,6 +6675,14 @@
         "Le moteur est puissant.",
         "C'est un outil puissant."
       ],
+      "meaningClues": [
+        "Qui a beaucoup de puissance.",
+        "Qui est très efficace."
+      ],
+      "blankSentences": [
+        "Le vent est puissant ce soir.",
+        "Un moteur puissant soulève la charge."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -4030,6 +6694,14 @@
       "examples": [
         "Son manteau est élégant.",
         "Le salon est simple et élégant."
+      ],
+      "meaningClues": [
+        "Qui a bon goût et de l'allure.",
+        "Qui est beau et sobre."
+      ],
+      "blankSentences": [
+        "Il est élégant dans son costume.",
+        "Le meuble est élégant et simple."
       ],
       "hint": "Finit par ant.",
       "tricky": "ant"
@@ -4043,6 +6715,14 @@
         "Le chien n'est pas méchant.",
         "Il répond d'un ton méchant."
       ],
+      "meaningClues": [
+        "Qui cherche à faire du mal.",
+        "Qui est cruel ou dur."
+      ],
+      "blankSentences": [
+        "Le garçon est méchant avec le chien.",
+        "Il n'est pas méchant, il plaisante."
+      ],
       "hint": "Finit par ant.",
       "tricky": "ant"
     },
@@ -4054,6 +6734,14 @@
       "examples": [
         "Le bruit est constant.",
         "Le succès demande un travail constant."
+      ],
+      "meaningClues": [
+        "Qui ne change pas.",
+        "Qui dure sans interruption."
+      ],
+      "blankSentences": [
+        "Le travail constant mène au succès.",
+        "Il fait un effort constant."
       ],
       "hint": "Finit par ant.",
       "tricky": "ant"
@@ -4067,6 +6755,14 @@
         "Le résultat est évident.",
         "C'est évident pour tout le monde."
       ],
+      "meaningClues": [
+        "Qui est clair et sûr.",
+        "Qu'on ne peut nier."
+      ],
+      "blankSentences": [
+        "Son calme est évident.",
+        "Il est évident que la porte est ouverte."
+      ],
       "hint": "Finit par ent.",
       "tricky": "ent"
     },
@@ -4078,6 +6774,14 @@
       "examples": [
         "Le repas est excellent.",
         "Il fait un excellent travail."
+      ],
+      "meaningClues": [
+        "Qui est très bon.",
+        "Qui mérite la première place."
+      ],
+      "blankSentences": [
+        "Le dîner est excellent.",
+        "Il est excellent en maths."
       ],
       "hint": "Finit par ent.",
       "tricky": "ent"
